@@ -1,0 +1,23 @@
+{
+  "report": "/Users/xuanlin/Desktop/cordless_pressure_washer_美亚_20260621/05_AI输出_PPT_HTML 卢经理/看市场_市场分析报告_cordless_pressure_washer_US_20260621.html",
+  "tables": "/Users/xuanlin/Desktop/cordless_pressure_washer_美亚_20260621/05_AI输出_PPT_HTML 卢经理/看市场_关键分析表_cordless_pressure_washer_US_20260621.xlsx",
+  "data_sources": {
+    "product_dir": "/Users/xuanlin/Desktop/cordless_pressure_washer_美亚_20260621/01_市场数据_卖家精灵/数据导出表汇总",
+    "sales_dir": "/Users/xuanlin/Desktop/cordless_pressure_washer_美亚_20260621/01_市场数据_卖家精灵/数据明细导出表汇总",
+    "prompt": "/Users/xuanlin/.codex/attachments/e884740e-1c66-47b3-87a0-77377865a3ea/pasted-text.txt"
+  },
+  "key_metrics": {
+    "total_12m_units_parent_dedup": 256850.0,
+    "total_12m_revenue_parent_dedup": 24888192.0,
+    "current_top_sample_units_parent_dedup": 18181.0,
+    "current_top_sample_revenue_parent_dedup": 1986651.0,
+    "top10_parent_revenue_share": 0.6489468960577374,
+    "top3_brand_revenue_share": 0.3570838561981948,
+    "new_180d_revenue_share": 0.6015198442001136
+  },
+  "limitations": [
+    "关键词搜索趋势、Google Trends、Review VOC 未在数据包中提供。",
+    "Products 月度快照为卖家精灵样本口径，不代表 Amazon 全市场。",
+    "父ASIN去重采用同父ASIN最高销售额代表行，属于保守口径。"
+  ]
+}

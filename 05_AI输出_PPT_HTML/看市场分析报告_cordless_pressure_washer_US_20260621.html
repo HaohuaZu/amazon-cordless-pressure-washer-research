@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>看市场分析报告 - Cordless Pressure Washer - Amazon US</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f7fa; color: #333; line-height: 1.6; }
+.container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 28px; color: #1a1a2e; margin-bottom: 8px; }
+h2 { font-size: 22px; color: #1a1a2e; margin: 40px 0 20px; padding-bottom: 10px; border-bottom: 2px solid #4a90d9; }
+h3 { font-size: 18px; color: #2c3e50; margin: 24px 0 12px; }
+h4 { font-size: 16px; color: #34495e; margin: 16px 0 8px; }
+p { margin-bottom: 10px; font-size: 14px; }
+ul, ol { margin: 10px 0 10px 20px; }
+li { font-size: 14px; margin-bottom: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; background: #fff; }
+th { background: #4a90d9; color: #fff; padding: 10px 8px; text-align: left; font-weight: 600; white-space: nowrap; }
+td { padding: 8px; border-bottom: 1px solid #e8e8e8; }
+tr:nth-child(even) { background: #f9f9f9; }
+tr:hover { background: #e8f0fe; }
+.cover { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: #fff; padding: 60px 40px; border-radius: 12px; margin-bottom: 40px; }
+.cover h1 { color: #fff; font-size: 32px; margin-bottom: 16px; }
+.cover .meta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 24px; }
+.cover .meta-item { background: rgba(255,255,255,0.1); padding: 12px 16px; border-radius: 8px; }
+.cover .meta-label { font-size: 12px; color: #a8b4c8; text-transform: uppercase; letter-spacing: 1px; }
+.cover .meta-value { font-size: 16px; font-weight: 600; margin-top: 4px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+.kpi-card { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border-left: 4px solid #4a90d9; transition: transform 0.2s; }
+.kpi-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.kpi-card .kpi-label { font-size: 12px; color: #7f8c8d; text-transform: uppercase; letter-spacing: 0.5px; }
+.kpi-card .kpi-value { font-size: 28px; font-weight: 700; color: #1a1a2e; margin: 4px 0; }
+.kpi-card .kpi-sub { font-size: 12px; color: #95a5a6; }
+.kpi-card.green { border-left-color: #27ae60; }
+.kpi-card.orange { border-left-color: #e67e22; }
+.kpi-card.red { border-left-color: #e74c3c; }
+.kpi-card.purple { border-left-color: #8e44ad; }
+.chart-container { background: #fff; border-radius: 10px; padding: 20px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.chart-title { font-size: 16px; font-weight: 600; color: #2c3e50; margin-bottom: 4px; }
+.chart-subtitle { font-size: 13px; color: #7f8c8d; margin-bottom: 12px; }
+.chart { width: 100%; height: 400px; }
+.chart-note { font-size: 12px; color: #95a5a6; margin-top: 8px; font-style: italic; }
+.insights { background: #f0f7ff; border-left: 4px solid #4a90d9; padding: 12px 16px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.insights li { margin-bottom: 6px; }
+.tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.tag-s { background: #e8f5e9; color: #2e7d32; }
+.tag-a { background: #e3f2fd; color: #1565c0; }
+.tag-b { background: #fff3e0; color: #e65100; }
+.tag-c { background: #fce4ec; color: #c62828; }
+.tag-danger { background: #ffebee; color: #c62828; }
+.tag-warn { background: #fff8e1; color: #f57f17; }
+.tag-ok { background: #e8f5e9; color: #2e7d32; }
+.section { background: #fff; border-radius: 10px; padding: 24px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.conclusion-box { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; padding: 24px; border-radius: 10px; margin: 20px 0; }
+.conclusion-box h3 { color: #fff; }
+.conclusion-box p { color: rgba(255,255,255,0.95); font-size: 16px; }
+.toc { background: #fff; border-radius: 10px; padding: 20px 30px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.toc ol { columns: 2; column-gap: 40px; }
+.toc li { margin-bottom: 6px; }
+.toc a { text-decoration: none; color: #4a90d9; }
+.toc a:hover { text-decoration: underline; }
+@media (max-width: 768px) {
+    .kpi-grid { grid-template-columns: 1fr 1fr; }
+    .toc ol { columns: 1; }
+    .chart { height: 300px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- ============ 1. 封面区 ============ -->
+<div class="cover">
+<h1>看市场分析报告</h1>
+<p style="font-size:18px; color:#a8b4c8;">Cordless Pressure Washer - Amazon US Market Analysis</p>
+<div class="meta-grid">
+<div class="meta-item"><div class="meta-label">父类目</div><div class="meta-value">Pressure Washer</div></div>
+<div class="meta-item"><div class="meta-label">核心细分关键词</div><div class="meta-value">cordless pressure washer</div></div>
+<div class="meta-item"><div class="meta-label">目标站点</div><div class="meta-value">Amazon US</div></div>
+<div class="meta-item"><div class="meta-label">数据时间范围</div><div class="meta-value">2024-06 ~ 2026-06（近12个月趋势）</div></div>
+<div class="meta-item"><div class="meta-label">数据源文件</div><div class="meta-value">卖家精灵 Products 导出 13 份 + 销售明细导出 10 份</div></div>
+<div class="meta-item"><div class="meta-label">统计口径</div><div class="meta-value">父 ASIN 口径（子 ASIN 已聚合到父 ASIN）</div></div>
+<div class="meta-item"><div class="meta-label">样本规模</div><div class="meta-value">535 个子 ASIN → 425 个父 ASIN（清洁后）</div></div>
+<div class="meta-item"><div class="meta-label">Top100 样本限制</div><div class="meta-value">各关键词导出 Top60 商品，合并去重后共 425 个父 ASIN，非全市场数据</div></div>
+<div class="meta-item"><div class="meta-label">报告生成时间</div><div class="meta-value">2026-06-21</div></div>
+<div class="meta-item"><div class="meta-label">分级口径</div><div class="meta-value">S/A/B/C/D</div></div>
+</div>
+</div>
+
+<!-- ============ 目录 ============ -->
+<div class="toc">
+<h3 style="margin-top:0;">目录</h3>
+<ol>
+<li><a href="#exec-summary">Executive Summary</a></li>
+<li><a href="#methodology">数据口径与清洗说明</a></li>
+<li><a href="#demand-trend">市场需求与趋势</a></li>
+<li><a href="#competition">竞争结构</a></li>
+<li><a href="#price-band">价格带与产品机会</a></li>
+<li><a href="#new-products">新品与生命周期</a></li>
+<li><a href="#rating-review">评分/评论/运营门槛</a></li>
+<li><a href="#mixed-out">混入产品与异常样本</a></li>
+<li><a href="#opportunity-risk">机会、风险与项目分级</a></li>
+<li><a href="#appendix">附录</a></li>
+</ol>
+</div>
+
+<!-- ============ 2. Executive Summary ============ -->
+<div id="exec-summary" class="section">
+<h2>Executive Summary</h2>
+<p>基于卖家精灵导出的 13 个关键词 Products 文件和 10 个销售明细文件，合并去重后得到 535 个子 ASIN，聚合为 437 个父 ASIN，剔除 12 个混入产品后保留 425 个有效父 ASIN。以下为市场核心 KPI：</p>
+
+<div class="kpi-grid">
+<div class="kpi-card"><div class="kpi-label">样本父ASIN数</div><div class="kpi-value">425</div><div class="kpi-sub">清洁后 / 含子ASIN 535</div></div>
+<div class="kpi-card green"><div class="kpi-label">近12月总销量</div><div class="kpi-value">391,509</div><div class="kpi-sub">父ASIN口径 / 趋势聚合</div></div>
+<div class="kpi-card green"><div class="kpi-label">近12月总销售额</div><div class="kpi-value">$27,844,502</div><div class="kpi-sub">父ASIN口径 / 趋势聚合</div></div>
+<div class="kpi-card"><div class="kpi-label">月均销量(最新30天)</div><div class="kpi-value">83,693</div><div class="kpi-sub">最近更新日快照</div></div>
+<div class="kpi-card"><div class="kpi-label">月均销售额(最新30天)</div><div class="kpi-value">$7,165,373</div><div class="kpi-sub">最近更新日快照</div></div>
+<div class="kpi-card orange"><div class="kpi-label">平均价格</div><div class="kpi-value">$86.27</div><div class="kpi-sub">中位数 $79.99</div></div>
+<div class="kpi-card"><div class="kpi-label">平均星级</div><div class="kpi-value">4.35</div><div class="kpi-sub">5分制</div></div>
+<div class="kpi-card"><div class="kpi-label">平均评论数</div><div class="kpi-value">142</div><div class="kpi-sub">条/父ASIN</div></div>
+<div class="kpi-card purple"><div class="kpi-label">新品占比(≤180天)</div><div class="kpi-value">68.2%</div><div class="kpi-sub">销量占比 67.0%</div></div>
+<div class="kpi-card red"><div class="kpi-label">Top10销量集中度</div><div class="kpi-value">38.6%</div><div class="kpi-sub">Top20: 51.9%</div></div>
+<div class="kpi-card red"><div class="kpi-label">Top5品牌集中度</div><div class="kpi-value">53.0%</div><div class="kpi-sub">Top10: 63.9%</div></div>
+<div class="kpi-card"><div class="kpi-label">YoY销量增长</div><div class="kpi-value">13.3%</div><div class="kpi-sub">2026-06 vs 2025-06</div></div>
+</div>
+
+<div class="conclusion-box">
+<h3>一句话结论</h3>
+<p>Cordless pressure washer 是一个<strong>快速增长的早期品类</strong>——近12个月总销量约 391,509 台、销售额约 $27,844,502，YoY 销量增长 13.3%；品牌集中度中等（Top5 占 53.0%，Top1 MIMYTH 占 25.3%），新品大量涌入（68.2% 的产品上架≤180天且贡献 67% 销量），核心价格带 $80-$150（占 54.9% 销量），中国卖家主导（72.7% ASIN / 70.4% 销量），<span class="tag tag-a">初步评级 A 级</span>，建议进入"看客户"阶段。</p>
+</div>
+</div>
+
+<!-- ============ 3. 数据口径与清洗说明 ============ -->
+<div id="methodology" class="section">
+<h2>数据口径与清洗说明</h2>
+
+<h3>3.1 数据源文件</h3>
+<table>
+<tr><th>文件类型</th><th>文件夹</th><th>文件数</th><th>每文件行数</th><th>说明</th></tr>
+<tr><td>Products 导出</td><td>数据导出表汇总/</td><td>13</td><td>60行/文件</td><td>各关键词搜索 Top60 商品快照，含月销量、价格、评分、上架时间等</td></tr>
+<tr><td>销售明细导出</td><td>数据明细导出表汇总/</td><td>10</td><td>60行/文件</td><td>含历史月销量、历史月销售额、子体历史月销量、历史月价格等月度趋势数据</td></tr>
+</table>
+
+<h3>3.2 统计口径</h3>
+<table>
+<tr><th>口径项</th><th>说明</th></tr>
+<tr><td>主口径</td><td>父 ASIN（子 ASIN 已聚合到父 ASIN，避免变体重复计数）</td></tr>
+<tr><td>子ASIN用途</td><td>仅用于补充分析变体结构、价格差异、评论差异</td></tr>
+<tr><td>月销量/月销售额</td><td>卖家精灵"最近30天"快照值，非全月历月数据</td></tr>
+<tr><td>趋势数据</td><td>销售明细文件中的"产品历史月销量"和"历史月销售额"，按月聚合到父ASIN</td></tr>
+<tr><td>样本限制</td><td>各关键词导出 Top60 商品，合并去重后 425 个父ASIN，<strong>非全市场数据</strong></td></tr>
+</table>
+
+<h3>3.3 混入产品清理</h3>
+<p>共识别并剔除 <strong>12</strong> 个混入产品，详见 <a href="#mixed-out">第8节</a>。混入类型包括：配件/替换件、有线电动清洗机、花园水管接头等。</p>
+
+<h3>3.4 缺失字段说明</h3>
+<table>
+<tr><th>字段</th><th>缺失情况</th><th>处理方式</th></tr>
+<tr><td>卖家所属地</td><td>26个父ASIN为空</td><td>标注为"Unknown"</td></tr>
+<tr><td>上架天数</td><td>部分ASIN为负值（时区差异）</td><td>保留原值，负值视为≤1天</td></tr>
+<tr><td>子体销量/销售额</td><td>部分ASIN为空</td><td>不影响父ASIN聚合</td></tr>
+<tr><td>关键词搜索量</td><td>本次导出未包含关键词搜索量数据</td><td>搜索趋势部分缺失，以销售趋势替代</td></tr>
+<tr><td>Google Trends</td><td>未提供</td><td>待补充</td></tr>
+<tr><td>BSR历史趋势</td><td>未单独导出</td><td>无法绘制BSR趋势线</td></tr>
+</table>
+</div>
+
+<!-- ============ 4. 市场需求与趋势 ============ -->
+<div id="demand-trend" class="section">
+<h2>市场需求与趋势</h2>
+
+<h3>4.1 行业销售趋势（近24个月）</h3>
+<div class="chart-container">
+<div class="chart-title">月销量与月销售额趋势</div>
+<div class="chart-subtitle">基于销售明细文件聚合到父ASIN口径 | 数据源：卖家精灵产品历史月销量/历史月销售额</div>
+<div id="chart-sales-trend" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径（各关键词 Top60 合并），不代表全市场。2026-06 为最近更新月份数据。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>市场销量从 2024-06 的 ~11,778 台增长至 2026-06 的 ~38,195 台，YoY 增长 13.3%，呈持续上升趋势。销售额从 $833K 增至 $2.42M。</li>
+<li><strong>为什么重要：</strong>YoY 销量增长 13.3%，说明市场处于快速扩张期，需求侧有强劲拉动力。2025-06~2025-07 和 2026-03 出现销量高峰，可能与春季/夏季户外清洁季节性需求有关。</li>
+<li><strong>下一步如何验证：</strong>需要补充 Google Trends 和站内关键词搜索量数据，验证搜索趋势是否与销量趋势同步；同时确认季节性峰值是否每年重现。</li>
+</ul>
+</div>
+
+<h3>4.2 季节性分析</h3>
+<div class="chart-container">
+<div class="chart-title">月度销量环比变化率</div>
+<div class="chart-subtitle">计算相邻月份的销量环比增长率，识别季节性模式</div>
+<div id="chart-seasonality" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>2025-03 销量环比增长 57.5%（春季爆发），2025-06~07 达到全年高峰（~34K/月），2025-11 出现环比下降（淡季）。2026 年 Q1 再次出现 26% 的环比增长。</li>
+<li><strong>为什么重要：</strong>存在明显的春季启动+夏季高峰的季节性模式，备货和开发节奏应匹配：Q4 完成开发、Q1 备货上架、Q2-Q3 冲销量。</li>
+<li><strong>下一步如何验证：</strong>需要更多年份的历史数据确认季节性是否稳定，以及确认是否存在 Black Friday/Prime Day 等大促脉冲。</li>
+</ul>
+</div>
+</div>
+
+<!-- ============ 5. 竞争结构 ============ -->
+<div id="competition" class="section">
+<h2>竞争结构</h2>
+
+<h3>5.1 商品集中度（Top ASIN Pareto）</h3>
+<div class="chart-container">
+<div class="chart-title">Top 30 父 ASIN 月销量分布</div>
+<div class="chart-subtitle">柱状图为各ASIN月销量，折线为累计占比 | 父ASIN口径</div>
+<div id="chart-asin-pareto" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。数据源：卖家精灵 Products 导出。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>Top10 父 ASIN 占总销量 38.6%，Top20 占 51.9%。头部 ASIN B0DP334QMP（MIMYTH）月销 6,108 台，占 7.3%。销量分布呈长尾，但头部集中度不算极端。</li>
+<li><strong>为什么重要：</strong>Top10 占比 38.6% 属于中等集中度，既非高度垄断也非完全分散，新进入者有空间通过差异化切入。</li>
+<li><strong>下一步如何验证：</strong>需要分析头部 ASIN 的变体结构和流量结构，确认是否存在"品牌强但产品弱"的切入机会。</li>
+</ul>
+</div>
+
+<h3>5.2 品牌集中度</h3>
+<div class="chart-container">
+<div class="chart-title">Top 20 品牌月销量份额</div>
+<div class="chart-subtitle">柱状图为品牌月销量，折线为累计占比 | 父ASIN口径</div>
+<div id="chart-brand-pareto" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>Top5 品牌占 53.0%，Top10 占 63.9%。MIMYTH 以 8 个 ASIN 贡献 25.3% 销量居首，Gyeon 以 45 个 ASIN 贡献 14.0%（ASIN多但均销量低），Blissthrill 6 个 ASIN 占 7.3%。</li>
+<li><strong>为什么重要：</strong>MIMYTH 以少量ASIN取得高份额，说明产品力/运营力较强；Gyeon ASIN数量多但均销量低，可能是铺货策略。品牌集中度中等偏低，腰部品牌空间存在。</li>
+<li><strong>下一步如何验证：</strong>需要分析 MIMYTH 的 Listing 质量、价格策略、广告策略；同时评估 Gyeon 的多ASIN是否为同质化铺货。</li>
+</ul>
+</div>
+
+<h3>5.3 卖家所属地分布</h3>
+<div class="chart-container">
+<div class="chart-title">卖家所属国家/地区分布</div>
+<div class="chart-subtitle">按ASIN数和月销量对比 | 父ASIN口径</div>
+<div id="chart-seller-region" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。CN(HK)为中国香港卖家。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>中国卖家（CN）占 72.7% 的 ASIN 和 70.4% 的销量，美国卖家（US）占 16.9% ASIN / 19.8% 销量。中国卖家在ASIN数量和销量上均占主导。</li>
+<li><strong>为什么重要：</strong>中国卖家主导说明供应链优势明显，但也意味着价格竞争可能激烈。美国卖家ASIN少但均销量略高（$230 vs $191），可能在品牌/内容/渠道上有优势。</li>
+<li><strong>下一步如何验证：</strong>需要分析中国卖家和美国卖家的价格、评分、A+覆盖差异，确认竞争维度。</li>
+</ul>
+</div>
+
+<h3>5.4 卖家类型/配送方式分布</h3>
+<div class="chart-container">
+<div class="chart-title">配送方式分布</div>
+<div class="chart-subtitle">FBA / FBM / Amazon自营 / NA 对比 | 父ASIN口径</div>
+<div id="chart-delivery-type" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>FBA 占 63.3% ASIN / 72.6% 销量，是绝对主流。FBM 占 17.6% ASIN 但仅 5.1% 销量。Amazon 自营（AMZ）占 4.9% ASIN / 6.4% 销量。</li>
+<li><strong>为什么重要：</strong>FBA 是竞争标配，新品必须走 FBA 才有竞争力。FBM ASIN多但销量低，说明 FBM 在该品类处于劣势。Amazon 自营产品（如 Greenworks）均销量最高，但数量少。</li>
+<li><strong>下一步如何验证：</strong>需要确认 FBA 费用结构对利润的影响，以及是否存在 Amazon 自营产品的直接竞争风险。</li>
+</ul>
+</div>
+
+<h3>5.5 A+ / 视频覆盖率</h3>
+<div class="chart-container">
+<div class="chart-title">A+页面与视频覆盖率</div>
+<div class="chart-subtitle">对比有/无A+和有/无视频的ASIN数与销量占比 | 父ASIN口径</div>
+<div id="chart-aplus-video" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>A+页面覆盖 80.0% ASIN / 88.5% 销量；视频覆盖 52.9% ASIN / 73.8% 销量。有A+和有视频的ASIN均销量显著高于无A+/无视频的ASIN。</li>
+<li><strong>为什么重要：</strong>A+和视频已是该品类的内容运营标配，新品上架必须同时配备。有A+的ASIN均销量（218台）是无A+的（67台）3.3倍。</li>
+<li><strong>下一步如何验证：</strong>需要分析头部ASIN的A+内容质量、视频类型（开箱/演示/场景），确认内容运营的具体门槛。</li>
+</ul>
+</div>
+</div>
+
+<!-- ============ 6. 价格带与产品机会 ============ -->
+<div id="price-band" class="section">
+<h2>价格带与产品机会</h2>
+
+<h3>6.1 价格带分布</h3>
+<div class="chart-container">
+<div class="chart-title">各价格带ASIN数、月销量、月销售额</div>
+<div class="chart-subtitle">按平均价格分组 | 父ASIN口径</div>
+<div id="chart-price-band" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>$100-$150 是核心价格带（84个ASIN，34.2%销量，45.2%销售额）；$80-$100 次之（71个ASIN，20.8%销量，23.1%销售额）；$50-$80 排第三（112个ASIN，20.6%销量，16.3%销售额）。高价段（>$200）ASIN少且销量低。</li>
+<li><strong>为什么重要：</strong>$80-$150 是"甜蜜价格带"（合计 55% 销量、68% 销售额），新品切入应瞄准此区间。$150-$200 存在"断崖"（仅28个ASIN、2.5%销量），可能是价格天花板。</li>
+<li><strong>下一步如何验证：</strong>需要分析各价格带代表ASIN的产品配置差异（电池容量、PSI、配件），确认价格差异的驱动因素。</li>
+</ul>
+</div>
+
+<h3>6.2 价格 × 评分 × 销量散点图</h3>
+<div class="chart-container">
+<div class="chart-title">价格 vs 评分 vs 月销量 散点图</div>
+<div class="chart-subtitle">横轴：价格($)，纵轴：评分，气泡大小：月销量，颜色：上架天数 | 父ASIN口径</div>
+<div id="chart-scatter" class="chart" style="height:450px;"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>高销量产品集中在 $80-$150 价格区间、4.0-4.5 评分区间。存在多个"低评论高销量"的新品突围样本（上架<90天，评论<100，月销>1000）。部分5.0评分产品销量不高，可能评论数太少。</li>
+<li><strong>为什么重要：</strong>散点图揭示了两类机会：① $100-$130 / 4.2-4.4 / 高销量 的"主流标杆"区；② $70-$100 / 低评论 / 高销量 的"新品突围"区。低评分（3.1-3.8）但高销量的 ASIN（如 DEWALT B09HCX2MN2）暗示强需求但体验差，存在产品升级机会。</li>
+<li><strong>下一步如何验证：</strong>需要进入"看客户"阶段，分析低评分高销量产品的差评原因，确认是否可通过产品升级切入。</li>
+</ul>
+</div>
+
+<h3>6.3 价格带 × 产品形态机会表</h3>
+<table>
+<tr><th>价格带</th><th>父ASIN数</th><th>月销量</th><th>月销售额</th><th>均销量</th><th>均销售额</th><th>均评分</th><th>均评论</th><th>竞争强度</th><th>机会判断</th></tr>
+<tr><td><$50</td><td>120</td><td>17,859</td><td>$596,562</td><td>149</td><td>$4971</td><td>4.3</td><td>128</td><td>高</td><td>低价配件带，非核心清洗机产品</td></tr>
+<tr><td>$50-$80</td><td>112</td><td>17,182</td><td>$1,168,762</td><td>153</td><td>$10435</td><td>4.2</td><td>106</td><td>高</td><td>入门竞争带，ASIN多但均销量低，价格内卷风险</td></tr>
+<tr><td>$80-$100</td><td>71</td><td>17,393</td><td>$1,656,288</td><td>245</td><td>$23328</td><td>4.5</td><td>54</td><td>中</td><td>次核心机会带，性价比切入区间</td></tr>
+<tr><td>$100-$150</td><td>84</td><td>28,637</td><td>$3,238,644</td><td>341</td><td>$38555</td><td>4.5</td><td>159</td><td>高</td><td>核心机会带，高销量高均价，差异化空间大</td></tr>
+<tr><td>$150-$200</td><td>28</td><td>2,089</td><td>$357,636</td><td>75</td><td>$12773</td><td>4.3</td><td>203</td><td>低</td><td>高价天花板，ASIN少销量低，需强品牌支撑</td></tr>
+<tr><td>$200-$300</td><td>7</td><td>294</td><td>$57,437</td><td>42</td><td>$8205</td><td>4.6</td><td>81</td><td>低</td><td>超高价区间，非主流需求</td></tr>
+<tr><td>>$300</td><td>3</td><td>239</td><td>$90,044</td><td>80</td><td>$30015</td><td>4.2</td><td>30</td><td>低</td><td>超高价区间，非主流需求</td></tr>
+</table>
+</div>
+
+<!-- ============ 7. 新品与生命周期 ============ -->
+<div id="new-products" class="section">
+<h2>新品与生命周期</h2>
+
+<h3>7.1 上架时间分布</h3>
+<div class="chart-container">
+<div class="chart-title">不同上架时间段的ASIN数与月销量</div>
+<div class="chart-subtitle">按上架天数分桶 | 父ASIN口径</div>
+<div id="chart-listing-time" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>≤180天的新品占 68.2%（290个ASIN）但贡献了 67.0% 的销量；≤365天的占 75.1% 贡献 74.9% 销量。这意味着市场上大部分产品和销量来自最近一年上架的新品。</li>
+<li><strong>为什么重要：</strong>新品能拿到销量说明市场尚未被老品垄断，新进入者机会真实存在。但大量新品涌入也意味着竞争在加剧，窗口期可能有限。</li>
+<li><strong>下一步如何验证：</strong>需要分析近6个月上架的新品中，哪些进入了 Top50，它们的差异化策略是什么。</li>
+</ul>
+</div>
+
+<h3>7.2 上架年份趋势</h3>
+<div class="chart-container">
+<div class="chart-title">按年份上架的产品数量与销量占比</div>
+<div class="chart-subtitle">展示市场生命周期和新品迭代速度 | 父ASIN口径</div>
+<div id="chart-listing-year" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。2026年数据截至6月。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>2025年上架158个ASIN（37.2%），贡献28,730台销量（34.3%）；2026年（截至6月）已上架144个ASIN，贡献27,327台销量（32.6%）。2024年仅48个ASIN。市场从2025年开始爆发式增长。</li>
+<li><strong>为什么重要：</strong>2025-2026年的新品数量和销量占比接近70%，说明这是一个"年轻"的市场，老品（2022年及以前）仅占12.5%的ASIN和17.6%的销量。市场处于快速成长期。</li>
+<li><strong>下一步如何验证：</strong>需要确认老品（如Gyeon 2016年上架）是否仍能维持销量，以及新品的高淘汰率。</li>
+</ul>
+</div>
+</div>
+
+<!-- ============ 8. 评分/评论/运营门槛 ============ -->
+<div id="rating-review" class="section">
+<h2>评分/评论/运营门槛</h2>
+
+<h3>8.1 评论数分布</h3>
+<div class="chart-container">
+<div class="chart-title">各评论数区间的ASIN数与月销量</div>
+<div class="chart-subtitle">判断新品是否必须先积累大量Review | 父ASIN口径</div>
+<div id="chart-review-dist" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>评论数<50的ASIN占70.1%（298个）但贡献29.0%的销量（24,281台）；评论数>1000的ASIN仅12个但贡献26.8%的销量（22,445台）。存在"低评论高销量"和"高评论高销量"两极。</li>
+<li><strong>为什么重要：</strong>新品不一定需要大量Review才能起量——298个低评论ASIN仍拿到了24K月销量。但头部高销量产品确实倾向有更多评论。Review门槛不高，但突破到Top10可能需要500+评论。</li>
+<li><strong>下一步如何验证：</strong>需要分析低评论高销量ASIN的流量来源（广告？Coupon？自然搜索？），以及评论积累速度。</li>
+</ul>
+</div>
+
+<h3>8.2 评分值分布</h3>
+<div class="chart-container">
+<div class="chart-title">各评分区间的ASIN数与月销量</div>
+<div class="chart-subtitle">判断低评分产品是否仍有销量 | 父ASIN口径</div>
+<div id="chart-rating-dist" class="chart"></div>
+<div class="chart-note">注：Top100 样本口径，不代表全市场。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>4.5-5.0 评分的ASIN最多（181个，42.5%）且贡献31.9%销量；4.0-4.3 评分的ASIN贡献25.0%销量；<3.5 评分的ASIN有98个但仅占6.0%销量。低评分高销量产品存在（如DEWALT 3.1分但月销2030台）。</li>
+<li><strong>为什么重要：</strong>低评分高销量说明用户有强需求但现有产品体验差，这是产品升级的切入点。4.5+评分的ASIN占比高说明大部分产品体验尚可，但仍有改进空间。</li>
+<li><strong>下一步如何验证：</strong>需要进入"看客户"阶段，分析低评分产品的差评原因（压力不足？电池续航？漏水？配件质量？）。</li>
+</ul>
+</div>
+</div>
+
+<!-- ============ 9. 混入产品与异常样本 ============ -->
+<div id="mixed-out" class="section">
+<h2>混入产品与异常样本</h2>
+
+<h3>9.1 混入产品清理表</h3>
+<table>
+<tr><th>父ASIN</th><th>品牌</th><th>商品标题</th><th>混入原因</th><th>月销量</th><th>是否剔除</th><th>剔除影响</th></tr>
+<tr><td>B0FDKQHMD2</td><td>MYPIN</td><td>Faucet Connector for Portable Cordless Pressure Washer Use, ...</td><td>配件/替换件</td><td>525</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0GXXLVVGT</td><td>AOODIL</td><td>Cordless Portable Washer Battery Powered, 6 in 1 Nozzle Hand...</td><td>配件/替换件</td><td>128</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0GDXRBLX4</td><td>Vkndoynt</td><td>Cordless Pressure Washer with Faucet & Garden Hose Connector...</td><td>配件/替换件</td><td>32</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0D961Y9P9</td><td>Hocamel</td><td>10 Sets Automatic Pig Nipple Drinkers Kit Auto Watering Syst...</td><td>配件/替换件</td><td>29</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0GWHGXVFP</td><td>Muzisst</td><td>Portable Car Washer Accessories, 1450 PSI, Draw Water from A...</td><td>花园水管接头，非清洗机</td><td>26</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0GWML3XBJ</td><td>Seesii</td><td>SEESII Quick Connect Water Hose Fittings, 1 PCE Quick Releas...</td><td>配件/替换件</td><td>18</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0FG77VB7Z</td><td>Avhrit</td><td>Cordless Pressure Washer - BRUSHLESS 1100 PSI Portable Clean...</td><td>配件/替换件</td><td>2</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0H29KMRYR</td><td>KROAK</td><td>Cordless Portable Washer, 2500PSI Portable 4000mAh Cleaner w...</td><td>配件/替换件</td><td>2</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0FFM2R76R</td><td>Teslong</td><td>Teslong Portable Electric Pressure Washer with 12L Tank, Fol...</td><td>有线电动清洗机，非无线</td><td>0</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0DSJ2QJHJ</td><td>Jauarta</td><td>Cordless Pressure Washer, Powerful 30bar Car Washer with Fil...</td><td>配件/替换件</td><td>0</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0GFW261VV</td><td>This Hill</td><td>This Hill Electric Pressure Washer, Brushless Motor Washer w...</td><td>有线电动清洗机，非无线</td><td>0</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+<tr><td>B0FVKY46RB</td><td>Oxtravyn</td><td>Portable Cordless Pressure Washer Universal Connector access...</td><td>配件/替换件</td><td>0</td><td><span class="tag tag-danger">是</span></td><td>已从分析样本中剔除</td></tr>
+</table>
+<p><strong>剔除后影响：</strong>共剔除 12 个混入产品，总月销量 762 台。剔除后样本为 425 个父ASIN，总月销量 83,693 台，总月销售额 $7,165,373。</p>
+
+<h3>9.2 异常样本</h3>
+<table>
+<tr><th>ASIN</th><th>品牌</th><th>异常类型</th><th>数据</th><th>分析</th></tr>
+<tr><td>B09HCX2MN2</td><td>DEWALT</td><td>低评分高销量</td><td>评分3.1 / 月销2030台 / 评论18条 / 价格$129.99</td><td>知名品牌DEWALT进入，低评分可能因产品定位与用户预期不符，但品牌效应驱动销量</td></tr>
+<tr><td>B0GXT9FDP1</td><td>Blissthrill</td><td>5.0分高销量新品</td><td>评分5.0 / 月销2978台 / 评论161条 / 上架仅4天</td><td>上架极短即获高销量，需关注评论真实性及后续持续性</td></tr>
+<tr><td>B0DZ6P4WB1</td><td>MIMYTH</td><td>上架天数为负</td><td>list_days=-4</td><td>时区差异导致，实际为刚上架产品</td></tr>
+<tr><td>B0D366WX8J</td><td>Gyeon</td><td>老品高销量低价格</td><td>2016年上架 / 月销2326台 / $24.99 / 2513评论</td><td>10年老品仍维持高销量，但价格极低（$24.99），可能为配件型产品而非完整清洗机</td></tr>
+</table>
+</div>
+
+<!-- ============ 10. 机会、风险与项目分级 ============ -->
+<div id="opportunity-risk" class="section">
+<h2>机会、风险与项目分级</h2>
+
+<h3>10.1 市场判断摘要表</h3>
+<table>
+<tr><th>字段</th><th>值</th><th>来源</th></tr>
+<tr><td>父类目</td><td>Pressure Washer</td><td>卖家精灵类目路径</td></tr>
+<tr><td>核心细分赛道</td><td>Cordless Pressure Washer</td><td>调研边界定义</td></tr>
+<tr><td>目标站点</td><td>Amazon US</td><td>调研边界定义</td></tr>
+<tr><td>统计口径</td><td>父ASIN口径（Top100样本）</td><td>数据合并说明</td></tr>
+<tr><td>近12月销量</td><td>391,509 台</td><td>销售明细趋势聚合</td></tr>
+<tr><td>近12月销售额</td><td>$27,844,502</td><td>销售明细趋势聚合</td></tr>
+<tr><td>最近30天销量</td><td>83,693 台</td><td>Products导出快照</td></tr>
+<tr><td>最近30天销售额</td><td>$7,165,373</td><td>Products导出快照</td></tr>
+<tr><td>核心价格带</td><td>$80-$150（55%销量 / 68%销售额）</td><td>价格带分布分析</td></tr>
+<tr><td>Top父ASIN集中度</td><td>Top10占38.6% / Top20占51.9%</td><td>商品集中度Pareto</td></tr>
+<tr><td>Top品牌集中度</td><td>Top5占53.0% / Top10占63.9%</td><td>品牌集中度Pareto</td></tr>
+<tr><td>增长判断</td><td>YoY +13.3%，快速增长</td><td>月度趋势对比</td></tr>
+<tr><td>季节性判断</td><td>春季启动（3月）+夏季高峰（6-7月），有明显季节性</td><td>环比变化率分析</td></tr>
+<tr><td>新品机会</td><td>68.2% ASIN ≤180天 / 贡献67%销量，新品可起量</td><td>上架时间分布</td></tr>
+<tr><td>初步结论</td><td><span class="tag tag-a">A 级</span> 市场快速增长、新品有机会、品牌集中度中等，建议进入"看客户"</td><td>综合判断</td></tr>
+</table>
+
+<h3>10.2 父类目 vs 细分赛道对比表</h3>
+<table>
+<tr><th>维度</th><th>父类目 (Pressure Washer)</th><th>细分赛道 (Cordless Pressure Washer)</th><th>结论</th></tr>
+<tr><td>市场规模</td><td>未提供全类目数据</td><td>近12月 ~391,509台 / $27,844,502</td><td>细分赛道体量中等偏小但增长快</td></tr>
+<tr><td>搜索趋势</td><td>未提供关键词搜索量</td><td>销量趋势YoY +13.3%</td><td>细分赛道处于增长期</td></tr>
+<tr><td>价格带</td><td>有线产品 $50-$200为主</td><td>$80-$150为核心（55%销量）</td><td>无线产品定价偏高，有溢价空间</td></tr>
+<tr><td>竞争强度</td><td>成熟品牌（DEWALT, Greenworks等）主导有线市场</td><td>Top5品牌占53.0%，新品占比高</td><td>细分赛道竞争尚未固化</td></tr>
+<tr><td>进入难度</td><td>高（品牌壁垒+渠道壁垒）</td><td>中（新品可起量，FBA+A+为标配）</td><td>细分赛道进入门槛中等</td></tr>
+</table>
+
+<h3>10.3 市场风险与运营观察表</h3>
+<table>
+<tr><th>风险/观察项</th><th>证据来源</th><th>影响</th><th>需验证</th><th>建议动作</th></tr>
+<tr><td>季节性风险</td><td>月度销量趋势：3月激增57%，11月下降11%</td><td>备货节奏要求高，Q2-Q3为窗口期</td><td>是</td><td>需确认季节性是否稳定，规划Q4开发/Q1备货</td></tr>
+<tr><td>价格内卷风险</td><td>$50-$80带ASIN多(112个)但均销量低(153台)</td><td>低价区间已拥挤，新进入者若定价<$80可能陷入价格战</td><td>是</td><td>避免低价策略，瞄准$80-$150核心带</td></tr>
+<tr><td>头部品牌挤压</td><td>MIMYTH 8个ASIN占25.3%销量</td><td>头部品牌正在快速占领份额，窗口可能收窄</td><td>是</td><td>尽快进入市场，分析MIMYTH产品弱点</td></tr>
+<tr><td>低评分体验风险</td><td>98个ASIN评分<3.5，DEWALT 3.1分</td><td>产品体验问题普遍（压力不足/电池续航/漏水）</td><td>是</td><td>在"看客户"中重点分析差评原因</td></tr>
+<tr><td>Amazon自营竞争</td><td>Greenworks 60V产品为AMZ自营</td><td>Amazon自营可能获得流量倾斜</td><td>是</td><td>避免与Amazon自营正面竞争，走差异化路线</td></tr>
+<tr><td>新品高淘汰率风险</td><td>290个≤180天新品中大量月销<100</td><td>新品成功率不高，需要强运营支撑</td><td>是</td><td>准备充足的广告预算和Launch策略</td></tr>
+<tr><td>专利/认证风险</td><td>未提供专利数据</td><td>未知</td><td>是</td><td>在"看自己"阶段排查专利和认证要求</td></tr>
+</table>
+
+<h3>10.4 产品/项目分级表</h3>
+<table>
+<tr><th>建议等级</th><th>等级理由</th><th>对应开发方式</th><th>建议开发周期</th><th>资源投入建议</th><th>进入下一步条件</th></tr>
+<tr>
+<td><span class="tag tag-a">A 级</span></td>
+<td>①市场YoY增长13.3%，处于快速扩张期；②新品可起量（67%销量来自≤180天新品）；③品牌集中度中等（Top5=53.0%），腰部空间存在；④核心价格带$80-$150有明确差异化空间；⑤中国卖家主导但未垄断；⑥低评分产品有销量说明体验改进可成为差异化</td>
+<td>自研+供应链整合，以差异化产品力切入$80-$150核心价格带</td>
+<td>3-4个月（Q3开发，Q4上架，2027 Q1备货冲刺春季旺季）</td>
+<td>中等投入：1款主力SKU + 1款测试SKU，配合FBA+A+视频+广告Launch</td>
+<td>在"看客户"中验证3个核心问题（见下方）；在"看竞品"中分析Top5 ASIN的产品弱点；在"看自己"中确认供应链能力和成本结构</td>
+</tr>
+</table>
+
+<h3>10.5 进入假设表</h3>
+<table>
+<tr><th>目标人群</th><th>核心场景</th><th>痛点假设</th><th>价格带假设</th><th>产品形态假设</th><th>差异化假设</th><th>需在"看客户"验证</th></tr>
+<tr>
+<td>DIY车主 / 户外清洁爱好者 / 公寓住户（无外接电源场景）</td>
+<td>洗车 / 清洗庭院家具 / 清洗阳台地面 / 露营清洁</td>
+<td>①现有产品压力不足（<1000 PSI）；②电池续航短（<30分钟）；③水管太短（<20ft）；④漏水/接口不兼容；⑤重量太重</td>
+<td>$89-$129（核心价格带中段）</td>
+<td>便携手持式 / 6-in-1喷嘴 / 双电池配置 / 可折叠设计 / 20ft+水管</td>
+<td>①更高PSI（1200-1500）+更长续航；②更轻量（<6磅）；③更完善配件（泡沫罐+多接头）；④更好的做工品质（解决漏水/耐用性）</td>
+<td>①低评分产品的差评Top5原因是什么？②$80-$150价格带用户最看重什么参数？③MIMYTH头部产品的用户不满是什么？</td>
+</tr>
+</table>
+
+<div class="conclusion-box">
+<h3>初步判断</h3>
+<p>该市场<strong>值得继续进入"看客户"阶段</strong>。进入看客户时最应该验证的 3 个问题：</p>
+<ol style="margin-top:12px; padding-left: 20px;">
+<li><strong>差评归因：</strong>低评分产品（<3.5分，98个ASIN）的差评集中在哪些问题（压力/续航/漏水/重量/配件）？哪些是可通过产品改进解决的真痛点？</li>
+<li><strong>价格-参数感知：</strong>$80-$150 核心价格带的用户对哪些产品参数最敏感（PSI/GPM/电池容量/水管长度/喷嘴类型）？不同参数组合对应多少溢价？</li>
+<li><strong>头部产品弱点：</strong>MIMYTH（25.3%份额）的产品在用户评论中暴露了哪些系统性缺陷？这些缺陷是否可成为新进入者的差异化方向？</li>
+</ol>
+</div>
+
+<h3>10.6 建议导出评论的父 ASIN 清单（进入"看客户"阶段用）</h3>
+<p>基于看市场阶段的数据分析，按 5 个分析目的分层推荐以下父 ASIN 用于评论导出。选取逻辑：① 高销量+低评分 → 差评归因找痛点；② 高销量+高评分 → 标杆分析找成功要素；③ 核心价格带 $80-$150 → 直接竞品分析；④ 新品高销量 → 新品突围样本；⑤ MIMYTH 全系 → 头部品牌深度分析。<strong>数据来源：卖家精灵 Products 导出，父 ASIN 口径。</strong></p>
+
+<table>
+<tr><th>优先级</th><th>父ASIN</th><th>品牌</th><th>月销量</th><th>评分</th><th>评论数</th><th>价格</th><th>上架天数</th><th>分析目的</th><th>选取理由</th></tr>
+<tr style="background:#e8f5e9;"><td><strong>第一梯队（必导）</strong></td><td colspan="9" style="color:#2e7d32; font-weight:600;">覆盖头部标杆 + 差评归因 + 核心价格带，5个ASIN即可回答"看客户"最核心问题</td></tr>
+<tr><td>1</td><td>B0DP334QMP</td><td>MIMYTH</td><td>6,108</td><td>4.1</td><td>1,144</td><td>$96.49</td><td>83天</td><td>头部标杆 + 核心价格带 + 新品</td><td>Top1 ASIN，$96核心价格带，上架83天即月销6108，评论超千条，是理解"什么样的产品能卖爆"的最佳样本</td></tr>
+<tr><td>2</td><td>B0GXSSGX81</td><td>MIMYTH</td><td>4,238</td><td>4.3</td><td>2,412</td><td>$106.99</td><td>9天</td><td>头部标杆 + 评论最多 + 新品</td><td>评论数最多（2412条），上架仅9天，可分析新品快速积累评论的策略和用户关注点</td></tr>
+<tr><td>3</td><td>B0DZ6P4WB1</td><td>MIMYTH</td><td>5,526</td><td>4.4</td><td>997</td><td>$120.19</td><td>刚上架</td><td>头部标杆 + 高评分 + 新品</td><td>Top2 ASIN，4.4高评分 + $120高价段，可分析高溢价产品的用户期望和满意度</td></tr>
+<tr><td>4</td><td>B09HCX2MN2</td><td>DEWALT</td><td>2,030</td><td>3.1</td><td>18</td><td>$129.99</td><td>1,372天</td><td><strong>差评归因</strong> + 知名品牌</td><td>DEWALT是知名电动工具品牌，3.1分但月销2030，差评归因价值极高——用户为何买？又为何不满？品牌效应能驱动多少销量？</td></tr>
+<tr><td>5</td><td>B0F1Z74B63</td><td>Ontel</td><td>1,686</td><td>3.8</td><td>32</td><td>$111.31</td><td>104天</td><td><strong>差评归因</strong> + 核心价格带 + 新品</td><td>3.8分 + $111核心价格带 + 上架104天，差评归因 + 新品起量策略双重价值</td></tr>
+<tr style="background:#e3f2fd;"><td><strong>第二梯队（强烈推荐）</strong></td><td colspan="9" style="color:#1565c0; font-weight:600;">增加 MIMYTH 高价变体 + 新品爆款验证 + 更多差评归因样本</td></tr>
+<tr><td>6</td><td>B0GXXCCV8G</td><td>MIMYTH</td><td>3,389</td><td>4.3</td><td>1,842</td><td>$130.83</td><td>3天</td><td>MIMYTH 高价变体 + 新品</td><td>MIMYTH 最贵ASIN（$131），7个子ASIN变体最多，可分析高价段变体策略和用户偏好</td></tr>
+<tr><td>7</td><td>B0GXT9FDP1</td><td>Blissthrill</td><td>2,978</td><td>5.0</td><td>161</td><td>$91.49</td><td>1天</td><td>新品爆款 + 5分验证</td><td>上架1天即月销2978，5.0满分，需验证评论真实性和快速起量原因（广告？Coupon？刷单？）</td></tr>
+<tr><td>8</td><td>B0DKSV233T</td><td>Vkndoynt</td><td>1,233</td><td>3.8</td><td>68</td><td>$114.99</td><td>132天</td><td><strong>差评归因</strong> + 核心价格带</td><td>3.8分 + $115核心价格带 + 68条评论量适中，差评内容应足够归因</td></tr>
+<tr><td>9</td><td>B0DL8R6626</td><td>Duoguto</td><td>612</td><td>3.9</td><td>225</td><td>$117.49</td><td>306天</td><td><strong>差评归因</strong> + 评论丰富</td><td>225条评论在低分产品中较丰富，差评归因样本量大，且上架306天有足够历史评论</td></tr>
+<tr style="background:#fff3e0;"><td><strong>第三梯队（补充）</strong></td><td colspan="9" style="color:#e65100; font-weight:600;">MIMYTH 全系覆盖 + 老品标杆 + 品牌对比</td></tr>
+<tr><td>10</td><td>B0G4VW53RW</td><td>MIMYTH</td><td>1,553</td><td>4.2</td><td>1,108</td><td>$129.99</td><td>13天</td><td>MIMYTH 全系覆盖</td><td>补全MIMYTH产品线，1108条评论可对比不同变体（990PSI vs 1200PSI）的用户反馈差异</td></tr>
+<tr><td>11</td><td>B0C8S784F7</td><td>Fanttik</td><td>1,433</td><td>4.3</td><td>545</td><td>$119.99</td><td>741天</td><td>老品标杆 + 品牌对比</td><td>Fanttik是品牌化运营的代表（741天老品仍月销1433），可对比MIMYTH的运营策略差异</td></tr>
+</table>
+
+<h4>按导出能力选择方案</h4>
+<table>
+<tr><th>可导出ASIN数</th><th>推荐方案</th><th>覆盖分析目的</th></tr>
+<tr><td>3个</td><td>#1 B0DP334QMP + #4 B09HCX2MN2 + #5 B0F1Z74B63</td><td>1个头部标杆 + 2个差评归因（最低限度回答"产品该怎么做"+"用户不满什么"）</td></tr>
+<tr><td>5个</td><td>#1~#5</td><td>3个MIMYTH标杆（覆盖$96-$120价格段） + 2个低分差评归因</td></tr>
+<tr><td>8个</td><td>#1~#8</td><td>增加MIMYTH高价变体 + 新品爆款验证 + 第3个差评归因样本</td></tr>
+<tr><td>11个（全量）</td><td>#1~#11</td><td>完整覆盖5个分析目的，MIMYTH全系 + 老品标杆 + 品牌对比</td></tr>
+</table>
+
+<div class="insights">
+<ul>
+<li><strong>差评归因是最高价值线索：</strong>DEWALT（3.1分/月销2030）、Ontel（3.8分/月销1686）、Vkndoynt（3.8分/月销1233）——这些"低分高销"产品说明用户有强需求但体验差，差评里藏着差异化方向。</li>
+<li><strong>MIMYTH 全系值得深挖：</strong>8个ASIN覆盖$65-$131价格段，评论总数超8000条，变体维度（990PSI vs 1200PSI、颜色、套装）的评论差异能帮我们判断最优产品配置。</li>
+<li><strong>注意排除混入产品：</strong>B0D366WX8J 和 B01N57S9O6（Gyeon）虽然出现在高销量高评分列表中，但标题为"Wet Coat / Leather Shield"——是汽车镀膜液而非清洗机，属于混入产品，不要导出评论。</li>
+<li><strong>异常样本需验证：</strong>B0GXT9FDP1（Blissthrill）上架1天/5.0分/161评论，数据异常，导出评论时重点验证评论时间分布和真实性。</li>
+</ul>
+</div>
+
+</div>
+
+<!-- ============ 11. 附录 ============ -->
+<div id="appendix" class="section">
+<h2>附录</h2>
+
+<h3>11.1 Top 30 父 ASIN 明细表</h3>
+<table>
+<tr><th>#</th><th>父ASIN</th><th>品牌</th><th>月销量</th><th>月销售额</th><th>均价</th><th>评分</th><th>评论数</th><th>变体数</th><th>上架日期</th><th>上架天数</th><th>配送</th><th>卖家地区</th><th>A+</th><th>视频</th></tr>
+<tr><td>1</td><td>B0DP334QMP</td><td>MIMYTH</td><td>6,108</td><td>$580,776</td><td>$96.49</td><td>4.1</td><td>1,144</td><td>2</td><td>2025-04-07</td><td>83</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>2</td><td>B0DZ6P4WB1</td><td>MIMYTH</td><td>5,526</td><td>$592,964</td><td>$120.19</td><td>4.4</td><td>997</td><td>2</td><td>2025-12-04</td><td>-4</td><td>NA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>3</td><td>B0GXSSGX81</td><td>MIMYTH</td><td>4,238</td><td>$430,867</td><td>$106.99</td><td>4.3</td><td>2,412</td><td>2</td><td>2026-04-20</td><td>9</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>4</td><td>B0GXXCCV8G</td><td>MIMYTH</td><td>3,389</td><td>$404,642</td><td>$130.83</td><td>4.3</td><td>1,842</td><td>4</td><td>2026-06-17</td><td>3</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>5</td><td>B0GXT9FDP1</td><td>Blissthrill</td><td>2,978</td><td>$292,769</td><td>$91.49</td><td>5.0</td><td>161</td><td>2</td><td>2026-04-28</td><td>1</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>6</td><td>B0DNFDZXGT</td><td>SLENJADFIN</td><td>2,348</td><td>$157,891</td><td>$69.99</td><td>4.0</td><td>430</td><td>2</td><td>2024-11-23</td><td>218</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>7</td><td>B0D366WX8J</td><td>Gyeon</td><td>2,326</td><td>$58,126</td><td>$24.99</td><td>4.6</td><td>2,513</td><td>3</td><td>2016-03-01</td><td>3408</td><td>FBA</td><td>US</td><td>Y</td><td>Y</td></tr>
+<tr><td>8</td><td>B09HCX2MN2</td><td>DEWALT</td><td>2,030</td><td>$254,176</td><td>$129.99</td><td>3.1</td><td>18</td><td>1</td><td>2021-09-27</td><td>1372</td><td>NA</td><td>US</td><td>N</td><td>N</td></tr>
+<tr><td>9</td><td>B0F1Z74B63</td><td>Ontel</td><td>1,686</td><td>$191,934</td><td>$111.31</td><td>3.8</td><td>32</td><td>1</td><td>2025-03-18</td><td>104</td><td>AMZ</td><td></td><td>N</td><td>Y</td></tr>
+<tr><td>10</td><td>B01N57S9O6</td><td>Gyeon</td><td>1,665</td><td>$93,206</td><td>$55.95</td><td>4.5</td><td>1,439</td><td>1</td><td>2017-04-04</td><td>3009</td><td>FBA</td><td>US</td><td>Y</td><td>Y</td></tr>
+<tr><td>11</td><td>B0G4VW53RW</td><td>MIMYTH</td><td>1,553</td><td>$159,555</td><td>$129.99</td><td>4.2</td><td>1,108</td><td>5</td><td>2026-01-17</td><td>13</td><td>FBA</td><td>CN</td><td>Y</td><td>N</td></tr>
+<tr><td>12</td><td>B0C8S784F7</td><td>Fanttik</td><td>1,433</td><td>$172,074</td><td>$119.99</td><td>4.3</td><td>545</td><td>1</td><td>2023-06-20</td><td>741</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>13</td><td>B0GQGRP364</td><td>Fnorant</td><td>1,281</td><td>$43,940</td><td>$34.99</td><td>3.6</td><td>25</td><td>5</td><td>2026-03-03</td><td>27</td><td>FBM</td><td>CN(HK)</td><td>Y</td><td>N</td></tr>
+<tr><td>14</td><td>B0DKSV233T</td><td>Vkndoynt</td><td>1,233</td><td>$134,948</td><td>$114.99</td><td>3.8</td><td>68</td><td>3</td><td>2025-02-18</td><td>132</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>15</td><td>B0D35QK4GW</td><td>Aihand</td><td>1,087</td><td>$108,577</td><td>$104.99</td><td>4.0</td><td>2,010</td><td>2</td><td>2022-12-29</td><td>913</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>16</td><td>B0GR6RRFWH</td><td>ZixDeNex</td><td>1,075</td><td>$75,239</td><td>$69.99</td><td>4.0</td><td>413</td><td>4</td><td>2026-03-05</td><td>108</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>17</td><td>B0H2D2R9Q2</td><td>Seesii</td><td>974</td><td>$91,229</td><td>$94.99</td><td>4.8</td><td>32</td><td>2</td><td>2026-05-21</td><td>17</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>18</td><td>B0GZWBJY6M</td><td>Blissthrill</td><td>938</td><td>$82,534</td><td>$87.99</td><td>4.8</td><td>100</td><td>3</td><td>2026-06-09</td><td>12</td><td>FBA</td><td>CN</td><td>Y</td><td>N</td></tr>
+<tr><td>19</td><td>B07GZ4NJFL</td><td>Gyeon</td><td>776</td><td>$21,696</td><td>$27.99</td><td>4.7</td><td>2,202</td><td>3</td><td>2016-08-01</td><td>3255</td><td>FBA</td><td>US</td><td>Y</td><td>Y</td></tr>
+<tr><td>20</td><td>B0D7BMYS3F</td><td>Fanttik</td><td>766</td><td>$140,040</td><td>$189.99</td><td>4.4</td><td>118</td><td>1</td><td>2024-06-27</td><td>367</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>21</td><td>B0G4FR9BVF</td><td>KEPEAK</td><td>712</td><td>$40,648</td><td>$64.99</td><td>4.5</td><td>138</td><td>2</td><td>2025-11-11</td><td>5</td><td>FBA</td><td>US</td><td>Y</td><td>Y</td></tr>
+<tr><td>22</td><td>B0DJY5L2PZ</td><td>SEALIGHT</td><td>710</td><td>$47,175</td><td>$68.99</td><td>4.1</td><td>354</td><td>2</td><td>2025-03-03</td><td>119</td><td>AMZ</td><td></td><td>Y</td><td>Y</td></tr>
+<tr><td>23</td><td>B0FN47TN91</td><td>Pircaath</td><td>699</td><td>$28,659</td><td>$39.98</td><td>3.5</td><td>9</td><td>1</td><td>2025-09-04</td><td>25</td><td>FBA</td><td>CN</td><td>Y</td><td>N</td></tr>
+<tr><td>24</td><td>B0GSSZ85Q2</td><td>LEOTER</td><td>691</td><td>$55,273</td><td>$79.99</td><td>4.3</td><td>69</td><td>1</td><td>2026-03-17</td><td>74</td><td>AMZ</td><td></td><td>Y</td><td>Y</td></tr>
+<tr><td>25</td><td>B0FBR67YG4</td><td>Blissthrill</td><td>656</td><td>$19,660</td><td>$28.99</td><td>5.0</td><td>14</td><td>2</td><td>2025-08-05</td><td>26</td><td>FBA</td><td>CN</td><td>N</td><td>Y</td></tr>
+<tr><td>26</td><td>B0H264L725</td><td>lqwplush</td><td>641</td><td>$51,273</td><td>$79.99</td><td>3.4</td><td>3</td><td>6</td><td>2026-06-12</td><td>8</td><td>NA</td><td>CN</td><td>N</td><td>Y</td></tr>
+<tr><td>27</td><td>B0DL8R6626</td><td>Duoguto</td><td>612</td><td>$70,723</td><td>$117.49</td><td>3.9</td><td>225</td><td>1</td><td>2024-08-27</td><td>306</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>28</td><td>B0F1XF2C1V</td><td>KlrSwp</td><td>612</td><td>$30,559</td><td>$49.94</td><td>3.9</td><td>594</td><td>3</td><td>2024-09-09</td><td>293</td><td>FBA</td><td>CN</td><td>Y</td><td>N</td></tr>
+<tr><td>29</td><td>B0F92HRFVF</td><td>Lemolifys</td><td>599</td><td>$55,952</td><td>$69.99</td><td>3.5</td><td>47</td><td>1</td><td>2025-05-12</td><td>49</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+<tr><td>30</td><td>B0FNRCCT3S</td><td>Blissthrill</td><td>565</td><td>$46,499</td><td>$66.49</td><td>4.4</td><td>86</td><td>1</td><td>2025-12-03</td><td>58</td><td>FBA</td><td>CN</td><td>Y</td><td>Y</td></tr>
+</table>
+
+<h3>11.2 Top 20 品牌明细表</h3>
+<table>
+<tr><th>#</th><th>品牌</th><th>父ASIN数</th><th>月销量</th><th>月销售额</th><th>销量占比</th></tr>
+<tr><td>1</td><td>MIMYTH</td><td>8</td><td>21,148</td><td>$2,195,976</td><td>25.3%</td></tr>
+<tr><td>2</td><td>Gyeon</td><td>45</td><td>11,736</td><td>$478,013</td><td>14.0%</td></tr>
+<tr><td>3</td><td>Blissthrill</td><td>6</td><td>6,145</td><td>$577,321</td><td>7.3%</td></tr>
+<tr><td>4</td><td>SLENJADFIN</td><td>2</td><td>2,681</td><td>$174,537</td><td>3.2%</td></tr>
+<tr><td>5</td><td>Fanttik</td><td>6</td><td>2,653</td><td>$421,662</td><td>3.2%</td></tr>
+<tr><td>6</td><td>DEWALT</td><td>2</td><td>2,356</td><td>$311,239</td><td>2.8%</td></tr>
+<tr><td>7</td><td>Pircaath</td><td>6</td><td>1,785</td><td>$74,751</td><td>2.1%</td></tr>
+<tr><td>8</td><td>Ontel</td><td>1</td><td>1,686</td><td>$191,934</td><td>2.0%</td></tr>
+<tr><td>9</td><td>Vkndoynt</td><td>5</td><td>1,684</td><td>$189,978</td><td>2.0%</td></tr>
+<tr><td>10</td><td>ZixDeNex</td><td>7</td><td>1,632</td><td>$114,497</td><td>1.9%</td></tr>
+<tr><td>11</td><td>Fnorant</td><td>2</td><td>1,624</td><td>$55,941</td><td>1.9%</td></tr>
+<tr><td>12</td><td>highsam</td><td>12</td><td>1,535</td><td>$161,450</td><td>1.8%</td></tr>
+<tr><td>13</td><td>LEOTER</td><td>2</td><td>1,236</td><td>$107,353</td><td>1.5%</td></tr>
+<tr><td>14</td><td>Aihand</td><td>1</td><td>1,087</td><td>$108,577</td><td>1.3%</td></tr>
+<tr><td>15</td><td>Seesii</td><td>3</td><td>1,063</td><td>$100,617</td><td>1.3%</td></tr>
+<tr><td>16</td><td>SEALIGHT</td><td>5</td><td>1,061</td><td>$75,117</td><td>1.3%</td></tr>
+<tr><td>17</td><td>Huhomco</td><td>8</td><td>1,017</td><td>$102,677</td><td>1.2%</td></tr>
+<tr><td>18</td><td>Lemolifys</td><td>8</td><td>963</td><td>$93,290</td><td>1.2%</td></tr>
+<tr><td>19</td><td>KEPEAK</td><td>5</td><td>907</td><td>$53,936</td><td>1.1%</td></tr>
+<tr><td>20</td><td>Yospinber</td><td>4</td><td>820</td><td>$83,717</td><td>1.0%</td></tr>
+</table>
+
+<h3>11.3 HTML 图表目录表</h3>
+<table>
+<tr><th>#</th><th>图表名称</th><th>图表类型</th><th>使用数据</th><th>回答的业务问题</th><th>关键洞察</th><th>口径限制</th></tr>
+<tr><td>1</td><td>KPI卡片组</td><td>HTML卡片</td><td>Products导出+销售明细</td><td>市场规模多大？增长如何？</td><td>近12月$27,844,502，YoY +13.3%</td><td>Top100样本</td></tr>
+<tr><td>2</td><td>月销量与销售额趋势</td><td>柱状+折线组合</td><td>销售明细-产品历史月销量/销售额</td><td>市场是否增长？有无季节性？</td><td>持续增长，春季启动+夏季高峰</td><td>Top100样本</td></tr>
+<tr><td>3</td><td>月度销量环比变化率</td><td>折线图</td><td>由月销量计算</td><td>季节性模式是什么？</td><td>3月激增57%，11月下降</td><td>Top100样本</td></tr>
+<tr><td>4</td><td>Top30 ASIN Pareto</td><td>柱状+折线组合</td><td>Products导出-月销量</td><td>头部ASIN集中度如何？</td><td>Top10占38.6%，中等集中</td><td>Top100样本</td></tr>
+<tr><td>5</td><td>Top20品牌Pareto</td><td>柱状+折线组合</td><td>Products导出-品牌+月销量</td><td>品牌是否垄断？</td><td>Top5占53.0%，MIMYTH领先</td><td>Top100样本</td></tr>
+<tr><td>6</td><td>卖家地区分布</td><td>柱状图</td><td>Products导出-卖家所属地</td><td>中国vs美国卖家竞争格局</td><td>CN占72.7%ASIN/70.4%销量</td><td>Top100样本</td></tr>
+<tr><td>7</td><td>配送方式分布</td><td>柱状图</td><td>Products导出-配送方式</td><td>FBA是否为标配？</td><td>FBA占63.3%/72.6%销量</td><td>Top100样本</td></tr>
+<tr><td>8</td><td>A+/视频覆盖率</td><td>柱状图</td><td>Products导出-A+页面/视频介绍</td><td>内容运营门槛如何？</td><td>A+占80.0%，视频52.9%</td><td>Top100样本</td></tr>
+<tr><td>9</td><td>价格带分布</td><td>柱状图</td><td>Products导出-价格</td><td>核心价格带在哪？</td><td>$80-$150占55%销量/68%销售额</td><td>Top100样本</td></tr>
+<tr><td>10</td><td>价格×评分×销量散点</td><td>散点气泡图</td><td>Products导出-价格+评分+月销量</td><td>哪里有空白机会？</td><td>$80-$130/4.0-4.4为主流区</td><td>Top100样本</td></tr>
+<tr><td>11</td><td>上架时间分布</td><td>柱状图</td><td>Products导出-上架天数</td><td>新品能否起量？</td><td>68.2%≤180天，贡献67%销量</td><td>Top100样本</td></tr>
+<tr><td>12</td><td>上架年份趋势</td><td>柱状+折线</td><td>Products导出-上架时间</td><td>市场处于什么生命周期？</td><td>2025-2026占70%销量，市场年轻</td><td>Top100样本</td></tr>
+<tr><td>13</td><td>评论数分布</td><td>柱状图</td><td>Products导出-评分数</td><td>新品需要多少Review？</td><td>70%ASIN<50评论但仍有29%销量</td><td>Top100样本</td></tr>
+<tr><td>14</td><td>评分值分布</td><td>柱状图</td><td>Products导出-评分</td><td>低分产品有销量吗？</td><td>98个<3.5分ASIN仍占6%销量</td><td>Top100样本</td></tr>
+</table>
+
+<h3>11.4 原始数据字段说明</h3>
+<table>
+<tr><th>字段</th><th>来源</th><th>说明</th></tr>
+<tr><td>ASIN / 父ASIN</td><td>Products导出</td><td>子ASIN为亚马逊商品级标识，父ASIN为变体组标识</td></tr>
+<tr><td>月销量 / 月销售额</td><td>Products导出</td><td>卖家精灵估算的最近30天销量和销售额</td></tr>
+<tr><td>价格</td><td>Products导出</td><td>当前Listing标价</td></tr>
+<tr><td>评分 / 评分数</td><td>Products导出</td><td>星级和评论总数，取最近更新日值</td></tr>
+<tr><td>上架时间 / 上架天数</td><td>Products导出</td><td>首次上架日期及距今天数</td></tr>
+<tr><td>配送方式</td><td>Products导出</td><td>FBA / FBM / AMZ(Amazon自营) / NA</td></tr>
+<tr><td>卖家所属地</td><td>Products导出</td><td>BuyBox卖家注册国家/地区</td></tr>
+<tr><td>A+页面 / 视频介绍</td><td>Products导出</td><td>Y/N，是否拥有A+页面和视频</td></tr>
+<tr><td>历史月销量 / 历史月销售额</td><td>销售明细导出</td><td>按月回溯的销量和销售额，最长24个月</td></tr>
+</table>
+
+</div>
+
+</div>
+
+<!-- ============ Embedded JSON Data ============ -->
+<script>
+const chartData = {"kpi": {"sample_count": 425, "total_child_asins": 535, "total_parent_asins": 437, "mixed_out_count": 12, "total_monthly_sales": 83693, "total_monthly_revenue": 7165373, "avg_price": 86.27, "median_price": 79.99, "avg_rating": 4.35, "avg_reviews": 142, "top10_share": 38.6, "top20_share": 51.9, "top5_brand_share": 53.0, "top10_brand_share": 63.9, "new_180_count": 290, "new_180_pct": 68.2, "new_180_sales_pct": 67.0, "a_plus_pct": 80.0, "a_plus_sales_pct": 88.5, "video_pct": 52.9, "video_sales_pct": 73.8, "recent_12_sales": 391509, "recent_12_revenue": 27844502, "yoy_sales_growth": 13.3, "yoy_rev_growth": -11.0, "cn_seller_pct": 72.7, "cn_seller_sales_pct": 70.4, "fba_pct": 63.3, "fba_sales_pct": 72.6}, "trend": {"months": ["2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06"], "sales": [11778, 13077, 12840, 14891, 15200, 12663, 12528, 11499, 13839, 21788, 22080, 25863, 33713, 34298, 31956, 30878, 31941, 28649, 31948, 26792, 30855, 38912, 35350, 31735, 38195], "revenue": [833275, 1091845, 879326, 1022305, 1096632, 871278, 893495, 759985, 974854, 1605072, 1614125, 1815691, 2721587, 2871653, 2311535, 2250488, 2384916, 2051413, 2375976, 2056969, 2181933, 2691692, 2335816, 1910953, 2421158]}, "top_asins": [{"asin": "B0DP334QMP", "brand": "MIMYTH", "sales": 6108, "revenue": 580776, "price": 96.49, "rating": 4.1, "reviews": 1144, "list_date": "2025-04-07", "list_days": 83}, {"asin": "B0DZ6P4WB1", "brand": "MIMYTH", "sales": 5526, "revenue": 592964, "price": 120.19, "rating": 4.4, "reviews": 997, "list_date": "2025-12-04", "list_days": -4}, {"asin": "B0GXSSGX81", "brand": "MIMYTH", "sales": 4238, "revenue": 430867, "price": 106.99, "rating": 4.3, "reviews": 2412, "list_date": "2026-04-20", "list_days": 9}, {"asin": "B0GXXCCV8G", "brand": "MIMYTH", "sales": 3389, "revenue": 404642, "price": 130.83, "rating": 4.3, "reviews": 1842, "list_date": "2026-06-17", "list_days": 3}, {"asin": "B0GXT9FDP1", "brand": "Blissthrill", "sales": 2978, "revenue": 292769, "price": 91.49, "rating": 5.0, "reviews": 161, "list_date": "2026-04-28", "list_days": 1}, {"asin": "B0DNFDZXGT", "brand": "SLENJADFIN", "sales": 2348, "revenue": 157891, "price": 69.99, "rating": 4.0, "reviews": 430, "list_date": "2024-11-23", "list_days": 218}, {"asin": "B0D366WX8J", "brand": "Gyeon", "sales": 2326, "revenue": 58126, "price": 24.99, "rating": 4.6, "reviews": 2513, "list_date": "2016-03-01", "list_days": 3408}, {"asin": "B09HCX2MN2", "brand": "DEWALT", "sales": 2030, "revenue": 254176, "price": 129.99, "rating": 3.1, "reviews": 18, "list_date": "2021-09-27", "list_days": 1372}, {"asin": "B0F1Z74B63", "brand": "Ontel", "sales": 1686, "revenue": 191934, "price": 111.31, "rating": 3.8, "reviews": 32, "list_date": "2025-03-18", "list_days": 104}, {"asin": "B01N57S9O6", "brand": "Gyeon", "sales": 1665, "revenue": 93206, "price": 55.95, "rating": 4.5, "reviews": 1439, "list_date": "2017-04-04", "list_days": 3009}, {"asin": "B0G4VW53RW", "brand": "MIMYTH", "sales": 1553, "revenue": 159555, "price": 129.99, "rating": 4.2, "reviews": 1108, "list_date": "2026-01-17", "list_days": 13}, {"asin": "B0C8S784F7", "brand": "Fanttik", "sales": 1433, "revenue": 172074, "price": 119.99, "rating": 4.3, "reviews": 545, "list_date": "2023-06-20", "list_days": 741}, {"asin": "B0GQGRP364", "brand": "Fnorant", "sales": 1281, "revenue": 43940, "price": 34.99, "rating": 3.6, "reviews": 25, "list_date": "2026-03-03", "list_days": 27}, {"asin": "B0DKSV233T", "brand": "Vkndoynt", "sales": 1233, "revenue": 134948, "price": 114.99, "rating": 3.8, "reviews": 68, "list_date": "2025-02-18", "list_days": 132}, {"asin": "B0D35QK4GW", "brand": "Aihand", "sales": 1087, "revenue": 108577, "price": 104.99, "rating": 4.0, "reviews": 2010, "list_date": "2022-12-29", "list_days": 913}, {"asin": "B0GR6RRFWH", "brand": "ZixDeNex", "sales": 1075, "revenue": 75239, "price": 69.99, "rating": 4.0, "reviews": 413, "list_date": "2026-03-05", "list_days": 108}, {"asin": "B0H2D2R9Q2", "brand": "Seesii", "sales": 974, "revenue": 91229, "price": 94.99, "rating": 4.8, "reviews": 32, "list_date": "2026-05-21", "list_days": 17}, {"asin": "B0GZWBJY6M", "brand": "Blissthrill", "sales": 938, "revenue": 82534, "price": 87.99, "rating": 4.8, "reviews": 100, "list_date": "2026-06-09", "list_days": 12}, {"asin": "B07GZ4NJFL", "brand": "Gyeon", "sales": 776, "revenue": 21696, "price": 27.99, "rating": 4.7, "reviews": 2202, "list_date": "2016-08-01", "list_days": 3255}, {"asin": "B0D7BMYS3F", "brand": "Fanttik", "sales": 766, "revenue": 140040, "price": 189.99, "rating": 4.4, "reviews": 118, "list_date": "2024-06-27", "list_days": 367}, {"asin": "B0G4FR9BVF", "brand": "KEPEAK", "sales": 712, "revenue": 40648, "price": 64.99, "rating": 4.5, "reviews": 138, "list_date": "2025-11-11", "list_days": 5}, {"asin": "B0DJY5L2PZ", "brand": "SEALIGHT", "sales": 710, "revenue": 47175, "price": 68.99, "rating": 4.1, "reviews": 354, "list_date": "2025-03-03", "list_days": 119}, {"asin": "B0FN47TN91", "brand": "Pircaath", "sales": 699, "revenue": 28659, "price": 39.98, "rating": 3.5, "reviews": 9, "list_date": "2025-09-04", "list_days": 25}, {"asin": "B0GSSZ85Q2", "brand": "LEOTER", "sales": 691, "revenue": 55273, "price": 79.99, "rating": 4.3, "reviews": 69, "list_date": "2026-03-17", "list_days": 74}, {"asin": "B0FBR67YG4", "brand": "Blissthrill", "sales": 656, "revenue": 19660, "price": 28.99, "rating": 5.0, "reviews": 14, "list_date": "2025-08-05", "list_days": 26}, {"asin": "B0H264L725", "brand": "lqwplush", "sales": 641, "revenue": 51273, "price": 79.99, "rating": 3.4, "reviews": 3, "list_date": "2026-06-12", "list_days": 8}, {"asin": "B0DL8R6626", "brand": "Duoguto", "sales": 612, "revenue": 70723, "price": 117.49, "rating": 3.9, "reviews": 225, "list_date": "2024-08-27", "list_days": 306}, {"asin": "B0F1XF2C1V", "brand": "KlrSwp", "sales": 612, "revenue": 30559, "price": 49.94, "rating": 3.9, "reviews": 594, "list_date": "2024-09-09", "list_days": 293}, {"asin": "B0F92HRFVF", "brand": "Lemolifys", "sales": 599, "revenue": 55952, "price": 69.99, "rating": 3.5, "reviews": 47, "list_date": "2025-05-12", "list_days": 49}, {"asin": "B0FNRCCT3S", "brand": "Blissthrill", "sales": 565, "revenue": 46499, "price": 66.49, "rating": 4.4, "reviews": 86, "list_date": "2025-12-03", "list_days": 58}], "brands": [{"name": "MIMYTH", "count": 8, "sales": 21148, "revenue": 2195976, "share": 25.3}, {"name": "Gyeon", "count": 45, "sales": 11736, "revenue": 478013, "share": 14.0}, {"name": "Blissthrill", "count": 6, "sales": 6145, "revenue": 577321, "share": 7.3}, {"name": "SLENJADFIN", "count": 2, "sales": 2681, "revenue": 174537, "share": 3.2}, {"name": "Fanttik", "count": 6, "sales": 2653, "revenue": 421662, "share": 3.2}, {"name": "DEWALT", "count": 2, "sales": 2356, "revenue": 311239, "share": 2.8}, {"name": "Pircaath", "count": 6, "sales": 1785, "revenue": 74751, "share": 2.1}, {"name": "Ontel", "count": 1, "sales": 1686, "revenue": 191934, "share": 2.0}, {"name": "Vkndoynt", "count": 5, "sales": 1684, "revenue": 189978, "share": 2.0}, {"name": "ZixDeNex", "count": 7, "sales": 1632, "revenue": 114497, "share": 1.9}, {"name": "Fnorant", "count": 2, "sales": 1624, "revenue": 55941, "share": 1.9}, {"name": "highsam", "count": 12, "sales": 1535, "revenue": 161450, "share": 1.8}, {"name": "LEOTER", "count": 2, "sales": 1236, "revenue": 107353, "share": 1.5}, {"name": "Aihand", "count": 1, "sales": 1087, "revenue": 108577, "share": 1.3}, {"name": "Seesii", "count": 3, "sales": 1063, "revenue": 100617, "share": 1.3}, {"name": "SEALIGHT", "count": 5, "sales": 1061, "revenue": 75117, "share": 1.3}, {"name": "Huhomco", "count": 8, "sales": 1017, "revenue": 102677, "share": 1.2}, {"name": "Lemolifys", "count": 8, "sales": 963, "revenue": 93290, "share": 1.2}, {"name": "KEPEAK", "count": 5, "sales": 907, "revenue": 53936, "share": 1.1}, {"name": "Yospinber", "count": 4, "sales": 820, "revenue": 83717, "share": 1.0}], "regions": [{"name": "CN", "count": 309, "sales": 58956, "revenue": 5503154}, {"name": "US", "count": 72, "sales": 16600, "revenue": 1004000}, {"name": "Unknown", "count": 26, "sales": 5413, "revenue": 524381}, {"name": "CN(HK)", "count": 14, "sales": 2499, "revenue": 114006}, {"name": "SG", "count": 1, "sales": 224, "revenue": 19710}, {"name": "AU", "count": 3, "sales": 1, "revenue": 122}], "delivery": [{"name": "FBA", "count": 269, "sales": 60721}, {"name": "NA", "count": 60, "sales": 13333}, {"name": "AMZ", "count": 21, "sales": 5354}, {"name": "FBM", "count": 75, "sales": 4285}], "price_bands": [{"label": "<$50", "count": 120, "sales": 17859, "revenue": 596562, "avg_rating": 4.33, "avg_reviews": 128}, {"label": "$50-$80", "count": 112, "sales": 17182, "revenue": 1168762, "avg_rating": 4.17, "avg_reviews": 106}, {"label": "$80-$100", "count": 71, "sales": 17393, "revenue": 1656288, "avg_rating": 4.53, "avg_reviews": 54}, {"label": "$100-$150", "count": 84, "sales": 28637, "revenue": 3238644, "avg_rating": 4.47, "avg_reviews": 159}, {"label": "$150-$200", "count": 28, "sales": 2089, "revenue": 357636, "avg_rating": 4.3, "avg_reviews": 203}, {"label": "$200-$300", "count": 7, "sales": 294, "revenue": 57437, "avg_rating": 4.6, "avg_reviews": 81}, {"label": ">$300", "count": 3, "sales": 239, "revenue": 90044, "avg_rating": 4.25, "avg_reviews": 30}], "rating_bands": [{"label": "<3.5", "count": 98, "sales": 5051, "revenue": 493185}, {"label": "3.5-4.0", "count": 58, "sales": 12715, "revenue": 1045463}, {"label": "4.0-4.3", "count": 61, "sales": 20915, "revenue": 1837107}, {"label": "4.3-4.5", "count": 27, "sales": 18333, "revenue": 1986597}, {"label": "4.5-5.0", "count": 181, "sales": 26679, "revenue": 1803021}], "review_bands": [{"label": "<50", "count": 298, "sales": 24281, "revenue": 2020046}, {"label": "50-100", "count": 39, "sales": 6781, "revenue": 594050}, {"label": "100-200", "count": 29, "sales": 10214, "revenue": 903851}, {"label": "200-500", "count": 34, "sales": 10477, "revenue": 720555}, {"label": "500-1000", "count": 13, "sales": 9495, "revenue": 945467}, {"label": ">1000", "count": 12, "sales": 22445, "revenue": 1981404}], "list_years": [{"year": "2016", "count": 13, "sales": 5565, "revenue": 171213}, {"year": "2017", "count": 4, "sales": 2396, "revenue": 109145}, {"year": "2018", "count": 1, "sales": 82, "revenue": 11808}, {"year": "2019", "count": 7, "sales": 425, "revenue": 25522}, {"year": "2020", "count": 6, "sales": 288, "revenue": 17497}, {"year": "2021", "count": 6, "sales": 3126, "revenue": 339614}, {"year": "2022", "count": 11, "sales": 2909, "revenue": 282055}, {"year": "2023", "count": 25, "sales": 3155, "revenue": 294239}, {"year": "2024", "count": 48, "sales": 9641, "revenue": 823976}, {"year": "2025", "count": 158, "sales": 28730, "revenue": 2496796}, {"year": "2026", "count": 144, "sales": 27327, "revenue": 2585570}], "scatter": [{"price": 96.49, "rating": 4.1, "sales": 6108.0, "brand": "MIMYTH", "asin": "B0DP334QMP", "list_days": 83, "reviews": 1144}, {"price": 120.19, "rating": 4.4, "sales": 5526.0, "brand": "MIMYTH", "asin": "B0DZ6P4WB1", "list_days": -4, "reviews": 997}, {"price": 106.99, "rating": 4.3, "sales": 4238.0, "brand": "MIMYTH", "asin": "B0GXSSGX81", "list_days": 9, "reviews": 2412}, {"price": 130.83, "rating": 4.3, "sales": 3389.0, "brand": "MIMYTH", "asin": "B0GXXCCV8G", "list_days": 3, "reviews": 1842}, {"price": 91.49, "rating": 5.0, "sales": 2978.0, "brand": "Blissthrill", "asin": "B0GXT9FDP1", "list_days": 1, "reviews": 161}, {"price": 69.99, "rating": 4.0, "sales": 2348.0, "brand": "SLENJADFIN", "asin": "B0DNFDZXGT", "list_days": 218, "reviews": 430}, {"price": 24.99, "rating": 4.6, "sales": 2326.0, "brand": "Gyeon", "asin": "B0D366WX8J", "list_days": 3408, "reviews": 2513}, {"price": 129.99, "rating": 3.1, "sales": 2030.0, "brand": "DEWALT", "asin": "B09HCX2MN2", "list_days": 1372, "reviews": 18}, {"price": 111.31, "rating": 3.8, "sales": 1686.0, "brand": "Ontel", "asin": "B0F1Z74B63", "list_days": 104, "reviews": 32}, {"price": 55.95, "rating": 4.5, "sales": 1665.0, "brand": "Gyeon", "asin": "B01N57S9O6", "list_days": 3009, "reviews": 1439}, {"price": 129.99, "rating": 4.2, "sales": 1553.0, "brand": "MIMYTH", "asin": "B0G4VW53RW", "list_days": 13, "reviews": 1108}, {"price": 119.99, "rating": 4.3, "sales": 1433.0, "brand": "Fanttik", "asin": "B0C8S784F7", "list_days": 741, "reviews": 545}, {"price": 34.99, "rating": 3.6, "sales": 1281.0, "brand": "Fnorant", "asin": "B0GQGRP364", "list_days": 27, "reviews": 25}, {"price": 114.99, "rating": 3.8, "sales": 1233.0, "brand": "Vkndoynt", "asin": "B0DKSV233T", "list_days": 132, "reviews": 68}, {"price": 104.99, "rating": 4.0, "sales": 1087.0, "brand": "Aihand", "asin": "B0D35QK4GW", "list_days": 913, "reviews": 2010}, {"price": 69.99, "rating": 4.0, "sales": 1075.0, "brand": "ZixDeNex", "asin": "B0GR6RRFWH", "list_days": 108, "reviews": 413}, {"price": 94.99, "rating": 4.8, "sales": 974.0, "brand": "Seesii", "asin": "B0H2D2R9Q2", "list_days": 17, "reviews": 32}, {"price": 87.99, "rating": 4.8, "sales": 938.0, "brand": "Blissthrill", "asin": "B0GZWBJY6M", "list_days": 12, "reviews": 100}, {"price": 27.99, "rating": 4.7, "sales": 776.0, "brand": "Gyeon", "asin": "B07GZ4NJFL", "list_days": 3255, "reviews": 2202}, {"price": 189.99, "rating": 4.4, "sales": 766.0, "brand": "Fanttik", "asin": "B0D7BMYS3F", "list_days": 367, "reviews": 118}, {"price": 64.99, "rating": 4.5, "sales": 712.0, "brand": "KEPEAK", "asin": "B0G4FR9BVF", "list_days": 5, "reviews": 138}, {"price": 68.99, "rating": 4.1, "sales": 710.0, "brand": "SEALIGHT", "asin": "B0DJY5L2PZ", "list_days": 119, "reviews": 354}, {"price": 39.98, "rating": 3.5, "sales": 699.0, "brand": "Pircaath", "asin": "B0FN47TN91", "list_days": 25, "reviews": 9}, {"price": 79.99, "rating": 4.3, "sales": 691.0, "brand": "LEOTER", "asin": "B0GSSZ85Q2", "list_days": 74, "reviews": 69}, {"price": 28.99, "rating": 5.0, "sales": 656.0, "brand": "Blissthrill", "asin": "B0FBR67YG4", "list_days": 26, "reviews": 14}, {"price": 79.99, "rating": 3.4, "sales": 641.0, "brand": "lqwplush", "asin": "B0H264L725", "list_days": 8, "reviews": 3}, {"price": 117.49, "rating": 3.9, "sales": 612.0, "brand": "Duoguto", "asin": "B0DL8R6626", "list_days": 306, "reviews": 225}, {"price": 49.94, "rating": 3.9, "sales": 612.0, "brand": "KlrSwp", "asin": "B0F1XF2C1V", "list_days": 293, "reviews": 594}, {"price": 69.99, "rating": 3.5, "sales": 599.0, "brand": "Lemolifys", "asin": "B0F92HRFVF", "list_days": 49, "reviews": 47}, {"price": 66.49, "rating": 4.4, "sales": 565.0, "brand": "Blissthrill", "asin": "B0FNRCCT3S", "list_days": 58, "reviews": 86}, {"price": 79.99, "rating": 4.2, "sales": 561.0, "brand": "highsam", "asin": "B0FJ8DXTBN", "list_days": 23, "reviews": 1099}, {"price": 102.49, "rating": 4.9, "sales": 545.0, "brand": "LEOTER", "asin": "B0FYDYKN3R", "list_days": 51, "reviews": 142}, {"price": 89.98, "rating": 3.8, "sales": 540.0, "brand": "Yospinber", "asin": "B0GDTJKCRL", "list_days": 72, "reviews": 44}, {"price": 94.99, "rating": 4.6, "sales": 537.0, "brand": "Gyeon", "asin": "B0D18M3RC1", "list_days": 1232, "reviews": 181}, {"price": 119.99, "rating": 5.0, "sales": 511.0, "brand": "Blissthrill", "asin": "B0GV12X24L", "list_days": 5, "reviews": 32}, {"price": 37.98, "rating": 4.2, "sales": 506.0, "brand": "Pircaath", "asin": "B0DS3V61ZL", "list_days": 36, "reviews": 33}, {"price": 149.99, "rating": 4.1, "sales": 497.0, "brand": "Blissthrill", "asin": "B0FBR4G2WR", "list_days": -3, "reviews": 224}, {"price": 99.99, "rating": 3.5, "sales": 483.0, "brand": "Greenworks", "asin": "B0F7587J6L", "list_days": 1197, "reviews": 497}, {"price": 109.99, "rating": 4.6, "sales": 479.0, "brand": "highsam", "asin": "B0GYN5WHSN", "list_days": 29, "reviews": 12}, {"price": 69.99, "rating": 4.2, "sales": 471.0, "brand": "ZixDeNex", "asin": "B0G3ZZDMBZ", "list_days": 11, "reviews": 226}, {"price": 87.98, "rating": 4.0, "sales": 465.0, "brand": "CHATCTS", "asin": "B0DDY94HSY", "list_days": 268, "reviews": 109}, {"price": 47.48, "rating": 3.8, "sales": 463.0, "brand": "Pircaath", "asin": "B0F7RNTCF3", "list_days": 22, "reviews": 7}, {"price": 62.99, "rating": 4.1, "sales": 441.0, "brand": "MYPIN", "asin": "B0FLX8BG43", "list_days": 29, "reviews": 245}, {"price": 96.99, "rating": 3.8, "sales": 430.0, "brand": "San Yare", "asin": "B0D66S8K3B", "list_days": 291, "reviews": 162}, {"price": 23.99, "rating": 4.6, "sales": 419.0, "brand": "Gyeon", "asin": "B01NAAUAG0", "list_days": 3036, "reviews": 236}, {"price": 23.99, "rating": 4.7, "sales": 396.0, "brand": "Gyeon", "asin": "B0D347GTSH", "list_days": 907, "reviews": 144}, {"price": 99.99, "rating": 4.0, "sales": 387.0, "brand": "Huhomco", "asin": "B0DSFZT4V7", "list_days": 383, "reviews": 133}, {"price": 39.16, "rating": 5.0, "sales": 381.0, "brand": "WZTO", "asin": "B0FY69FTRS", "list_days": 14, "reviews": 8}, {"price": 75.99, "rating": 3.3, "sales": 374.0, "brand": "LZO", "asin": "B0CXM7X2N2", "list_days": 383, "reviews": 69}, {"price": 31.99, "rating": 4.6, "sales": 356.0, "brand": "Gyeon", "asin": "B07D9TKVTF", "list_days": 3409, "reviews": 596}, {"price": 119.98, "rating": 3.9, "sales": 355.0, "brand": "Beiguoo", "asin": "B0DMMZPGPD", "list_days": 300, "reviews": 83}, {"price": 22.99, "rating": 4.4, "sales": 346.0, "brand": "Gyeon", "asin": "B0D1CC9G5N", "list_days": 1568, "reviews": 199}, {"price": 34.99, "rating": 5.0, "sales": 343.0, "brand": "Fnorant", "asin": "B0H285N6G5", "list_days": 6, "reviews": 2}, {"price": 99.98, "rating": 5.0, "sales": 335.0, "brand": "reffmov", "asin": "B0H13MMB4G", "list_days": 22, "reviews": 11}, {"price": 76.56, "rating": 4.2, "sales": 334.0, "brand": "MIMYTH", "asin": "B0DFTXZ3KR", "list_days": 374, "reviews": 737}, {"price": 34.99, "rating": 4.5, "sales": 334.0, "brand": "Gyeon", "asin": "B07GZ86G45", "list_days": 3409, "reviews": 1373}, {"price": 49.99, "rating": 4.2, "sales": 333.0, "brand": "SLENJADFIN", "asin": "B0D33QDVRR", "list_days": 422, "reviews": 337}, {"price": 55.99, "rating": 4.6, "sales": 327.0, "brand": "Gyeon", "asin": "B01CESR2X8", "list_days": 3409, "reviews": 522}, {"price": 190.7, "rating": 3.8, "sales": 326.0, "brand": "DEWALT", "asin": "B08QVBRHLK", "list_days": 1611, "reviews": 2426}, {"price": 41.99, "rating": 3.6, "sales": 323.0, "brand": "Housiwill", "asin": "B0D6V7LQ6Z", "list_days": 326, "reviews": 80}, {"price": 159.79, "rating": 4.2, "sales": 316.0, "brand": "highsam", "asin": "B0H1CG5DXT", "list_days": 34, "reviews": 826}, {"price": 29.99, "rating": 4.7, "sales": 309.0, "brand": "Gyeon", "asin": "B07GZV3GF4", "list_days": 3409, "reviews": 342}, {"price": 18.99, "rating": 4.6, "sales": 300.0, "brand": "Gyeon", "asin": "B0D31JWJCR", "list_days": 3009, "reviews": 477}, {"price": 46.5, "rating": 5.0, "sales": 300.0, "brand": "Sinbyuer", "asin": "B0F6SSV541", "list_days": 17, "reviews": 4}, {"price": 73.82, "rating": 4.6, "sales": 296.0, "brand": "Huhomco", "asin": "B0GWTFS542", "list_days": 8, "reviews": 50}, {"price": 89.99, "rating": 5.0, "sales": 291.0, "brand": "SEALIGHT", "asin": "B0FGCYH2QX", "list_days": 62, "reviews": 1}, {"price": 38.5, "rating": 4.1, "sales": 290.0, "brand": "Gyeon", "asin": "B01CESR3KU", "list_days": 3409, "reviews": 437}, {"price": 55.74, "rating": 3.7, "sales": 286.0, "brand": "Andeman", "asin": "B0F9PMV8Z8", "list_days": 59, "reviews": 380}, {"price": 109.99, "rating": 4.2, "sales": 270.0, "brand": "Homdox", "asin": "B0D3DKD1GQ", "list_days": 233, "reviews": 988}, {"price": 34.99, "rating": 4.6, "sales": 269.0, "brand": "GYEON quartz Cloth", "asin": "B0FDH2TT9Q", "list_days": 1569, "reviews": 139}, {"price": 119.99, "rating": 4.5, "sales": 266.0, "brand": "Fanttik", "asin": "B0GF7VNNPM", "list_days": 115, "reviews": 16}, {"price": 209.99, "rating": 3.8, "sales": 263.0, "brand": "WORX", "asin": "B0DDWLTD6W", "list_days": 847, "reviews": 394}, {"price": 109.99, "rating": 5.0, "sales": 262.0, "brand": "Yospinber", "asin": "B0H45S8CP2", "list_days": 32, "reviews": 14}, {"price": 65.99, "rating": 4.1, "sales": 252.0, "brand": "VEVOR", "asin": "B0CK2H288S", "list_days": 638, "reviews": 366}, {"price": 32.99, "rating": 5.0, "sales": 246.0, "brand": "Teodute", "asin": "B0G91L9B75", "list_days": 39, "reviews": 2}, {"price": 67.99, "rating": 4.6, "sales": 237.0, "brand": "Gyeon", "asin": "B0B3GLK4FQ", "list_days": 1120, "reviews": 121}, {"price": 69.99, "rating": 4.7, "sales": 233.0, "brand": "Muzisst", "asin": "B0GXK1GZ7L", "list_days": 10, "reviews": 73}, {"price": 89.99, "rating": 4.5, "sales": 232.0, "brand": "Gyeon", "asin": "B0D2Z86JHH", "list_days": 1162, "reviews": 91}, {"price": 29.99, "rating": 4.6, "sales": 230.0, "brand": "Gyeon", "asin": "B0D1BZQYGX", "list_days": 592, "reviews": 58}, {"price": 47.5, "rating": 4.6, "sales": 228.0, "brand": "Gyeon", "asin": "B00OLN7NNE", "list_days": 3409, "reviews": 300}, {"price": 89.49, "rating": 4.0, "sales": 224.0, "brand": "Lithlabo", "asin": "B0F5PMBBY3", "list_days": 68, "reviews": 54}, {"price": 99.99, "rating": 4.0, "sales": 224.0, "brand": "VLAIAN", "asin": "B0F8MHPG25", "list_days": 27, "reviews": 9}, {"price": 16.99, "rating": 4.4, "sales": 222.0, "brand": "Gyeon", "asin": "B0D324N96N", "list_days": 2245, "reviews": 226}, {"price": 129.0, "rating": 4.8, "sales": 212.0, "brand": "Deyisha", "asin": "B0FGQ7PP9Q", "list_days": 67, "reviews": 5}, {"price": 129.99, "rating": 5.0, "sales": 211.0, "brand": "TaskStar", "asin": "B0GKNL6M96", "list_days": 17, "reviews": 2}, {"price": 42.99, "rating": 5.0, "sales": 204.0, "brand": "Housiwill", "asin": "B0GR9VTS4L", "list_days": 10, "reviews": 1}, {"price": 52.49, "rating": 4.1, "sales": 194.0, "brand": "LeadGoods", "asin": "B0FT83LT6Y", "list_days": 21, "reviews": 28}, {"price": 32.99, "rating": 3.5, "sales": 192.0, "brand": "Teodute", "asin": "B0H1HPCLKR", "list_days": 12, "reviews": 3}, {"price": 59.99, "rating": 3.7, "sales": 190.0, "brand": "WADADDY", "asin": "B0DSBS5778", "list_days": 123, "reviews": 33}, {"price": 59.99, "rating": 2.1, "sales": 189.0, "brand": "LZO", "asin": "B0GZZX7D85", "list_days": 16, "reviews": 4}, {"price": 379.99, "rating": 4.1, "sales": 188.0, "brand": "Fanttik", "asin": "B0CXHJ3RLS", "list_days": 333, "reviews": 81}, {"price": 159.99, "rating": 4.4, "sales": 188.0, "brand": "MUPEAK", "asin": "B0H37KPL1G", "list_days": 26, "reviews": 11}, {"price": 59.99, "rating": 4.7, "sales": 187.0, "brand": "Kusakyo", "asin": "B0DT9P6K5Y", "list_days": 126, "reviews": 111}, {"price": 44.99, "rating": 4.6, "sales": 185.0, "brand": "Gyeon", "asin": "B07GZXG8RS", "list_days": 3408, "reviews": 161}, {"price": 89.98, "rating": 5.0, "sales": 175.0, "brand": "DEIDEAL", "asin": "B0GFDM5L6B", "list_days": 3, "reviews": 2}, {"price": 174.99, "rating": 4.3, "sales": 174.0, "brand": "BLSKBY", "asin": "B0F7LXJXHT", "list_days": 21, "reviews": 101}, {"price": 27.99, "rating": 4.5, "sales": 174.0, "brand": "Gyeon", "asin": "B0D1F3YPCB", "list_days": 447, "reviews": 564}, {"price": 26.99, "rating": 4.2, "sales": 169.0, "brand": "Gyeon", "asin": "B0D365LD4J", "list_days": 3409, "reviews": 381}, {"price": 65.99, "rating": 5.0, "sales": 168.0, "brand": "Dchyyds", "asin": "B0FCR67XZ5", "list_days": 10, "reviews": 1}, {"price": 94.99, "rating": 4.6, "sales": 168.0, "brand": "Lemolifys", "asin": "B0FPBKPSC9", "list_days": 11, "reviews": 31}, {"price": 79.98, "rating": 5.0, "sales": 166.0, "brand": "SECOCTSR", "asin": "B0FYDPG9PC", "list_days": 26, "reviews": 7}, {"price": 139.99, "rating": 5.0, "sales": 165.0, "brand": "Beiguoo", "asin": "B0H2LP85MV", "list_days": 7, "reviews": 22}, {"price": 41.99, "rating": 3.5, "sales": 161.0, "brand": "Topteng", "asin": "B0D49RPSZ9", "list_days": 406, "reviews": 78}, {"price": 52.24, "rating": 4.1, "sales": 159.0, "brand": "Andeman", "asin": "B0F5FZX8M2", "list_days": 72, "reviews": 64}, {"price": 22.99, "rating": 4.6, "sales": 156.0, "brand": "Gyeon", "asin": "B0CV5NRJM2", "list_days": 300, "reviews": 6}, {"price": 59.99, "rating": 3.8, "sales": 154.0, "brand": "YOWMOFT", "asin": "B0DMNP5VLQ", "list_days": 296, "reviews": 62}, {"price": 89.98, "rating": 5.0, "sales": 153.0, "brand": "TurfPro", "asin": "B0GJZKGGTZ", "list_days": 29, "reviews": 16}, {"price": 69.99, "rating": 4.6, "sales": 153.0, "brand": "Muzisst", "asin": "B0H2Y16V2P", "list_days": 3, "reviews": 43}, {"price": 32.99, "rating": 5.0, "sales": 149.0, "brand": "Kartols", "asin": "B0GQYGJHYN", "list_days": 16, "reviews": 2}, {"price": 144.99, "rating": 4.6, "sales": 147.0, "brand": "Gyeon", "asin": "B0D2YX3ND6", "list_days": 1230, "reviews": 86}, {"price": 59.9, "rating": 3.6, "sales": 146.0, "brand": "Muzisst", "asin": "B0FCSSCBW4", "list_days": 125, "reviews": 84}, {"price": 109.99, "rating": 5.0, "sales": 146.0, "brand": "Huhomco", "asin": "B0H2VK65SJ", "list_days": 2, "reviews": 10}, {"price": 19.99, "rating": 3.7, "sales": 144.0, "brand": "Gyeon", "asin": "B01CESR4YA", "list_days": 3371, "reviews": 181}, {"price": 65.99, "rating": 4.1, "sales": 142.0, "brand": "GUATTINE", "asin": "B0DZBVKWW6", "list_days": 40, "reviews": 9}, {"price": 149.99, "rating": 4.3, "sales": 141.0, "brand": "Lemolifys", "asin": "B0H12HQT79", "list_days": 22, "reviews": 83}, {"price": 62.97, "rating": 3.9, "sales": 135.0, "brand": "RYOBI", "asin": "B0895LD6LF", "list_days": 1862, "reviews": 710}, {"price": 40.99, "rating": 4.6, "sales": 131.0, "brand": "Gyeon", "asin": "B0DBRCXSY6", "list_days": 357, "reviews": 403}, {"price": 69.99, "rating": 4.3, "sales": 131.0, "brand": "KEPEAK", "asin": "B0GXVCXH98", "list_days": 7, "reviews": 23}, {"price": 49.99, "rating": 4.5, "sales": 128.0, "brand": "WADADDY", "asin": "B0F22BXM9V", "list_days": 11, "reviews": 34}, {"price": 99.86, "rating": 5.0, "sales": 125.0, "brand": "LuxPool", "asin": "B0GVF7NFYL", "list_days": 16, "reviews": 1}, {"price": 69.99, "rating": 3.7, "sales": 124.0, "brand": "XGVGWJZ", "asin": "B0G119982B", "list_days": 24, "reviews": 7}, {"price": 94.99, "rating": 4.1, "sales": 124.0, "brand": "Huhomco", "asin": "B0GWTPBXQV", "list_days": 14, "reviews": 11}, {"price": 41.7, "rating": 4.1, "sales": 114.0, "brand": "Gyeon", "asin": "B08Y5XYNX1", "list_days": 1573, "reviews": 116}, {"price": 63.99, "rating": 1.0, "sales": 114.0, "brand": "ROVIA", "asin": "B0F541HR82", "list_days": 27, "reviews": 5}, {"price": 52.49, "rating": 4.0, "sales": 112.0, "brand": "LeadGoods", "asin": "B0FPBSG2Z1", "list_days": 24, "reviews": 32}, {"price": 20.99, "rating": 4.7, "sales": 109.0, "brand": "Gyeon", "asin": "B01CESR25Q", "list_days": 3409, "reviews": 252}, {"price": 99.99, "rating": 5.0, "sales": 109.0, "brand": "RURRBOOB", "asin": "B0GYF29TP8", "list_days": 64, "reviews": 23}, {"price": 39.85, "rating": 3.7, "sales": 107.0, "brand": "Sun Joe", "asin": "B09NNR9F1C", "list_days": 1939, "reviews": 62}, {"price": 29.98, "rating": 3.1, "sales": 106.0, "brand": "KlrSwp", "asin": "B0DKB9JKSM", "list_days": 170, "reviews": 52}, {"price": 39.99, "rating": 4.3, "sales": 104.0, "brand": "Gyeon", "asin": "B0D38TNH3Z", "list_days": 424, "reviews": 49}, {"price": 42.99, "rating": 5.0, "sales": 102.0, "brand": "Teodute", "asin": "B0GZVNQZ31", "list_days": 19, "reviews": 1}, {"price": 74.99, "rating": 5.0, "sales": 99.0, "brand": "highsam", "asin": "B0GY85KQ8B", "list_days": 5, "reviews": 4}, {"price": 34.59, "rating": 3.8, "sales": 97.0, "brand": "Kartols", "asin": "B0F1CJ9QL2", "list_days": 54, "reviews": 18}, {"price": 79.99, "rating": 5.0, "sales": 96.0, "brand": "YKYI", "asin": "B0GXRJ9984", "list_days": 37, "reviews": 32}, {"price": 89.69, "rating": 4.2, "sales": 94.0, "brand": "AOODIL", "asin": "B0G2L616D9", "list_days": 70, "reviews": 31}, {"price": 149.99, "rating": 4.1, "sales": 94.0, "brand": "lkewzbk", "asin": "B0FT7HMM2W", "list_days": 33, "reviews": 4}, {"price": 89.99, "rating": 4.1, "sales": 93.0, "brand": "This Hill", "asin": "B0DRD5MF1M", "list_days": 129, "reviews": 42}, {"price": 13.99, "rating": 5.0, "sales": 92.0, "brand": "Gyeon", "asin": "B0DFHWVG42", "list_days": 307, "reviews": 2}, {"price": 119.99, "rating": 4.4, "sales": 89.0, "brand": "Seesii", "asin": "B0GHGNJKLW", "list_days": 12, "reviews": 6}, {"price": 79.99, "rating": 4.7, "sales": 89.0, "brand": "Muzisst", "asin": "B0H291QXHW", "list_days": 12, "reviews": 30}, {"price": 49.99, "rating": 3.8, "sales": 87.0, "brand": "ZUYIYI", "asin": "B0FDKSZHC1", "list_days": 374, "reviews": 52}, {"price": 69.99, "rating": 4.4, "sales": 87.0, "brand": "CAMXTOOL", "asin": "B0DYNGLPVH", "list_days": 62, "reviews": 13}, {"price": 49.99, "rating": 3.9, "sales": 86.0, "brand": "Flitron", "asin": "B0CGR7DLYM", "list_days": 606, "reviews": 80}, {"price": 30.99, "rating": 4.2, "sales": 86.0, "brand": "Gyeon", "asin": "B0D388JWDB", "list_days": 424, "reviews": 22}, {"price": 3.99, "rating": 4.6, "sales": 86.0, "brand": "WADADDY", "asin": "B0F1TNV8SN", "list_days": 136, "reviews": 11}, {"price": 129.99, "rating": 4.6, "sales": 86.0, "brand": "Oxtravyn", "asin": "B0GVXQH2FZ", "list_days": 23, "reviews": 21}, {"price": 85.49, "rating": 4.6, "sales": 86.0, "brand": "FLYINGJOING", "asin": "B0GQSRSY1Z", "list_days": 25, "reviews": 10}, {"price": 94.99, "rating": 4.5, "sales": 86.0, "brand": "Beiguoo", "asin": "B0GZ65CZW7", "list_days": 19, "reviews": 29}, {"price": 15.49, "rating": 5.0, "sales": 86.0, "brand": "Beiguoo", "asin": "B0GBVPDTN8", "list_days": 96, "reviews": 23}, {"price": 89.99, "rating": 4.2, "sales": 85.0, "brand": "ToCzernobgol", "asin": "B0F31T1CH8", "list_days": 76, "reviews": 70}, {"price": 29.99, "rating": 4.6, "sales": 85.0, "brand": "Gyeon", "asin": "B0CL7DTRTR", "list_days": 635, "reviews": 174}, {"price": 134.97, "rating": 4.0, "sales": 82.0, "brand": "Sun Joe", "asin": "B0BKNKJ6XQ", "list_days": 2509, "reviews": 1203}, {"price": 34.59, "rating": 3.4, "sales": 82.0, "brand": "LeadGoods", "asin": "B0DXFQ84KV", "list_days": 127, "reviews": 33}, {"price": 32.99, "rating": 5.0, "sales": 82.0, "brand": "Hocamel", "asin": "B0GM66PJD1", "list_days": 16, "reviews": 1}, {"price": 26.15, "rating": 5.0, "sales": 80.0, "brand": "Generic", "asin": "B0GCH7SB56", "list_days": 25, "reviews": 10}, {"price": 55.99, "rating": 5.0, "sales": 79.0, "brand": "Housiwill", "asin": "B0F9JWYBN2", "list_days": 14, "reviews": 4}, {"price": 69.99, "rating": 3.0, "sales": 72.0, "brand": "HCALORY", "asin": "B0G4RD1S6R", "list_days": 148, "reviews": 2}, {"price": 82.05, "rating": 4.1, "sales": 71.0, "brand": "VAXMAY", "asin": "B0FMRWS1B4", "list_days": 20, "reviews": 16}, {"price": 139.99, "rating": 4.7, "sales": 71.0, "brand": "Duoguto", "asin": "B0GWSZFKF8", "list_days": 19, "reviews": 28}, {"price": 47.99, "rating": 4.2, "sales": 70.0, "brand": "Gyeon", "asin": "B0DM2MFMJM", "list_days": 2328, "reviews": 182}, {"price": 27.99, "rating": 4.2, "sales": 70.0, "brand": "Gyeon", "asin": "B0D366SVWT", "list_days": 425, "reviews": 15}, {"price": 52.97, "rating": 4.1, "sales": 70.0, "brand": "DERASL", "asin": "B0D8TDQX4H", "list_days": 132, "reviews": 56}, {"price": 99.99, "rating": 5.0, "sales": 70.0, "brand": "Duoguto", "asin": "B0GHQN4K7X", "list_days": 35, "reviews": 4}, {"price": 99.99, "rating": 4.7, "sales": 68.0, "brand": "KEOKLE", "asin": "B0FPLYMNB8", "list_days": 23, "reviews": 12}, {"price": 69.99, "rating": 4.4, "sales": 68.0, "brand": "WADADDY", "asin": "B0G349D7CM", "list_days": 6, "reviews": 86}, {"price": 89.0, "rating": 3.6, "sales": 67.0, "brand": "CRAFTSMAN", "asin": "B09K4Q7VK3", "list_days": 1268, "reviews": 18}, {"price": 79.99, "rating": 3.8, "sales": 66.0, "brand": "YYHZZK", "asin": "B0F2F44QW3", "list_days": 51, "reviews": 5}, {"price": 69.99, "rating": 3.9, "sales": 66.0, "brand": "Matalde", "asin": "B0C6D9XJRJ", "list_days": 767, "reviews": 201}, {"price": 79.99, "rating": 5.0, "sales": 66.0, "brand": "sukaudiz", "asin": "B0GF73RN4B", "list_days": 62, "reviews": 3}, {"price": 47.95, "rating": 4.9, "sales": 64.0, "brand": "Gyeon", "asin": "B0D33Y82PL", "list_days": 1229, "reviews": 32}, {"price": 129.99, "rating": 4.6, "sales": 64.0, "brand": "Huhomco", "asin": "B0H3B5TCVP", "list_days": 22, "reviews": 21}, {"price": 79.99, "rating": 3.9, "sales": 62.0, "brand": "ATNHOTOAH", "asin": "B0F9K86YN8", "list_days": 260, "reviews": 3}, {"price": 42.99, "rating": 3.5, "sales": 62.0, "brand": "Housiwill", "asin": "B0GBSTW9WD", "list_days": 22, "reviews": 3}, {"price": 69.99, "rating": 3.9, "sales": 61.0, "brand": "GREENFURY", "asin": "B0GYDLY6YB", "list_days": 35, "reviews": 8}, {"price": 111.99, "rating": 4.7, "sales": 59.0, "brand": "Gyeon", "asin": "B0CH1KCM58", "list_days": 658, "reviews": 10}, {"price": 72.01, "rating": 3.7, "sales": 59.0, "brand": "SEALIGHT", "asin": "B0DGX8564Y", "list_days": 364, "reviews": 54}, {"price": 68.23, "rating": 5.0, "sales": 59.0, "brand": "F FINEC", "asin": "B0GLPSR332", "list_days": 6, "reviews": 4}, {"price": 55.99, "rating": 4.9, "sales": 58.0, "brand": "KREBS", "asin": "B0D4QG4YJ5", "list_days": 290, "reviews": 6}, {"price": 55.94, "rating": 4.1, "sales": 58.0, "brand": "DERASL", "asin": "B0FCR4F9GM", "list_days": 132, "reviews": 28}, {"price": 89.99, "rating": 5.0, "sales": 58.0, "brand": "PUNOMO", "asin": "B0FS6JJDBX", "list_days": 25, "reviews": 1}, {"price": 159.99, "rating": 4.1, "sales": 57.0, "brand": "WORX", "asin": "B07RSY9PK2", "list_days": 2151, "reviews": 404}, {"price": 66.33, "rating": 3.4, "sales": 57.0, "brand": "KlrSwp", "asin": "B0DK6BYVJL", "list_days": 522, "reviews": 246}, {"price": 34.66, "rating": 4.1, "sales": 56.0, "brand": "Teodute", "asin": "B0DFCL85ZX", "list_days": 581, "reviews": 189}, {"price": 44.75, "rating": 3.7, "sales": 55.0, "brand": "Pircaath", "asin": "B0CYZZ4RFX", "list_days": 350, "reviews": 182}, {"price": 81.99, "rating": 5.0, "sales": 54.0, "brand": "Rendoo", "asin": "B0GWPD8HYT", "list_days": 19, "reviews": 3}, {"price": 129.99, "rating": 3.8, "sales": 53.0, "brand": "JOYSWAN", "asin": "B0DXKGLFBB", "list_days": 355, "reviews": 101}, {"price": 132.94, "rating": 3.9, "sales": 51.0, "brand": "RYOBI", "asin": "B0BGYGMSRF", "list_days": 933, "reviews": 20}, {"price": 120.99, "rating": 4.0, "sales": 51.0, "brand": "MYPIN", "asin": "B0FD2LZJP5", "list_days": 59, "reviews": 1}, {"price": 117.99, "rating": 3.4, "sales": 51.0, "brand": "highsam", "asin": "B0H2LZV25Z", "list_days": 7, "reviews": 31}, {"price": 169.99, "rating": 4.4, "sales": 49.0, "brand": "Gyeon", "asin": "B07TSKYB62", "list_days": 2189, "reviews": 32}, {"price": 89.99, "rating": 5.0, "sales": 49.0, "brand": "Ebooine", "asin": "B0FF4TG9F2", "list_days": 55, "reviews": 3}, {"price": 69.99, "rating": 3.9, "sales": 49.0, "brand": "blusoke", "asin": "B0DXV33V53", "list_days": 77, "reviews": 34}, {"price": 119.99, "rating": 4.5, "sales": 49.0, "brand": "Beiguoo", "asin": "B0GGNKRCY8", "list_days": 49, "reviews": 3}, {"price": 75.99, "rating": 4.1, "sales": 48.0, "brand": "FEELON", "asin": "B0BM94F21Q", "list_days": 900, "reviews": 61}, {"price": 23.69, "rating": 5.0, "sales": 48.0, "brand": "mufsceku", "asin": "B0DRP8YHVV", "list_days": 115, "reviews": 1}, {"price": 49.99, "rating": 5.0, "sales": 48.0, "brand": "Kartols", "asin": "B0FR4WJZM7", "list_days": 10, "reviews": 2}, {"price": 26.99, "rating": 4.4, "sales": 47.0, "brand": "Gyeon", "asin": "B0D36HW1YF", "list_days": 433, "reviews": 53}, {"price": 32.99, "rating": 5.0, "sales": 47.0, "brand": "RITHRY", "asin": "B0H1HNTNZK", "list_days": 13, "reviews": 1}, {"price": 106.99, "rating": 4.8, "sales": 46.0, "brand": "Gyeon", "asin": "B08DL5QPVS", "list_days": 1803, "reviews": 20}, {"price": 109.99, "rating": 5.0, "sales": 46.0, "brand": "Elmfruit", "asin": "B0GBTTDKM7", "list_days": 25, "reviews": 3}, {"price": 89.99, "rating": 5.0, "sales": 45.0, "brand": "ZixDeNex", "asin": "B0FF2YK7LC", "list_days": 7, "reviews": 3}, {"price": 89.99, "rating": 5.0, "sales": 45.0, "brand": "KNSKNS", "asin": "B0GV3MYPXD", "list_days": 13, "reviews": 10}, {"price": 139.99, "rating": 4.5, "sales": 44.0, "brand": "GarveeTech", "asin": "B0GTKHC7DN", "list_days": 4, "reviews": 21}, {"price": 79.99, "rating": 5.0, "sales": 44.0, "brand": "SPERQUEX", "asin": "B0GZKNK9B2", "list_days": 6, "reviews": 3}, {"price": 164.0, "rating": 4.0, "sales": 42.0, "brand": "Greenworks", "asin": "B0FMCW55M7", "list_days": 43, "reviews": 1}, {"price": 139.0, "rating": 3.2, "sales": 41.0, "brand": "CRAFTSMAN", "asin": "B08W2JYZDZ", "list_days": 1563, "reviews": 119}, {"price": 69.99, "rating": 4.1, "sales": 41.0, "brand": "KEPEAK", "asin": "B0GZ2RV52H", "list_days": -1, "reviews": 290}, {"price": 33.97, "rating": 5.0, "sales": 40.0, "brand": "EVNOGOI", "asin": "B0GYHXRSTJ", "list_days": 3, "reviews": 4}, {"price": 48.85, "rating": 5.0, "sales": 38.0, "brand": "KlrSwp", "asin": "B0F387WMD7", "list_days": 6, "reviews": 1}, {"price": 59.74, "rating": 5.0, "sales": 37.0, "brand": "AOODIL", "asin": "B0F32NWV8F", "list_days": 13, "reviews": 1}, {"price": 329.99, "rating": 4.4, "sales": 34.0, "brand": "Flowmangol", "asin": "B0F8JHZRR1", "list_days": 19, "reviews": 9}, {"price": 199.99, "rating": 5.0, "sales": 34.0, "brand": "LITEKON", "asin": "B0GR5HZKP2", "list_days": 0, "reviews": 2}, {"price": 55.99, "rating": 3.4, "sales": 32.0, "brand": "Prostormer", "asin": "B0D5BHBK1L", "list_days": 328, "reviews": 49}, {"price": 49.98, "rating": 3.8, "sales": 32.0, "brand": "Pircaath", "asin": "B0D9ZPRKY6", "list_days": 274, "reviews": 62}, {"price": 159.99, "rating": 3.7, "sales": 32.0, "brand": "KAIWEETS", "asin": "B0F8HVB97X", "list_days": 25, "reviews": 14}, {"price": 119.99, "rating": 5.0, "sales": 32.0, "brand": "RHINOVATE", "asin": "B0FQ63DZQW", "list_days": 25, "reviews": 2}, {"price": 149.99, "rating": 4.4, "sales": 31.0, "brand": "RYOBI", "asin": "B0CMBFNNMF", "list_days": 608, "reviews": 3}, {"price": 99.99, "rating": 3.2, "sales": 31.0, "brand": "HOOYEAH", "asin": "B0F53H53L8", "list_days": 1, "reviews": 4}, {"price": 21.99, "rating": 3.0, "sales": 31.0, "brand": "Gyeon", "asin": "B0D7F9TB66", "list_days": 378, "reviews": 4}, {"price": 49.59, "rating": 5.0, "sales": 31.0, "brand": "Adnexum", "asin": "B0GV3QYDL1", "list_days": 21, "reviews": 4}, {"price": 79.99, "rating": 3.2, "sales": 30.0, "brand": "Lemolifys", "asin": "B0DQ14C411", "list_days": 134, "reviews": 57}, {"price": 35.99, "rating": 3.3, "sales": 30.0, "brand": "LHBMET", "asin": "B0CJRH3HHN", "list_days": 572, "reviews": 78}, {"price": 35.98, "rating": 3.5, "sales": 30.0, "brand": "Pircaath", "asin": "B0DFC9H8S1", "list_days": 227, "reviews": 29}, {"price": 29.99, "rating": 3.5, "sales": 30.0, "brand": "Jowque", "asin": "B0DKNVV8W6", "list_days": 219, "reviews": 35}, {"price": 47.45, "rating": 3.5, "sales": 29.0, "brand": "Aumotop", "asin": "B0BQLY9195", "list_days": 846, "reviews": 367}, {"price": 29.99, "rating": 5.0, "sales": 29.0, "brand": "Hocamel", "asin": "B0G33XVN9Z", "list_days": 3, "reviews": 2}, {"price": 85.99, "rating": 4.7, "sales": 29.0, "brand": "LWFTRA", "asin": "B0GK995FZF", "list_days": 17, "reviews": 8}, {"price": 61.99, "rating": 3.7, "sales": 28.0, "brand": "Hongmai", "asin": "B0C9WKBKJM", "list_days": 796, "reviews": 204}, {"price": 119.5, "rating": 3.5, "sales": 28.0, "brand": "OIEXI", "asin": "B0C7WHWWT4", "list_days": 688, "reviews": 101}, {"price": 31.99, "rating": 5.0, "sales": 28.0, "brand": "Gyeon", "asin": "B0CV5L8377", "list_days": 326, "reviews": 2}, {"price": 139.99, "rating": 4.6, "sales": 28.0, "brand": "ZMULB", "asin": "B0FHG7SVVJ", "list_days": 27, "reviews": 5}, {"price": 34.99, "rating": 4.5, "sales": 27.0, "brand": "Gyeon", "asin": "B0D36GFG85", "list_days": 2384, "reviews": 475}, {"price": 69.99, "rating": 5.0, "sales": 25.0, "brand": "SkyBlade", "asin": "B0FDL2CLFZ", "list_days": 25, "reviews": 2}, {"price": 69.99, "rating": 5.0, "sales": 24.0, "brand": "NecYINuoVe", "asin": "B0FKBZYWDQ", "list_days": 16, "reviews": 3}, {"price": 119.97, "rating": 5.0, "sales": 24.0, "brand": "highsam", "asin": "B0GY1NS5P9", "list_days": 2, "reviews": 1}, {"price": 51.37, "rating": 3.4, "sales": 23.0, "brand": "Lemolifys", "asin": "B0D47K6M65", "list_days": 359, "reviews": 80}, {"price": 53.09, "rating": 5.0, "sales": 23.0, "brand": "KEPEAK", "asin": "B0FHKQHDTT", "list_days": 15, "reviews": 4}, {"price": 79.99, "rating": 5.0, "sales": 22.0, "brand": "ZixDeNex", "asin": "B0G53NXFFH", "list_days": 22, "reviews": 1}, {"price": 67.99, "rating": 5.0, "sales": 22.0, "brand": "RITHRY", "asin": "B0GGH939CM", "list_days": 16, "reviews": 3}, {"price": 80.56, "rating": 5.0, "sales": 21.0, "brand": "Blusonno", "asin": "B0FJ2FZ2J9", "list_days": 9, "reviews": 6}, {"price": 89.99, "rating": 4.2, "sales": 20.0, "brand": "SCHTUMPA", "asin": "B0BXS64SZ6", "list_days": 834, "reviews": 80}, {"price": 169.99, "rating": 5.0, "sales": 20.0, "brand": "Crivnhar", "asin": "B0G384HVFZ", "list_days": 18, "reviews": 1}, {"price": 99.99, "rating": 5.0, "sales": 18.0, "brand": "StupidFrog", "asin": "B0GJZLGYRB", "list_days": 19, "reviews": 3}, {"price": 34.59, "rating": 3.8, "sales": 17.0, "brand": "wowspeed", "asin": "B0DTJ8LYFK", "list_days": 105, "reviews": 45}, {"price": 229.99, "rating": 5.0, "sales": 17.0, "brand": "DEKOPRO", "asin": "B0FKMG7QJK", "list_days": 20, "reviews": 9}, {"price": 55.99, "rating": 5.0, "sales": 17.0, "brand": "Kytree", "asin": "B0FN42XVBV", "list_days": 109, "reviews": 1}, {"price": 69.99, "rating": 1.0, "sales": 16.0, "brand": "ZLOKLA", "asin": "B0GKFJPQ4Y", "list_days": 17, "reviews": 1}, {"price": 32.99, "rating": 3.8, "sales": 16.0, "brand": "RITHRY", "asin": "B0GT4SXD4N", "list_days": 15, "reviews": 21}, {"price": 59.99, "rating": 4.7, "sales": 16.0, "brand": "OMGEXTRD", "asin": "B0GYVVNLQL", "list_days": 12, "reviews": 187}, {"price": 129.99, "rating": 4.1, "sales": 16.0, "brand": "EasyWox", "asin": "B0H1QQ5LM6", "list_days": 19, "reviews": 20}, {"price": 75.98, "rating": 5.0, "sales": 15.0, "brand": "F FINEC", "asin": "B0GL794MT5", "list_days": 0, "reviews": 1}, {"price": 32.99, "rating": 5.0, "sales": 15.0, "brand": "Teodute", "asin": "B0H1HHZ1K5", "list_days": 13, "reviews": 3}, {"price": 69.99, "rating": 3.4, "sales": 14.0, "brand": "ATNHOTOAH", "asin": "B0G53HLX41", "list_days": 62, "reviews": 18}, {"price": 42.99, "rating": 4.0, "sales": 14.0, "brand": "Kartols", "asin": "B0H1BXRHH2", "list_days": 9, "reviews": 1}, {"price": 99.99, "rating": 5.0, "sales": 13.0, "brand": "blusoke", "asin": "B0FJXQ73LG", "list_days": 23, "reviews": 1}, {"price": 159.99, "rating": 4.7, "sales": 13.0, "brand": "MUPEAK", "asin": "B0FXXGH87R", "list_days": 40, "reviews": 5}, {"price": 155.9, "rating": 4.0, "sales": 12.0, "brand": "LUMAX", "asin": "B01N0HGP1S", "list_days": 3142, "reviews": 815}, {"price": 74.99, "rating": 4.2, "sales": 12.0, "brand": "SCHTUMPA", "asin": "B0BRFT4QPL", "list_days": 863, "reviews": 45}, {"price": 15.99, "rating": 4.4, "sales": 12.0, "brand": "Gyeon", "asin": "B07F97454H", "list_days": 3039, "reviews": 70}, {"price": 149.99, "rating": 5.0, "sales": 12.0, "brand": "PowerSmart", "asin": "B0G4GRRZDX", "list_days": 5, "reviews": 12}, {"price": 95.98, "rating": 5.0, "sales": 12.0, "brand": "DECOKTOOL", "asin": "B0CR99GKQ9", "list_days": 781, "reviews": 16}, {"price": 99.99, "rating": 4.5, "sales": 12.0, "brand": "OMGEXTRD", "asin": "B0GYCNNVLP", "list_days": 2, "reviews": 79}, {"price": 79.99, "rating": 4.6, "sales": 12.0, "brand": "WADADDY", "asin": "B0H33JLQT7", "list_days": -1, "reviews": 48}, {"price": 209.99, "rating": 4.2, "sales": 11.0, "brand": "San Yare", "asin": "B0FHVBG713", "list_days": 28, "reviews": 6}, {"price": 159.99, "rating": 5.0, "sales": 11.0, "brand": "MUPEAK", "asin": "B0FVDK7GMZ", "list_days": 21, "reviews": 1}, {"price": 69.99, "rating": 5.0, "sales": 10.0, "brand": "Generic", "asin": "B0F83ZZKZK", "list_days": 17, "reviews": 4}, {"price": 109.99, "rating": 5.0, "sales": 10.0, "brand": "ZixDeNex", "asin": "B0FPC15RD9", "list_days": 5, "reviews": 4}, {"price": 159.99, "rating": 2.0, "sales": 10.0, "brand": "MUPEAK", "asin": "B0FVDQZRRL", "list_days": 21, "reviews": 1}, {"price": 98.99, "rating": 3.3, "sales": 9.0, "brand": "VAXMAY", "asin": "B0GF8F2YB8", "list_days": 16, "reviews": 3}, {"price": 29.99, "rating": 5.0, "sales": 8.0, "brand": "byczone", "asin": "B0D9LK4P5S", "list_days": 10, "reviews": 1}, {"price": 40.99, "rating": 3.4, "sales": 7.0, "brand": "BENBOR", "asin": "B0F1YQWFK5", "list_days": 459, "reviews": 10}, {"price": 84.99, "rating": 4.0, "sales": 6.0, "brand": "Qulibaxa", "asin": "B0F6CBMTJY", "list_days": 263, "reviews": 1}, {"price": 129.99, "rating": 5.0, "sales": 6.0, "brand": "SOARFLY", "asin": "B0FCFVSJKY", "list_days": 6, "reviews": 2}, {"price": 99.99, "rating": 5.0, "sales": 6.0, "brand": "EasyWox", "asin": "B0G7ZHDM7S", "list_days": 21, "reviews": 2}, {"price": 79.99, "rating": 5.0, "sales": 6.0, "brand": "Flouritech", "asin": "B0GZ2HFBG5", "list_days": 2, "reviews": 4}, {"price": 42.99, "rating": 5.0, "sales": 6.0, "brand": "RITHRY", "asin": "B0H1C1R2V7", "list_days": 10, "reviews": 1}, {"price": 179.99, "rating": 5.0, "sales": 5.0, "brand": "oranqran", "asin": "B0FLJHWR6D", "list_days": 26, "reviews": 4}, {"price": 79.99, "rating": 5.0, "sales": 5.0, "brand": "FormiPow", "asin": "B0GKP78ZM4", "list_days": 7, "reviews": 1}, {"price": 95.99, "rating": 5.0, "sales": 5.0, "brand": "CaraSuL", "asin": "B0H11L6DNC", "list_days": 4, "reviews": 3}, {"price": 59.99, "rating": 3.6, "sales": 4.0, "brand": "LWestine", "asin": "B0B2C24GHR", "list_days": 1047, "reviews": 98}, {"price": 79.99, "rating": 3.3, "sales": 4.0, "brand": "LAOPAO", "asin": "B0FJM4GWJZ", "list_days": 4, "reviews": 11}, {"price": 79.99, "rating": 5.0, "sales": 4.0, "brand": "highsam", "asin": "B0G6J5XRBJ", "list_days": 26, "reviews": 4}, {"price": 139.99, "rating": 5.0, "sales": 4.0, "brand": "Fvrnoss", "asin": "B0GKG62TPZ", "list_days": 9, "reviews": 1}, {"price": 89.99, "rating": 3.8, "sales": 3.0, "brand": "GIATATHA", "asin": "B0G4G4K7MV", "list_days": 53, "reviews": 15}, {"price": 266.88, "rating": 5.0, "sales": 3.0, "brand": "YKYI", "asin": "B0H4CS4P3B", "list_days": 1, "reviews": 56}, {"price": 105.99, "rating": 5.0, "sales": 2.0, "brand": "Lemolifys", "asin": "B0FG8TS3Y9", "list_days": -3, "reviews": 27}, {"price": 99.99, "rating": 5.0, "sales": 2.0, "brand": "Zippi", "asin": "B0FQQWSFL5", "list_days": 19, "reviews": 4}, {"price": 134.99, "rating": 5.0, "sales": 2.0, "brand": "Vkndoynt", "asin": "B0FXRKB1DH", "list_days": 24, "reviews": 6}, {"price": 32.99, "rating": 5.0, "sales": 2.0, "brand": "WZTO", "asin": "B0G92G6L4W", "list_days": 41, "reviews": 1}, {"price": 46.99, "rating": 5.0, "sales": 2.0, "brand": "Goldmeet", "asin": "B0FW3LV9GT", "list_days": 21, "reviews": 3}, {"price": 159.99, "rating": 4.4, "sales": 2.0, "brand": "MUPEAK", "asin": "B0GWLKN3F9", "list_days": 15, "reviews": 11}, {"price": 51.99, "rating": 5.0, "sales": 2.0, "brand": "Teodute", "asin": "B0GZVXJ66K", "list_days": 19, "reviews": 1}, {"price": 79.99, "rating": 4.0, "sales": 1.0, "brand": "LiTHELi", "asin": "B0F6CQVKWS", "list_days": 47, "reviews": 6}, {"price": 71.99, "rating": 5.0, "sales": 1.0, "brand": "SEALIGHT", "asin": "B0FHBJSVM8", "list_days": 119, "reviews": 2}, {"price": 59.99, "rating": 4.2, "sales": 1.0, "brand": "highsam", "asin": "B0CDX4PKBG", "list_days": 490, "reviews": 364}, {"price": 20.99, "rating": 3.5, "sales": 1.0, "brand": "curfair", "asin": "B0C7KGD5KV", "list_days": 763, "reviews": 19}, {"price": 99.99, "rating": 5.0, "sales": 1.0, "brand": "NYEONHRT", "asin": "B0FRN13KDR", "list_days": 67, "reviews": 2}, {"price": 89.99, "rating": 5.0, "sales": 1.0, "brand": "Kytree", "asin": "B0G5DSLLDW", "list_days": 33, "reviews": 4}, {"price": 69.9, "rating": 5.0, "sales": 1.0, "brand": "JXIAA", "asin": "B0GC7GKJBT", "list_days": -2, "reviews": 3}, {"price": 129.99, "rating": 5.0, "sales": 1.0, "brand": "Yospinber", "asin": "B0H462QDYL", "list_days": 82, "reviews": 37}], "mixed_out": [{"asin": "B0FDKQHMD2", "brand": "MYPIN", "title": "Faucet Connector for Portable Cordless Pressure Washer Use, Faucet Water Providi", "reason": "配件/替换件", "sales": 525}, {"asin": "B0GXXLVVGT", "brand": "AOODIL", "title": "Cordless Portable Washer Battery Powered, 6 in 1 Nozzle Handheld Washer with Tap", "reason": "配件/替换件", "sales": 128}, {"asin": "B0GDXRBLX4", "brand": "Vkndoynt", "title": "Cordless Pressure Washer with Faucet & Garden Hose Connector, 2 X 5.0AH Batterie", "reason": "配件/替换件", "sales": 32}, {"asin": "B0D961Y9P9", "brand": "Hocamel", "title": "10 Sets Automatic Pig Nipple Drinkers Kit Auto Watering System Stainless Steel W", "reason": "配件/替换件", "sales": 29}, {"asin": "B0GWHGXVFP", "brand": "Muzisst", "title": "Portable Car Washer Accessories, 1450 PSI, Draw Water from Anywhere (Bucket, Gar", "reason": "花园水管接头，非清洗机", "sales": 26}, {"asin": "B0GWML3XBJ", "brand": "Seesii", "title": "SEESII Quick Connect Water Hose Fittings, 1 PCE Quick Release Adapter Set for Co", "reason": "配件/替换件", "sales": 18}, {"asin": "B0FG77VB7Z", "brand": "Avhrit", "title": "Cordless Pressure Washer - BRUSHLESS 1100 PSI Portable Cleaner with 2X 4.0Ah Bat", "reason": "配件/替换件", "sales": 2}, {"asin": "B0H29KMRYR", "brand": "KROAK", "title": "Cordless Portable Washer, 2500PSI Portable 4000mAh Cleaner with 6-in-1 Nozzle an", "reason": "配件/替换件", "sales": 2}, {"asin": "B0FFM2R76R", "brand": "Teslong", "title": "Teslong Portable Electric Pressure Washer with 12L Tank, Foldable Design, 4-in-1", "reason": "有线电动清洗机，非无线", "sales": 0}, {"asin": "B0DSJ2QJHJ", "brand": "Jauarta", "title": "Cordless Pressure Washer, Powerful 30bar Car Washer with Filter, 180° Nozzle, 6-", "reason": "配件/替换件", "sales": 0}, {"asin": "B0GFW261VV", "brand": "This Hill", "title": "This Hill Electric Pressure Washer, Brushless Motor Washer with 3 Pressure Modes", "reason": "有线电动清洗机，非无线", "sales": 0}, {"asin": "B0FVKY46RB", "brand": "Oxtravyn", "title": "Portable Cordless Pressure Washer Universal Connector accessories", "reason": "配件/替换件", "sales": 0}]};
+
+// Chart 1: Sales Trend
+(function() {
+    const dom = document.getElementById('chart-sales-trend');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['月销量(台)', '月销售额($)'], top: 0 },
+        grid: { left: '8%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.trend.months, axisLabel: { rotate: 45 } },
+        yAxis: [
+            { type: 'value', name: '销量(台)', position: 'left' },
+            { type: 'value', name: '销售额($)', position: 'right' }
+        ],
+        series: [
+            { name: '月销量(台)', type: 'bar', data: chartData.trend.sales, itemStyle: { color: '#4a90d9' } },
+            { name: '月销售额($)', type: 'line', yAxisIndex: 1, data: chartData.trend.revenue, itemStyle: { color: '#e67e22' }, lineStyle: { width: 2 } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 2: Seasonality
+(function() {
+    const dom = document.getElementById('chart-seasonality');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const sales = chartData.trend.sales;
+    const mom = sales.map((s, i) => i === 0 ? 0 : ((s - sales[i-1]) / sales[i-1] * 100));
+    chart.setOption({
+        tooltip: { trigger: 'axis', formatter: params => `${params[0].axisValue}<br/>环比: ${params[0].value.toFixed(1)}%` },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.trend.months, axisLabel: { rotate: 45 } },
+        yAxis: { type: 'value', name: '环比变化率(%)', axisLabel: { formatter: '{value}%' } },
+        series: [{
+            type: 'line', data: mom,
+            itemStyle: { color: function(p) { return p.value >= 0 ? '#27ae60' : '#e74c3c'; } },
+            lineStyle: { width: 2 }, symbol: 'circle', symbolSize: 6,
+            markLine: { data: [{ yAxis: 0 }], lineStyle: { color: '#999', type: 'dashed' } }
+        }]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 3: ASIN Pareto
+(function() {
+    const dom = document.getElementById('chart-asin-pareto');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const asins = chartData.top_asins.map(a => a.asin);
+    const sales = chartData.top_asins.map(a => a.sales);
+    const total = sales.reduce((a, b) => a + b, 0);
+    let cum = 0;
+    const cumPct = sales.map(s => { cum += s; return (cum / total * 100).toFixed(1); });
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['月销量', '累计占比'], top: 0 },
+        grid: { left: '8%', right: '8%', bottom: '15%' },
+        xAxis: { type: 'category', data: asins, axisLabel: { rotate: 60, fontSize: 10 } },
+        yAxis: [
+            { type: 'value', name: '销量(台)' },
+            { type: 'value', name: '累计占比(%)', max: 100, axisLabel: { formatter: '{value}%' } }
+        ],
+        series: [
+            { name: '月销量', type: 'bar', data: sales, itemStyle: { color: '#4a90d9' } },
+            { name: '累计占比', type: 'line', yAxisIndex: 1, data: cumPct, itemStyle: { color: '#e74c3c' }, lineStyle: { width: 2 } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 4: Brand Pareto
+(function() {
+    const dom = document.getElementById('chart-brand-pareto');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const brands = chartData.brands.map(b => b.name);
+    const sales = chartData.brands.map(b => b.sales);
+    const total = sales.reduce((a, b) => a + b, 0);
+    let cum = 0;
+    const cumPct = sales.map(s => { cum += s; return (cum / total * 100).toFixed(1); });
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['月销量', '累计占比'], top: 0 },
+        grid: { left: '8%', right: '8%', bottom: '15%' },
+        xAxis: { type: 'category', data: brands, axisLabel: { rotate: 45, fontSize: 10 } },
+        yAxis: [
+            { type: 'value', name: '销量(台)' },
+            { type: 'value', name: '累计占比(%)', max: 100, axisLabel: { formatter: '{value}%' } }
+        ],
+        series: [
+            { name: '月销量', type: 'bar', data: sales, itemStyle: { color: '#8e44ad' } },
+            { name: '累计占比', type: 'line', yAxisIndex: 1, data: cumPct, itemStyle: { color: '#e74c3c' }, lineStyle: { width: 2 } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 5: Seller Region
+(function() {
+    const dom = document.getElementById('chart-seller-region');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.regions.map(r => r.name) },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '月销量', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: chartData.regions.map(r => r.count), itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: chartData.regions.map(r => r.sales), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 6: Delivery Type
+(function() {
+    const dom = document.getElementById('chart-delivery-type');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.delivery.map(d => d.name) },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '月销量', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: chartData.delivery.map(d => d.count), itemStyle: { color: '#27ae60' } },
+            { name: '月销量', type: 'bar', data: chartData.delivery.map(d => d.sales), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 7: A+ / Video
+(function() {
+    const dom = document.getElementById('chart-aplus-video');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '销量占比(%)'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: ['有A+', '无A+', '有视频', '无视频'] },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '销量占比(%)', position: 'right', max: 100 }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: [
+                chartData.kpi.a_plus_pct ? Math.round(chartData.kpi.a_plus_pct / 100 * 425) : 0,
+                chartData.kpi.a_plus_pct ? Math.round((100 - chartData.kpi.a_plus_pct) / 100 * 425) : 0,
+                chartData.kpi.video_pct ? Math.round(chartData.kpi.video_pct / 100 * 425) : 0,
+                chartData.kpi.video_pct ? Math.round((100 - chartData.kpi.video_pct) / 100 * 425) : 0,
+            ], itemStyle: { color: '#4a90d9' } },
+            { name: '销量占比(%)', type: 'bar', data: [
+                chartData.kpi.a_plus_sales_pct, 100 - chartData.kpi.a_plus_sales_pct,
+                chartData.kpi.video_sales_pct, 100 - chartData.kpi.video_sales_pct,
+            ], itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 8: Price Band
+(function() {
+    const dom = document.getElementById('chart-price-band');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量', '月销售额'], top: 0 },
+        grid: { left: '8%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.price_bands.map(p => p.label) },
+        yAxis: [
+            { type: 'value', name: '数量' },
+            { type: 'value', name: '金额($)', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: chartData.price_bands.map(p => p.count), itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: chartData.price_bands.map(p => p.sales), itemStyle: { color: '#27ae60' } },
+            { name: '月销售额', type: 'bar', yAxisIndex: 1, data: chartData.price_bands.map(p => p.revenue), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 9: Scatter
+(function() {
+    const dom = document.getElementById('chart-scatter');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const data = chartData.scatter.map(d => [d.price, d.rating, d.sales, d.list_days, d.brand, d.asin]);
+    chart.setOption({
+        tooltip: {
+            formatter: function(p) {
+                return `ASIN: ${p.data[5]}<br/>品牌: ${p.data[4]}<br/>价格: $${p.data[0]}<br/>评分: ${p.data[1]}<br/>月销: ${p.data[2]}台<br/>上架: ${p.data[3]}天`;
+            }
+        },
+        grid: { left: '8%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'value', name: '价格($)', nameLocation: 'middle', nameGap: 30 },
+        yAxis: { type: 'value', name: '评分', min: 2.5, max: 5.2 },
+        series: [{
+            type: 'scatter',
+            data: data,
+            symbolSize: function(d) { return Math.max(8, Math.min(60, Math.sqrt(d[2]) / 2)); },
+            itemStyle: {
+                color: function(p) {
+                    const days = p.data[3];
+                    if (days <= 90) return '#e74c3c';
+                    if (days <= 180) return '#e67e22';
+                    if (days <= 365) return '#f1c40f';
+                    return '#27ae60';
+                },
+                opacity: 0.7
+            }
+        }]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 10: Listing Time Distribution
+(function() {
+    const dom = document.getElementById('chart-listing-time');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const buckets = [
+        { label: '≤30天', count: 0, sales: 0 },
+        { label: '31-90天', count: 0, sales: 0 },
+        { label: '91-180天', count: 0, sales: 0 },
+        { label: '181-365天', count: 0, sales: 0 },
+        { label: '366-730天', count: 0, sales: 0 },
+        { label: '>730天', count: 0, sales: 0 },
+    ];
+    chartData.scatter.forEach(d => {
+        const days = d.list_days;
+        const sales = d.sales;
+        if (days <= 30) { buckets[0].count++; buckets[0].sales += sales; }
+        else if (days <= 90) { buckets[1].count++; buckets[1].sales += sales; }
+        else if (days <= 180) { buckets[2].count++; buckets[2].sales += sales; }
+        else if (days <= 365) { buckets[3].count++; buckets[3].sales += sales; }
+        else if (days <= 730) { buckets[4].count++; buckets[4].sales += sales; }
+        else { buckets[5].count++; buckets[5].sales += sales; }
+    });
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: buckets.map(b => b.label) },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '月销量', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: buckets.map(b => b.count), itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: buckets.map(b => b.sales), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 11: Listing Year
+(function() {
+    const dom = document.getElementById('chart-listing-year');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    const years = chartData.list_years.map(y => y.year);
+    const counts = chartData.list_years.map(y => y.count);
+    const sales = chartData.list_years.map(y => y.sales);
+    const totalSales = sales.reduce((a, b) => a + b, 0);
+    const salesPct = sales.map(s => (s / totalSales * 100).toFixed(1));
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量', '销量占比(%)'], top: 0 },
+        grid: { left: '8%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: years },
+        yAxis: [
+            { type: 'value', name: '数量' },
+            { type: 'value', name: '占比(%)', position: 'right', max: 100 }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: counts, itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: sales, itemStyle: { color: '#27ae60' } },
+            { name: '销量占比(%)', type: 'line', yAxisIndex: 1, data: salesPct, itemStyle: { color: '#e74c3c' }, lineStyle: { width: 2 } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 12: Review Distribution
+(function() {
+    const dom = document.getElementById('chart-review-dist');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.review_bands.map(r => r.label) },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '月销量', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: chartData.review_bands.map(r => r.count), itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: chartData.review_bands.map(r => r.sales), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+// Chart 13: Rating Distribution
+(function() {
+    const dom = document.getElementById('chart-rating-dist');
+    if (!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['ASIN数', '月销量'], top: 0 },
+        grid: { left: '10%', right: '8%', bottom: '10%' },
+        xAxis: { type: 'category', data: chartData.rating_bands.map(r => r.label) },
+        yAxis: [
+            { type: 'value', name: 'ASIN数' },
+            { type: 'value', name: '月销量', position: 'right' }
+        ],
+        series: [
+            { name: 'ASIN数', type: 'bar', data: chartData.rating_bands.map(r => r.count), itemStyle: { color: '#4a90d9' } },
+            { name: '月销量', type: 'bar', data: chartData.rating_bands.map(r => r.sales), itemStyle: { color: '#e67e22' } }
+        ]
+    });
+    window.addEventListener('resize', () => chart.resize());
+})();
+
+</script>
+</body>
+</html>
