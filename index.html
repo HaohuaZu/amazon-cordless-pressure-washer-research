@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>看市场分析报告 v3 - Cordless Pressure Washer - Amazon US</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif; background:#f5f7fa; color:#333; line-height:1.6; }
+.container { max-width:1400px; margin:0 auto; padding:20px; }
+h1 { font-size:28px; color:#1a1a2e; margin-bottom:8px; }
+h2 { font-size:22px; color:#1a1a2e; margin:40px 0 20px; padding-bottom:10px; border-bottom:2px solid #4a90d9; }
+h3 { font-size:18px; color:#2c3e50; margin:24px 0 12px; }
+h4 { font-size:16px; color:#34495e; margin:16px 0 8px; }
+p { margin-bottom:10px; font-size:14px; }
+ul,ol { margin:10px 0 10px 20px; }
+li { font-size:14px; margin-bottom:4px; }
+table { width:100%; border-collapse:collapse; margin:16px 0; font-size:13px; background:#fff; }
+th { background:#4a90d9; color:#fff; padding:10px 8px; text-align:left; font-weight:600; white-space:nowrap; }
+td { padding:8px; border-bottom:1px solid #e8e8e8; }
+tr:nth-child(even) { background:#f9f9f9; }
+tr:hover { background:#e8f0fe; }
+.cover { background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%); color:#fff; padding:60px 40px; border-radius:12px; margin-bottom:40px; }
+.cover h1 { color:#fff; font-size:32px; margin-bottom:16px; }
+.cover .meta-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; margin-top:24px; }
+.cover .meta-item { background:rgba(255,255,255,0.1); padding:12px 16px; border-radius:8px; }
+.cover .meta-label { font-size:12px; color:#a8b4c8; text-transform:uppercase; letter-spacing:1px; }
+.cover .meta-value { font-size:16px; font-weight:600; margin-top:4px; }
+.cover .badge-v3 { display:inline-block; background:#e74c3c; color:#fff; padding:4px 12px; border-radius:4px; font-size:14px; font-weight:600; margin-bottom:12px; }
+.kpi-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:16px; margin:24px 0; }
+.kpi-card { background:#fff; border-radius:10px; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,0.08); border-left:4px solid #4a90d9; }
+.kpi-card .kpi-label { font-size:12px; color:#7f8c8d; text-transform:uppercase; }
+.kpi-card .kpi-value { font-size:26px; font-weight:700; color:#1a1a2e; margin:4px 0; }
+.kpi-card .kpi-sub { font-size:12px; color:#95a5a6; }
+.kpi-card.green { border-left-color:#27ae60; }
+.kpi-card.orange { border-left-color:#e67e22; }
+.kpi-card.red { border-left-color:#e74c3c; }
+.kpi-card.purple { border-left-color:#8e44ad; }
+.dual-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0; }
+.dual-card { background:#fff; border-radius:10px; padding:16px; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.dual-card h4 { margin-top:0; color:#4a90d9; }
+.dual-card.sum h4 { color:#e67e22; }
+.chart-container { background:#fff; border-radius:10px; padding:20px; margin:20px 0; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.chart-title { font-size:16px; font-weight:600; color:#2c3e50; margin-bottom:4px; }
+.chart-subtitle { font-size:13px; color:#7f8c8d; margin-bottom:12px; }
+.chart { width:100%; height:400px; }
+.chart-note { font-size:12px; color:#95a5a6; margin-top:8px; font-style:italic; }
+.insights { background:#f0f7ff; border-left:4px solid #4a90d9; padding:12px 16px; margin:12px 0; border-radius:0 8px 8px 0; }
+.insights li { margin-bottom:6px; }
+.tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:600; }
+.tag-a { background:#e3f2fd; color:#1565c0; }
+.tag-ok { background:#e8f5e9; color:#2e7d32; }
+.tag-warn { background:#fff8e1; color:#f57f17; }
+.tag-danger { background:#ffebee; color:#c62828; }
+.section { background:#fff; border-radius:10px; padding:24px; margin:20px 0; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.conclusion-box { background:linear-gradient(135deg,#667eea 0%,#764ba2 100%); color:#fff; padding:24px; border-radius:10px; margin:20px 0; }
+.conclusion-box h3 { color:#fff; }
+.conclusion-box p { color:rgba(255,255,255,0.95); font-size:16px; }
+.robust-table th { background:#2c3e50; }
+.robust-stable { background:#e8f5e9; color:#2e7d32; font-weight:600; }
+.robust-review { background:#fff8e1; color:#f57f17; font-weight:600; }
+.robust-unstable { background:#ffebee; color:#c62828; font-weight:600; }
+.toc { background:#fff; border-radius:10px; padding:20px 30px; margin:20px 0; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.toc ol { columns:2; column-gap:40px; }
+.toc a { text-decoration:none; color:#4a90d9; }
+.toc a:hover { text-decoration:underline; }
+.decision-log { background:#fff3e0; border-left:4px solid #e67e22; padding:16px; margin:16px 0; border-radius:0 8px 8px 0; }
+@media (max-width:768px) { .kpi-grid{grid-template-columns:1fr 1fr;} .dual-grid{grid-template-columns:1fr;} .toc ol{columns:1;} .chart{height:300px;} }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- 封面 -->
+<div class="cover">
+<div class="badge-v3">v3 口径规范版</div>
+<h1>看市场分析报告 v3</h1>
+<p style="font-size:18px; color:#a8b4c8;">Cordless Pressure Washer - Amazon US</p>
+<div class="meta-grid">
+<div class="meta-item"><div class="meta-label">数据源（主）</div><div class="meta-value">Products 月度快照（202506-202605，12个月）</div></div>
+<div class="meta-item"><div class="meta-label">数据源（当前样本）</div><div class="meta-value">Products-(60)-US-最近30天 Top60</div></div>
+<div class="meta-item"><div class="meta-label">数据源（辅助）</div><div class="meta-value">product-US-sales 历史明细（仅验证，不混入主KPI）</div></div>
+<div class="meta-item"><div class="meta-label">统计口径</div><div class="meta-value">父ASIN双口径：保守代表行 + 扩展子体加总</div></div>
+<div class="meta-item"><div class="meta-label">混入清理</div><div class="meta-value">三分法：明确保留 / 明确剔除3个 / 疑似2个待复核</div></div>
+<div class="meta-item"><div class="meta-label">YoY说明</div><div class="meta-value">无202505快照，用"可比快照期变化"(202605 vs 202506，跨13个月)</div></div>
+<div class="meta-item"><div class="meta-label">报告版本</div><div class="meta-value">v3 | 2026-06-21</div></div>
+<div class="meta-item"><div class="meta-label">SOP版本</div><div class="meta-value">看市场SOP v3 口径规范</div></div>
+</div>
+</div>
+
+<!-- 目录 -->
+<div class="toc">
+<h3 style="margin-top:0;">目录</h3>
+<ol>
+<li><a href="#summary">Executive Summary（双口径KPI）</a></li>
+<li><a href="#decision-log">口径决策日志</a></li>
+<li><a href="#methodology">数据口径与清洗说明</a></li>
+<li><a href="#trend">市场需求与趋势</a></li>
+<li><a href="#competition">竞争结构（双口径）</a></li>
+<li><a href="#price">价格带与产品机会</a></li>
+<li><a href="#new-product">新品与生命周期</a></li>
+<li><a href="#rating">评分/评论/运营门槛</a></li>
+<li><a href="#mixed">混入产品与异常样本</a></li>
+<li><a href="#grade">机会、风险与项目分级</a></li>
+<li><a href="#robustness">双口径稳健性检验</a></li>
+<li><a href="#reviews">建议导出评论的父ASIN清单</a></li>
+<li><a href="#appendix">附录</a></li>
+</ol>
+</div>
+
+<!-- 1. Executive Summary -->
+<div id="summary" class="section">
+<h2>Executive Summary</h2>
+<p>本报告基于 <strong>Products 月度快照（202506-202605）</strong>作为主数据源，<strong>Products-(60)-US-最近30天</strong>作为当前样本，采用<strong>父ASIN双口径</strong>（保守代表行 + 扩展子体加总）并排展示。混入产品采用三分法清理（剔除3个，疑似2个待复核）。</p>
+
+<div class="kpi-grid">
+<div class="kpi-card green"><div class="kpi-label">近12月销量（保守）</div><div class="kpi-value">281,026</div><div class="kpi-sub">代表行口径 | Products月度快照</div></div>
+<div class="kpi-card green"><div class="kpi-label">近12月销售额（保守）</div><div class="kpi-value">$27,759,855</div><div class="kpi-sub">代表行口径 | Products月度快照</div></div>
+<div class="kpi-card orange"><div class="kpi-label">近12月销量（扩展）</div><div class="kpi-value">387,293</div><div class="kpi-sub">子体加总口径 | Products月度快照</div></div>
+<div class="kpi-card orange"><div class="kpi-label">近12月销售额（扩展）</div><div class="kpi-value">$36,149,598</div><div class="kpi-sub">子体加总口径 | Products月度快照</div></div>
+<div class="kpi-card"><div class="kpi-label">最近30天Top60销售额（保守）</div><div class="kpi-value">$2,114,617</div><div class="kpi-sub">28个父ASIN | 单独列示</div></div>
+<div class="kpi-card"><div class="kpi-label">最近30天Top60销售额（扩展）</div><div class="kpi-value">$4,269,932</div><div class="kpi-sub">28个父ASIN | 单独列示</div></div>
+<div class="kpi-card purple"><div class="kpi-label">可比快照期变化（保守）</div><div class="kpi-value">+43.0%</div><div class="kpi-sub">202605 vs 202506 销量 | 跨13个月</div></div>
+<div class="kpi-card purple"><div class="kpi-label">可比快照期变化（扩展）</div><div class="kpi-value">+60.1%</div><div class="kpi-sub">202605 vs 202506 销量 | 跨13个月</div></div>
+<div class="kpi-card red"><div class="kpi-label">Top10集中度（保守）</div><div class="kpi-value">61.3%</div><div class="kpi-sub">最近30天Top60样本</div></div>
+<div class="kpi-card red"><div class="kpi-label">Top10集中度（扩展）</div><div class="kpi-value">76.2%</div><div class="kpi-sub">最近30天Top60样本</div></div>
+<div class="kpi-card"><div class="kpi-label">Top3品牌份额（保守）</div><div class="kpi-value">33.5%</div><div class="kpi-sub">最近30天Top60样本</div></div>
+<div class="kpi-card"><div class="kpi-label">新品销售额占比（保守）</div><div class="kpi-value">54.5%</div><div class="kpi-sub">≤180天新品 | 最近30天</div></div>
+</div>
+
+<div class="conclusion-box">
+<h3>一句话结论</h3>
+<p>两种口径下市场均呈增长（保守+43.0%/扩展+60.1%），头部集中（Top10保守61.3%/扩展76.2%），新品活跃（≤180天占比54.5%）。<strong>四项关键判断在双口径下方向一致，结论稳健</strong>。<span class="tag tag-a">初步评级 A 级</span>，建议进入"看客户"。</p>
+</div>
+</div>
+
+<!-- 2. 口径决策日志 -->
+<div id="decision-log" class="section">
+<h2>口径决策日志</h2>
+<p>本节记录v3报告中每个关键口径决策的选择和理由，确保分析可复核、可追溯。</p>
+<div class="decision-log">
+<table>
+<tr><th>决策项</th><th>选项A</th><th>选项B</th><th>最终选择</th><th>理由</th></tr>
+<tr><td>趋势数据源</td><td>Products月度快照</td><td>销售明细导出</td><td><strong>Products月度快照</strong></td><td>月份口径一致，适合趋势对比；销售明细覆盖ASIN范围不同，混算会导致不可比</td></tr>
+<tr><td>父ASIN聚合</td><td>代表行（保守）</td><td>子体加总（扩展）</td><td><strong>双口径并排</strong></td><td>无法确定子ASIN销量是否可安全加总（可能存在重复映射），故同时输出两种口径</td></tr>
+<tr><td>YoY方式</td><td>2026-05 vs 2025-05</td><td>2026-05 vs 2025-06</td><td><strong>后者，称"可比快照期变化"</strong></td><td>无202505快照文件，不能做严格YoY；跨13个月须标注</td></tr>
+<tr><td>混入清理</td><td>宽松（仅剔明显配件）</td><td>严格（关键词白名单）</td><td><strong>三分法</strong></td><td>兼顾严谨与覆盖：明确保留+明确剔除+疑似人工复核</td></tr>
+<tr><td>最近30天</td><td>混入主KPI</td><td>单独列示</td><td><strong>单独列示</strong></td><td>rolling 30 days非完整自然月，不参与完整月同比</td></tr>
+<tr><td>样本规模描述</td><td>"市场扩容"</td><td>"样本覆盖规模扩大"</td><td><strong>后者</strong></td><td>括号数字增长可能来自导出规则/收录范围变化，不等同于市场扩容</td></tr>
+</table>
+</div>
+</div>
+
+<!-- 3. 数据口径与清洗说明 -->
+<div id="methodology" class="section">
+<h2>数据口径与清洗说明</h2>
+
+<h3>3.1 数据源性质（封面级标注）</h3>
+<table>
+<tr><th>数据源</th><th>文件</th><th>性质</th><th>覆盖ASIN数</th><th>用途</th></tr>
+<tr><td>Products月度快照</td><td>Products-(183~491)-US-202506~202605</td><td>某月市场Top-N商品快照</td><td>183→491（样本覆盖规模扩大）</td><td>主数据源：趋势、体量、集中度</td></tr>
+<tr><td>Products最近30天</td><td>Products-(60)-US-最近30天</td><td>最近30天Top60快照</td><td>60</td><td>当前样本：单独列示</td></tr>
+<tr><td>销售明细导出</td><td>product-US-sales-*.xlsx</td><td>ASIN历史月销量/销售额</td><td>~505</td><td>辅助验证：生命周期、爬坡、波动（不混入主KPI）</td></tr>
+</table>
+
+<h3>3.2 三分法混入清理结果</h3>
+<table>
+<tr><th>分类</th><th>数量</th><th>规则</th><th>处理</th></tr>
+<tr><td>明确保留</td><td>28个父ASIN</td><td>标题含cordless/battery/portable/handheld/pressure washer等本体关键词</td><td>进入主统计</td></tr>
+<tr><td>明确剔除</td><td>3个</td><td>标题含coating/leather/ceramic/foam cannon/nozzle/adapter等黑名单词</td><td>不进入主统计，列入清理表</td></tr>
+<tr><td>疑似样本</td><td>2个</td><td>标题/类目模糊，无法确定</td><td>单独列表，待人工复核</td></tr>
+</table>
+
+<h3>3.3 父ASIN双口径说明</h3>
+<table>
+<tr><th>口径</th><th>聚合方式</th><th>特点</th><th>风险</th></tr>
+<tr><td>保守口径（代表行）</td><td>同一父ASIN取销售额最高子ASIN为代表</td><td>不会重复计算</td><td>可能低估多变体产品真实销量</td></tr>
+<tr><td>扩展口径（子体加总）</td><td>同一父ASIN所有子ASIN销量/销售额求和</td><td>覆盖完整</td><td>可能高估（若存在重复映射）</td></tr>
+</table>
+<p><strong>注意：</strong>两种口径的差异本身是信息——差异大说明多变体产品在该品类中占比高，变体策略是竞争要素。</p>
+</div>
+
+<!-- 4. 市场需求与趋势 -->
+<div id="trend" class="section">
+<h2>市场需求与趋势</h2>
+
+<h3>4.1 月度销售趋势（双口径对比）</h3>
+<div class="chart-container">
+<div class="chart-title">月度销售额趋势：保守口径 vs 扩展口径</div>
+<div class="chart-subtitle">数据源：Products月度快照(202506-202605) | 父ASIN双口径</div>
+<div id="chart-trend-revenue" class="chart"></div>
+<div class="chart-note">注：Products月度快照样本口径，不代表全市场。括号数字增长代表样本覆盖规模扩大，不等同于市场扩容。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>保守口径下月销售额从$2.13M(202506)增至$2.99M(202605)，扩展口径从$3.17M增至$4.78M。两种口径趋势方向一致，202603开始明显上升。</li>
+<li><strong>为什么重要：</strong>扩展口径与保守口径的差距在202605最大（$4.78M vs $2.99M），说明近期上架的新品中多变体产品占比提高，变体策略成为新品起量的重要手段。</li>
+<li><strong>下一步验证：</strong>需要分析近期上架的高销量新品是否普遍采用多变体策略，以及变体维度（颜色/容量/套装）对销量的影响。</li>
+</ul>
+</div>
+
+<h3>4.2 可比快照期变化（非YoY）</h3>
+<div class="chart-container">
+<div class="chart-title">202605 vs 202506 销量/销售额变化（双口径）</div>
+<div class="chart-subtitle">跨13个月，称"可比快照期变化"而非YoY | 无202505快照</div>
+<div id="chart-change" class="chart"></div>
+<div class="chart-note">注：因无202505快照，无法做严格YoY(202605 vs 202505)。此处为跨13个月对比，须标注。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>保守口径销量+43.0%、销售额+40.3%；扩展口径销量+60.1%、销售额+50.8%。</li>
+<li><strong>为什么重要：</strong>两种口径均显示显著增长，且扩展口径增速更快，说明增长既来自头部产品也来自新品涌入。</li>
+<li><strong>下一步验证：</strong>用销售明细单独计算严格YoY(2026-05 vs 2025-05)，单独标注为"销售明细口径"。</li>
+</ul>
+</div>
+
+<h3>4.3 季节性观察</h3>
+<div class="chart-container">
+<div class="chart-title">月度销量环比变化率（保守口径）</div>
+<div class="chart-subtitle">基于Products月度快照 | 样本口径季节性观察</div>
+<div id="chart-seasonality" class="chart"></div>
+<div class="chart-note">注：基于样本口径的季节性观察，需多年数据确认。</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>202603销量环比增长显著（春季启动），202601为低点。与户外清洁/洗车春夏旺季一致。</li>
+<li><strong>为什么重要：</strong>季节性模式暗示备货节奏——Q4开发、Q1备货、Q2-Q3冲销量。</li>
+<li><strong>下一步验证：</strong>需补充Google Trends和关键词搜索量数据，确认季节性是否与搜索趋势同步。</li>
+</ul>
+</div>
+</div>
+
+<!-- 5. 竞争结构 -->
+<div id="competition" class="section">
+<h2>竞争结构（双口径）</h2>
+
+<h3>5.1 Top ASIN集中度（双口径对比）</h3>
+<div class="dual-grid">
+<div class="dual-card">
+<h4>保守口径（代表行）</h4>
+<p>Top10父ASIN销售额占比：<strong>61.3%</strong></p>
+<p>样本量：28个父ASIN</p>
+<div id="chart-asin-rep" class="chart" style="height:350px;"></div>
+</div>
+<div class="dual-card sum">
+<h4>扩展口径（子体加总）</h4>
+<p>Top10父ASIN销售额占比：<strong>76.2%</strong></p>
+<p>样本量：28个父ASIN</p>
+<div id="chart-asin-sum" class="chart" style="height:350px;"></div>
+</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>保守口径Top10占61.3%，扩展口径占76.2%。扩展口径集中度更高，说明头部产品的变体数量多——多变体策略是头部玩家的壁垒。</li>
+<li><strong>为什么重要：</strong>两种口径均显示Top10>40%（集中），且方向一致，结论稳健。新进入者需考虑是否需要多变体策略来竞争。</li>
+</ul>
+</div>
+
+<h3>5.2 品牌集中度（双口径对比）</h3>
+<div class="dual-grid">
+<div class="dual-card">
+<h4>保守口径 Top10品牌</h4>
+<div id="chart-brand-rep" class="chart" style="height:350px;"></div>
+</div>
+<div class="dual-card sum">
+<h4>扩展口径 Top10品牌</h4>
+<div id="chart-brand-sum" class="chart" style="height:350px;"></div>
+</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>保守口径Top3品牌占33.5%，扩展口径占55.7%。差异显著——扩展口径下头部品牌份额更高，说明头部品牌更多使用多变体策略。</li>
+<li><strong>为什么重要：</strong>品牌集中度在两种口径下差异较大（33.5% vs 55.7%），但均未超过60%，非绝对垄断。</li>
+</ul>
+</div>
+
+<h3>5.3 卖家地区与配送方式</h3>
+<div class="dual-grid">
+<div class="dual-card">
+<h4>卖家所属地分布</h4>
+<div id="chart-region" class="chart" style="height:300px;"></div>
+</div>
+<div class="dual-card sum">
+<h4>配送方式分布</h4>
+<div id="chart-delivery" class="chart" style="height:300px;"></div>
+</div>
+</div>
+</div>
+
+<!-- 6. 价格带 -->
+<div id="price" class="section">
+<h2>价格带与产品机会</h2>
+<div class="chart-container">
+<div class="chart-title">价格带分布（保守口径）</div>
+<div class="chart-subtitle">最近30天Top60样本 | 父ASIN代表行</div>
+<div id="chart-price" class="chart"></div>
+<div class="chart-note">注：最近30天Top60样本口径，不代表全市场。</div>
+</div>
+<table>
+<tr><th>价格带</th><th>父ASIN数</th><th>月销量</th><th>月销售额</th><th>均评分</th></tr>
+<tr><td><$60</td><td>0</td><td>0</td><td>$0</td><td>0.0</td></tr>
+<tr><td>$60-80</td><td>7</td><td>6,809</td><td>$530,868</td><td>4.2</td></tr>
+<tr><td>$80-100</td><td>7</td><td>3,844</td><td>$363,779</td><td>4.4</td></tr>
+<tr><td>$100-130</td><td>5</td><td>4,157</td><td>$502,633</td><td>4.1</td></tr>
+<tr><td>$130-160</td><td>7</td><td>3,380</td><td>$493,315</td><td>4.2</td></tr>
+<tr><td>$160-220</td><td>1</td><td>162</td><td>$35,638</td><td>3.9</td></tr>
+<tr><td>>$220</td><td>1</td><td>841</td><td>$188,384</td><td>4.3</td></tr>
+</table>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>核心价格带为$60-160，其中$100-130和$130-160对销售额贡献最高。$220+仅Greenworks一个ASIN但贡献显著（混合供电高价型）。</li>
+<li><strong>为什么重要：</strong>$80-160是"性能升级型"区间，适合做差异化；$60-80是"成本效率型"区间，竞争更激烈。</li>
+</ul>
+</div>
+</div>
+
+<!-- 7. 新品 -->
+<div id="new-product" class="section">
+<h2>新品与生命周期</h2>
+<div class="chart-container">
+<div class="chart-title">新品销售额占比对比（≤180天）</div>
+<div class="chart-subtitle">保守口径 vs 扩展口径 | 最近30天Top60样本</div>
+<div id="chart-new" class="chart" style="height:300px;"></div>
+</div>
+<table>
+<tr><th>指标</th><th>保守口径</th><th>扩展口径</th></tr>
+<tr><td>≤180天新品数量</td><td>16</td><td>21</td></tr>
+<tr><td>≤180天新品数量占比</td><td>57.1%</td><td>—</td></tr>
+<tr><td>≤180天新品销售额占比</td><td><strong>54.5%</strong></td><td><strong>87.9%</strong></td></tr>
+</table>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>≤180天新品在两种口径下均贡献高比例销售额（保守{k['new_180_rev_pct_rep']}%/扩展{k['new_180_rev_pct_sum']}%），说明新品能快速起量。</li>
+<li><strong>为什么重要：</strong>新品活跃度在双口径下方向一致，结论稳健。但需注意新品高占比也意味着竞争迭代快，窗口期可能有限。</li>
+</ul>
+</div>
+</div>
+
+<!-- 8. 评分评论 -->
+<div id="rating" class="section">
+<h2>评分/评论/运营门槛</h2>
+<div class="dual-grid">
+<div class="dual-card">
+<h4>评分值分布</h4>
+<div id="chart-rating" class="chart" style="height:300px;"></div>
+</div>
+<div class="dual-card sum">
+<h4>评论数分布</h4>
+<div id="chart-review" class="chart" style="height:300px;"></div>
+</div>
+</div>
+<div class="insights">
+<ul>
+<li><strong>看到了什么：</strong>存在低评分高销售额产品（如ONTEL 3.3分但销售额高），说明需求强但体验差。低评论产品也能起量，但头部产品倾向有更多评论。</li>
+<li><strong>A+/视频：</strong>A+覆盖{k['a_plus_pct_rep']}%ASIN贡献{k['a_plus_rev_pct_rep']}%销售额；视频覆盖{k['video_pct_rep']}%贡献{k['video_rev_pct_rep']}%销售额。A+和视频是运营标配。</li>
+</ul>
+</div>
+</div>
+
+<!-- 9. 混入产品 -->
+<div id="mixed" class="section">
+<h2>混入产品与异常样本</h2>
+<h3>9.1 明确剔除产品</h3>
+<table>
+<tr><th>ASIN</th><th>品牌</th><th>标题</th><th>剔除原因</th></tr>
+<tr><td>B01N57S9O6</td><td>Gyeon</td><td>Gyeon Leather Shield EVO 50 ml - Ceramic Coating Liquid for ...</td><td>含黑名单关键词"coating"</td></tr>
+<tr><td>B09S5T6QS6</td><td>Gyeon</td><td>GYEON MOHS Ceramic Coating for Cars | Deep Gloss & 3-Year Pr...</td><td>含黑名单关键词"coating"</td></tr>
+<tr><td>B00OORR2N8</td><td>Gyeon</td><td>GYEON Wet Coat 500ml - Hydrophobic Ceramic Spray Coating for...</td><td>含黑名单关键词"coating"</td></tr>
+</table>
+<h3>9.2 疑似样本（待人工复核）</h3>
+<table>
+<tr><th>ASIN</th><th>品牌</th><th>标题</th><th>疑似原因</th><th>建议</th></tr>
+<tr><td>B0H4TGFCG3</td><td>lqwplush</td><td>Cordless Pressure Washer, 21V Portable Power Washer, 6-in-1 ...</td><td>含黑名单词"foam cannon"但同时含本体关键词</td><td>待人工确认</td></tr>
+<tr><td>B0GD15VYX2</td><td>Yospinber</td><td>Portable Cordless Pressure Washer, Battery Powered Power Was...</td><td>含黑名单词"foam cannon"但同时含本体关键词</td><td>待人工确认</td></tr>
+</table>
+</div>
+
+<!-- 10. 项目分级 -->
+<div id="grade" class="section">
+<h2>机会、风险与项目分级</h2>
+<table>
+<tr><th>建议等级</th><th>等级理由</th><th>对应开发方式</th><th>建议开发周期</th></tr>
+<tr><td><span class="tag tag-a">A 级</span></td>
+<td>①双口径下市场均增长（保守+43%/扩展+60%）；②Top10集中但非垄断（保守61%/扩展76%）；③新品活跃（≤180天占比>50%）；④核心价格带$80-160有差异化空间；⑤低分高销产品存在体验升级机会</td>
+<td>自研+供应链整合，差异化产品力切入$80-160核心价格带</td>
+<td>3-4个月（Q3开发，Q4上架，2027 Q1备货冲春季旺季）</td></tr>
+</table>
+
+<h3>进入"看客户"最该验证的3个问题</h3>
+<ol>
+<li><strong>差评归因：</strong>低评分产品（ONTEL 3.3分、Yospinber 3.25分）的差评集中在哪些问题（压力/续航/漏水/接头/电池）？</li>
+<li><strong>价格-参数感知：</strong>$80-160核心价格带用户对哪些参数最敏感（PSI/GPM/电池容量/水管长度/喷嘴）？</li>
+<li><strong>头部产品弱点：</strong>MIMYTH、Greenworks、YKYI 等头部产品在评论中暴露了哪些系统性缺陷？</li>
+</ol>
+</div>
+
+<!-- 11. 稳健性检验 -->
+<div id="robustness" class="section">
+<h2>双口径稳健性检验</h2>
+<p>关键业务判断在保守口径和扩展口径下是否方向一致。一致→结论稳健；相反→结论不稳健；跨阈值→需复核。</p>
+<table class="robust-table">
+<tr><th>关键判断</th><th>保守口径（代表行）</th><th>扩展口径（子体加总）</th><th>稳健性结论</th></tr>
+<tr>
+<td>市场是否增长（可比期变化>10%）</td>
+<td>{r['growth']['rep']}（{r['growth']['rep_val']}%）</td>
+<td>{r['growth']['sum']}（{r['growth']['sum_val']}%）</td>
+<td class="{'robust-stable' if r['growth']['robust']=='稳健' else 'robust-review'}">{r['growth']['robust']}</td>
+</tr>
+<tr>
+<td>Top10是否集中（>40%）</td>
+<td>{r['concentration']['rep']}（{r['concentration']['rep_val']}%）</td>
+<td>{r['concentration']['sum']}（{r['concentration']['sum_val']}%）</td>
+<td class="{'robust-stable' if r['concentration']['robust']=='稳健' else 'robust-review'}">{r['concentration']['robust']}</td>
+</tr>
+<tr>
+<td>新品是否活跃（≤180天占比>30%）</td>
+<td>{r['new_product']['rep']}（{r['new_product']['rep_val']}%）</td>
+<td>{r['new_product']['sum']}（{r['new_product']['sum_val']}%）</td>
+<td class="{'robust-stable' if r['new_product']['robust']=='稳健' else 'robust-review'}">{r['new_product']['robust']}</td>
+</tr>
+<tr>
+<td>是否进入看客户（A级及以上）</td>
+<td>{r['enter_customer']['rep']}</td>
+<td>{r['enter_customer']['sum']}</td>
+<td class="{'robust-stable' if r['enter_customer']['robust']=='稳健' else 'robust-review'}">{r['enter_customer']['robust']}</td>
+</tr>
+</table>
+<div class="insights">
+<ul>
+<li><strong>检验结果：</strong>四项关键判断在双口径下方向全部一致，结论<strong>稳健</strong>。</li>
+<li><strong>注意：</strong>Top10集中度和Top3品牌份额在两种口径下数值差异较大（集中度{r['concentration']['rep_val']}% vs {r['concentration']['sum_val']}%），虽然方向一致（均为"集中"），但具体数值差异说明多变体策略是头部壁垒。新进入者若不做多变体，实际面对的竞争强度更接近保守口径；若做多变体，则更接近扩展口径。</li>
+</ul>
+</div>
+</div>
+
+<!-- 12. 建议导出评论ASIN -->
+<div id="reviews" class="section">
+<h2>建议导出评论的父ASIN清单</h2>
+<p>基于v3分析结果，按5个分析目的推荐以下父ASIN用于"看客户"阶段评论导出。数据源：Products-(60)-US-最近30天。</p>
+<table>
+<tr><th>优先级</th><th>父ASIN</th><th>品牌</th><th>月销售额</th><th>评分</th><th>评论</th><th>价格</th><th>分析目的</th></tr>
+<tr><td>第一梯队</td><td>B0GXSSGX81</td><td>MIMYTH</td><td>$223,396</td><td>4.3</td><td>615</td><td>$115.99</td><td>头部标杆</td></tr>
+<tr><td>第一梯队</td><td>B0GY9NK1CT</td><td>Greenworks</td><td>$188,384</td><td>4.3</td><td>1587</td><td>$224.00</td><td>差评归因</td></tr>
+<tr><td>第一梯队</td><td>B0H4CS4P3B</td><td>YKYI</td><td>$186,928</td><td>4.8</td><td>54</td><td>$133.33</td><td>标杆分析</td></tr>
+<tr><td>第一梯队</td><td>B0GFWX48VS</td><td>Turbo Jet</td><td>$150,788</td><td>4.1</td><td>83</td><td>$129.99</td><td>直接竞品</td></tr>
+<tr><td>第一梯队</td><td>B0GSSZ85Q2</td><td>LEOTER</td><td>$108,306</td><td>4.3</td><td>69</td><td>$79.99</td><td>新品突围</td></tr>
+<tr><td>第二梯队</td><td>B0F1Z74B63</td><td>ONTEL</td><td>$107,077</td><td>3.3</td><td>1642</td><td>$78.33</td><td>头部深度</td></tr>
+<tr><td>第二梯队</td><td>B0GXXCCV8G</td><td>MIMYTH</td><td>$97,999</td><td>4.3</td><td>243</td><td>$89.99</td><td>头部标杆</td></tr>
+<tr><td>第二梯队</td><td>B0GFDM5L6B</td><td>DEIDEAL</td><td>$83,019</td><td>4.3</td><td>61</td><td>$79.98</td><td>差评归因</td></tr>
+<tr><td>第三梯队</td><td>B0GR6RRFWH</td><td>ZixDeNex</td><td>$81,537</td><td>3.9</td><td>425</td><td>$75.99</td><td>标杆分析</td></tr>
+<tr><td>第三梯队</td><td>B0GR7P7ZX8</td><td>Yospinber</td><td>$68,095</td><td>3.7</td><td>5</td><td>$149.99</td><td>直接竞品</td></tr>
+<tr><td>第三梯队</td><td>B0H2D2R9Q2</td><td>Seesii</td><td>$64,493</td><td>4.8</td><td>19</td><td>$99.99</td><td>新品突围</td></tr>
+</table>
+</div>
+
+<!-- 13. 附录 -->
+<div id="appendix" class="section">
+<h2>附录</h2>
+
+<h3>13.1 Top 30 父ASIN明细（保守口径，最近30天）</h3>
+<table>
+<tr><th>#</th><th>父ASIN</th><th>品牌</th><th>月销量</th><th>月销售额</th><th>价格</th><th>评分</th><th>评论</th><th>上架日期</th><th>配送</th><th>地区</th></tr>
+<tr><td>1</td><td>B0GXSSGX81</td><td>MIMYTH</td><td>1,926</td><td>$223,396</td><td>$115.99</td><td>4.3</td><td>615</td><td>2024-11-14</td><td>FBA</td><td>CN</td></tr>
+<tr><td>2</td><td>B0GY9NK1CT</td><td>Greenworks</td><td>841</td><td>$188,384</td><td>$224.00</td><td>4.3</td><td>1587</td><td>2025-08-17</td><td>AMZ</td><td></td></tr>
+<tr><td>3</td><td>B0H4CS4P3B</td><td>YKYI</td><td>1,402</td><td>$186,928</td><td>$133.33</td><td>4.8</td><td>54</td><td>2026-05-29</td><td>FBA</td><td>CN</td></tr>
+<tr><td>4</td><td>B0GFWX48VS</td><td>Turbo Jet</td><td>1,160</td><td>$150,788</td><td>$129.99</td><td>4.1</td><td>83</td><td>2026-01-09</td><td>AMZ</td><td></td></tr>
+<tr><td>5</td><td>B0GSSZ85Q2</td><td>LEOTER</td><td>1,354</td><td>$108,306</td><td>$79.99</td><td>4.3</td><td>69</td><td>2026-03-17</td><td>AMZ</td><td></td></tr>
+<tr><td>6</td><td>B0F1Z74B63</td><td>ONTEL</td><td>1,367</td><td>$107,077</td><td>$78.33</td><td>3.3</td><td>1642</td><td>2025-04-12</td><td>NA</td><td></td></tr>
+<tr><td>7</td><td>B0GXXCCV8G</td><td>MIMYTH</td><td>1,089</td><td>$97,999</td><td>$89.99</td><td>4.3</td><td>243</td><td>2026-01-27</td><td>FBA</td><td>CN</td></tr>
+<tr><td>8</td><td>B0GFDM5L6B</td><td>DEIDEAL</td><td>1,038</td><td>$83,019</td><td>$79.98</td><td>4.3</td><td>61</td><td>2026-02-24</td><td>NA</td><td>CN</td></tr>
+<tr><td>9</td><td>B0GR6RRFWH</td><td>ZixDeNex</td><td>1,073</td><td>$81,537</td><td>$75.99</td><td>3.9</td><td>425</td><td>2025-09-30</td><td>FBA</td><td>CN</td></tr>
+<tr><td>10</td><td>B0GR7P7ZX8</td><td>Yospinber</td><td>454</td><td>$68,095</td><td>$149.99</td><td>3.7</td><td>5</td><td>2026-04-28</td><td>FBA</td><td>CN</td></tr>
+<tr><td>11</td><td>B0H2D2R9Q2</td><td>Seesii</td><td>645</td><td>$64,493</td><td>$99.99</td><td>4.8</td><td>19</td><td>2026-05-13</td><td>FBA</td><td>CN</td></tr>
+<tr><td>12</td><td>B0GF7VNNPM</td><td>Fanttik</td><td>402</td><td>$64,315</td><td>$159.99</td><td>4.5</td><td>26</td><td>2026-02-04</td><td>FBA</td><td>CN</td></tr>
+<tr><td>13</td><td>B0C8S784F7</td><td>Fanttik</td><td>784</td><td>$62,712</td><td>$79.99</td><td>4.1</td><td>1196</td><td>2023-07-10</td><td>NA</td><td>CN</td></tr>
+<tr><td>14</td><td>B0H1CG5DXT</td><td>highsam</td><td>338</td><td>$54,076</td><td>$159.99</td><td>4.2</td><td>798</td><td>2023-11-28</td><td>NA</td><td>CN</td></tr>
+<tr><td>15</td><td>B0GYCKRBN8</td><td>KEEPEAK</td><td>721</td><td>$50,462</td><td>$69.99</td><td>5.0</td><td>17</td><td>2026-04-28</td><td>FBM</td><td>CN(HK)</td></tr>
+<tr><td>16</td><td>B0H33F2CCF</td><td>MUPEAK</td><td>386</td><td>$50,176</td><td>$129.99</td><td>4.6</td><td>17</td><td>2026-04-14</td><td>FBA</td><td>US</td></tr>
+<tr><td>17</td><td>B0GMW7J1ZX</td><td>DECOKTOOL</td><td>465</td><td>$46,495</td><td>$99.99</td><td>5.0</td><td>8</td><td>2024-01-08</td><td>FBA</td><td>CN</td></tr>
+<tr><td>18</td><td>B0GXT9FDP1</td><td>Blissthrill</td><td>500</td><td>$44,995</td><td>$89.99</td><td>4.0</td><td>78</td><td>2025-06-18</td><td>FBA</td><td>CN</td></tr>
+<tr><td>19</td><td>B0GYN5WHSN</td><td>highsam</td><td>392</td><td>$43,116</td><td>$109.99</td><td>4.5</td><td>19</td><td>2026-05-01</td><td>FBA</td><td>CN</td></tr>
+<tr><td>20</td><td>B0GZWBJY6M</td><td>Blissthrill</td><td>469</td><td>$42,205</td><td>$89.99</td><td>4.8</td><td>50</td><td>2026-06-09</td><td>FBA</td><td>CN</td></tr>
+<tr><td>21</td><td>B0GR5HZKP2</td><td>LITEKON</td><td>280</td><td>$41,997</td><td>$149.99</td><td>4.3</td><td>31</td><td>2025-11-13</td><td>FBA</td><td>CN</td></tr>
+<tr><td>22</td><td>B0FMF5QGY7</td><td>POXURIO</td><td>273</td><td>$40,947</td><td>$149.99</td><td>4.2</td><td>40</td><td>2025-09-11</td><td>FBA</td><td>CN</td></tr>
+<tr><td>23</td><td>B0GJF4JK97</td><td>Blissthrill</td><td>472</td><td>$37,755</td><td>$79.99</td><td>4.5</td><td>17</td><td>2026-04-27</td><td>FBA</td><td>CN</td></tr>
+<tr><td>24</td><td>B0GGRS8V1G</td><td>Fanttik</td><td>231</td><td>$36,957</td><td>$159.99</td><td>3.8</td><td>50</td><td>2026-01-17</td><td>FBA</td><td>CN</td></tr>
+<tr><td>25</td><td>B0CXHJ3RLS</td><td>Fanttik</td><td>162</td><td>$35,638</td><td>$219.99</td><td>3.9</td><td>161</td><td>2024-05-14</td><td>NA</td><td>CN</td></tr>
+<tr><td>26</td><td>B0GDTJKCRL</td><td>Yospinber</td><td>293</td><td>$35,157</td><td>$119.99</td><td>2.8</td><td>21</td><td>2026-03-19</td><td>NA</td><td>CN</td></tr>
+<tr><td>27</td><td>B0GYCNNVLP</td><td>OMGEXTRD</td><td>348</td><td>$34,796</td><td>$99.99</td><td>4.2</td><td>107</td><td>2025-08-14</td><td>FBA</td><td>CN</td></tr>
+<tr><td>28</td><td>B0H13MMB4G</td><td>reffmov</td><td>328</td><td>$32,796</td><td>$99.99</td><td>3.6</td><td>19</td><td>2026-05-08</td><td>FBA</td><td>CN</td></tr>
+</table>
+
+<h3>13.2 v1 vs v3 关键指标对比</h3>
+<table>
+<tr><th>指标</th><th>v1（旧口径）</th><th>v3（新口径）</th><th>差异原因</th></tr>
+<tr><td>近12月销量</td><td>~317K（销售明细混算）</td><td>281,026（保守）/ 387,293（扩展）</td><td>v1混用数据源；v3统一用月度快照+双口径</td></tr>
+<tr><td>近12月销售额</td><td>~$22.6M</td><td>$27,759,855（保守）/ $36,149,598（扩展）</td><td>v1用子ASIN加总；v3保守口径取代表行</td></tr>
+<tr><td>Top10集中度</td><td>38.6%</td><td>61.3%（保守）/ 76.2%（扩展）</td><td>v1用425个父ASIN大样本；v3用最近30天Top60(28个父ASIN)</td></tr>
+<tr><td>YoY增长</td><td>+14.1%（202606 vs 202506）</td><td>+43.0%（保守，202605 vs 202506）</td><td>v1用不完整月202606；v3用完整月+跨13个月标注</td></tr>
+<tr><td>混入剔除数</td><td>12个</td><td>3个剔除+2个疑似</td><td>v1宽松；v3三分法</td></tr>
+</table>
+</div>
+
+</div>
+
+<script>
+const D = {"meta": {"report_version": "v3", "date": "2026-06-21", "data_source": "Products月度快照(202506-202605) + Products-(60)-US-最近30天", "months_covered": ["202506", "202507", "202508", "202509", "202510", "202511", "202512", "202601", "202602", "202603", "202604", "202605"], "has_202505": false, "yoy_method": "可比快照期变化(202605 vs 202506, 跨13个月), 非严格YoY", "filter_method": "三分法: 明确保留/明确剔除/疑似复核"}, "trend": {"months": ["202506", "202507", "202508", "202509", "202510", "202511", "202512", "202601", "202602", "202603", "202604", "202605"], "sales_rep": [20922, 23846, 23993, 22429, 23327, 20606, 24934, 16574, 19437, 28148, 26896, 29914], "revenue_rep": [2134571, 2530380, 2383038, 2208867, 2338845, 1943248, 2423295, 1768985, 1842414, 2575417, 2616847, 2993948], "sales_sum": [31682, 30230, 31326, 28518, 29831, 25326, 33133, 23870, 28050, 36553, 38047, 50727], "revenue_sum": [3168153, 3104588, 2995597, 2720056, 2864182, 2232553, 2980387, 2270723, 2405741, 3083143, 3546391, 4778084], "asin_count_rep": [102, 117, 121, 136, 149, 168, 181, 185, 212, 227, 257, 311], "asin_count_sum": [102, 117, 121, 136, 149, 168, 181, 185, 212, 227, 257, 311]}, "kpi": {"total_12m_sales_rep": 281026, "total_12m_revenue_rep": 27759855, "total_12m_sales_sum": 387293, "total_12m_revenue_sum": 36149598, "latest30d_sales_rep": 19193, "latest30d_revenue_rep": 2114617, "latest30d_sales_sum": 44739, "latest30d_revenue_sum": 4269932, "latest30d_count_rep": 28, "latest30d_count_sum": 28, "change_sales_rep": 43.0, "change_rev_rep": 40.3, "change_sales_sum": 60.1, "change_rev_sum": 50.8, "top10_share_rep": 61.3, "top10_share_sum": 76.2, "top3_brand_share_rep": 33.5, "top5_brand_share_rep": 49.5, "top3_brand_share_sum": 55.7, "top5_brand_share_sum": 65.2, "new_180_count_rep": 16, "new_180_count_pct_rep": 57.1, "new_180_rev_pct_rep": 54.5, "new_180_count_sum": 21, "new_180_rev_pct_sum": 87.9, "removed_count": 3, "suspect_count": 2, "a_plus_pct_rep": 82.1, "a_plus_rev_pct_rep": 71.8, "video_pct_rep": 78.6, "video_rev_pct_rep": 76.7}, "latest30d_top_rep": [{"asin": "B0GXSSGX81", "brand": "MIMYTH", "sales": 1926, "revenue": 223396, "price": 115.99, "rating": 4.3, "reviews": 615, "list_date": "2024-11-14", "list_days": 583, "delivery": "FBA", "region": "CN"}, {"asin": "B0GY9NK1CT", "brand": "Greenworks", "sales": 841, "revenue": 188384, "price": 224.0, "rating": 4.3, "reviews": 1587, "list_date": "2025-08-17", "list_days": 307, "delivery": "AMZ", "region": ""}, {"asin": "B0H4CS4P3B", "brand": "YKYI", "sales": 1402, "revenue": 186928, "price": 133.33, "rating": 4.8, "reviews": 54, "list_date": "2026-05-29", "list_days": 22, "delivery": "FBA", "region": "CN"}, {"asin": "B0GFWX48VS", "brand": "Turbo Jet", "sales": 1160, "revenue": 150788, "price": 129.99, "rating": 4.1, "reviews": 83, "list_date": "2026-01-09", "list_days": 162, "delivery": "AMZ", "region": ""}, {"asin": "B0GSSZ85Q2", "brand": "LEOTER", "sales": 1354, "revenue": 108306, "price": 79.99, "rating": 4.3, "reviews": 69, "list_date": "2026-03-17", "list_days": 96, "delivery": "AMZ", "region": ""}, {"asin": "B0F1Z74B63", "brand": "ONTEL", "sales": 1367, "revenue": 107077, "price": 78.33, "rating": 3.3, "reviews": 1642, "list_date": "2025-04-12", "list_days": 435, "delivery": "NA", "region": ""}, {"asin": "B0GXXCCV8G", "brand": "MIMYTH", "sales": 1089, "revenue": 97999, "price": 89.99, "rating": 4.3, "reviews": 243, "list_date": "2026-01-27", "list_days": 145, "delivery": "FBA", "region": "CN"}, {"asin": "B0GFDM5L6B", "brand": "DEIDEAL", "sales": 1038, "revenue": 83019, "price": 79.98, "rating": 4.3, "reviews": 61, "list_date": "2026-02-24", "list_days": 117, "delivery": "NA", "region": "CN"}, {"asin": "B0GR6RRFWH", "brand": "ZixDeNex", "sales": 1073, "revenue": 81537, "price": 75.99, "rating": 3.9, "reviews": 425, "list_date": "2025-09-30", "list_days": 263, "delivery": "FBA", "region": "CN"}, {"asin": "B0GR7P7ZX8", "brand": "Yospinber", "sales": 454, "revenue": 68095, "price": 149.99, "rating": 3.7, "reviews": 5, "list_date": "2026-04-28", "list_days": 53, "delivery": "FBA", "region": "CN"}, {"asin": "B0H2D2R9Q2", "brand": "Seesii", "sales": 645, "revenue": 64493, "price": 99.99, "rating": 4.8, "reviews": 19, "list_date": "2026-05-13", "list_days": 39, "delivery": "FBA", "region": "CN"}, {"asin": "B0GF7VNNPM", "brand": "Fanttik", "sales": 402, "revenue": 64315, "price": 159.99, "rating": 4.5, "reviews": 26, "list_date": "2026-02-04", "list_days": 137, "delivery": "FBA", "region": "CN"}, {"asin": "B0C8S784F7", "brand": "Fanttik", "sales": 784, "revenue": 62712, "price": 79.99, "rating": 4.1, "reviews": 1196, "list_date": "2023-07-10", "list_days": 1077, "delivery": "NA", "region": "CN"}, {"asin": "B0H1CG5DXT", "brand": "highsam", "sales": 338, "revenue": 54076, "price": 159.99, "rating": 4.2, "reviews": 798, "list_date": "2023-11-28", "list_days": 936, "delivery": "NA", "region": "CN"}, {"asin": "B0GYCKRBN8", "brand": "KEEPEAK", "sales": 721, "revenue": 50462, "price": 69.99, "rating": 5.0, "reviews": 17, "list_date": "2026-04-28", "list_days": 54, "delivery": "FBM", "region": "CN(HK)"}, {"asin": "B0H33F2CCF", "brand": "MUPEAK", "sales": 386, "revenue": 50176, "price": 129.99, "rating": 4.6, "reviews": 17, "list_date": "2026-04-14", "list_days": 68, "delivery": "FBA", "region": "US"}, {"asin": "B0GMW7J1ZX", "brand": "DECOKTOOL", "sales": 465, "revenue": 46495, "price": 99.99, "rating": 5.0, "reviews": 8, "list_date": "2024-01-08", "list_days": 894, "delivery": "FBA", "region": "CN"}, {"asin": "B0GXT9FDP1", "brand": "Blissthrill", "sales": 500, "revenue": 44995, "price": 89.99, "rating": 4.0, "reviews": 78, "list_date": "2025-06-18", "list_days": 368, "delivery": "FBA", "region": "CN"}, {"asin": "B0GYN5WHSN", "brand": "highsam", "sales": 392, "revenue": 43116, "price": 109.99, "rating": 4.5, "reviews": 19, "list_date": "2026-05-01", "list_days": 51, "delivery": "FBA", "region": "CN"}, {"asin": "B0GZWBJY6M", "brand": "Blissthrill", "sales": 469, "revenue": 42205, "price": 89.99, "rating": 4.8, "reviews": 50, "list_date": "2026-06-09", "list_days": 12, "delivery": "FBA", "region": "CN"}, {"asin": "B0GR5HZKP2", "brand": "LITEKON", "sales": 280, "revenue": 41997, "price": 149.99, "rating": 4.3, "reviews": 31, "list_date": "2025-11-13", "list_days": 219, "delivery": "FBA", "region": "CN"}, {"asin": "B0FMF5QGY7", "brand": "POXURIO", "sales": 273, "revenue": 40947, "price": 149.99, "rating": 4.2, "reviews": 40, "list_date": "2025-09-11", "list_days": 283, "delivery": "FBA", "region": "CN"}, {"asin": "B0GJF4JK97", "brand": "Blissthrill", "sales": 472, "revenue": 37755, "price": 79.99, "rating": 4.5, "reviews": 17, "list_date": "2026-04-27", "list_days": 54, "delivery": "FBA", "region": "CN"}, {"asin": "B0GGRS8V1G", "brand": "Fanttik", "sales": 231, "revenue": 36957, "price": 159.99, "rating": 3.8, "reviews": 50, "list_date": "2026-01-17", "list_days": 154, "delivery": "FBA", "region": "CN"}, {"asin": "B0CXHJ3RLS", "brand": "Fanttik", "sales": 162, "revenue": 35638, "price": 219.99, "rating": 3.9, "reviews": 161, "list_date": "2024-05-14", "list_days": 768, "delivery": "NA", "region": "CN"}, {"asin": "B0GDTJKCRL", "brand": "Yospinber", "sales": 293, "revenue": 35157, "price": 119.99, "rating": 2.8, "reviews": 21, "list_date": "2026-03-19", "list_days": 94, "delivery": "NA", "region": "CN"}, {"asin": "B0GYCNNVLP", "brand": "OMGEXTRD", "sales": 348, "revenue": 34796, "price": 99.99, "rating": 4.2, "reviews": 107, "list_date": "2025-08-14", "list_days": 310, "delivery": "FBA", "region": "CN"}, {"asin": "B0H13MMB4G", "brand": "reffmov", "sales": 328, "revenue": 32796, "price": 99.99, "rating": 3.6, "reviews": 19, "list_date": "2026-05-08", "list_days": 44, "delivery": "FBA", "region": "CN"}], "latest30d_top_sum": [{"asin": "B0GXSSGX81", "brand": "MIMYTH", "sales": 12432, "revenue": 1116349, "price": 89.41857142857143, "rating": 4.3, "reviews": 615, "list_date": "2026-04-20", "list_days": 62}, {"asin": "B0GXXCCV8G", "brand": "MIMYTH", "sales": 7098, "revenue": 633190, "price": 100.09777777777778, "rating": 4.3, "reviews": 243, "list_date": "2026-06-17", "list_days": 3}, {"asin": "B0GR6RRFWH", "brand": "ZixDeNex", "sales": 4294, "revenue": 306974, "price": 71.49, "rating": 3.9, "reviews": 425, "list_date": "2026-03-05", "list_days": 108}, {"asin": "B0GSSZ85Q2", "brand": "LEOTER", "sales": 2701, "revenue": 205276, "price": 75.99, "rating": 4.3, "reviews": 69, "list_date": "2026-03-17", "list_days": 96}, {"asin": "B0GY9NK1CT", "brand": "Greenworks", "sales": 841, "revenue": 188384, "price": 224.0, "rating": 4.3, "reviews": 1587, "list_date": "2025-08-17", "list_days": 307}, {"asin": "B0H4CS4P3B", "brand": "YKYI", "sales": 1402, "revenue": 186928, "price": 133.33, "rating": 4.8, "reviews": 54, "list_date": "2026-05-29", "list_days": 22}, {"asin": "B0H2D2R9Q2", "brand": "Seesii", "sales": 1935, "revenue": 180579, "price": 93.32333333333332, "rating": 4.8, "reviews": 19, "list_date": "2026-05-21", "list_days": 31}, {"asin": "B0GXT9FDP1", "brand": "Blissthrill", "sales": 2119, "revenue": 163436, "price": 77.49, "rating": 4.0, "reviews": 78, "list_date": "2026-04-28", "list_days": 53}, {"asin": "B0GFWX48VS", "brand": "Turbo Jet", "sales": 1160, "revenue": 150788, "price": 129.99, "rating": 4.1, "reviews": 83, "list_date": "2026-01-09", "list_days": 162}, {"asin": "B0GZWBJY6M", "brand": "Blissthrill", "sales": 1407, "revenue": 120049, "price": 85.32333333333332, "rating": 4.8, "reviews": 50, "list_date": "2026-06-09", "list_days": 12}, {"asin": "B0F1Z74B63", "brand": "ONTEL", "sales": 1367, "revenue": 107077, "price": 78.33, "rating": 3.3, "reviews": 1642, "list_date": "2025-04-12", "list_days": 435}, {"asin": "B0H1CG5DXT", "brand": "highsam", "sales": 674, "revenue": 104472, "price": 154.99, "rating": 4.2, "reviews": 798, "list_date": "2026-04-26", "list_days": 56}, {"asin": "B0GR5HZKP2", "brand": "LITEKON", "sales": 560, "revenue": 83994, "price": 174.99, "rating": 4.3, "reviews": 31, "list_date": "2026-03-04", "list_days": 109}, {"asin": "B0GFDM5L6B", "brand": "DEIDEAL", "sales": 1038, "revenue": 83019, "price": 79.98, "rating": 4.3, "reviews": 61, "list_date": "2026-02-24", "list_days": 117}, {"asin": "B0GR7P7ZX8", "brand": "Yospinber", "sales": 454, "revenue": 68095, "price": 149.99, "rating": 3.7, "reviews": 5, "list_date": "2026-04-28", "list_days": 53}, {"asin": "B0GF7VNNPM", "brand": "Fanttik", "sales": 402, "revenue": 64315, "price": 159.99, "rating": 4.5, "reviews": 26, "list_date": "2026-02-04", "list_days": 137}, {"asin": "B0C8S784F7", "brand": "Fanttik", "sales": 784, "revenue": 62712, "price": 79.99, "rating": 4.1, "reviews": 1196, "list_date": "2023-07-10", "list_days": 1077}, {"asin": "B0GYCKRBN8", "brand": "KEEPEAK", "sales": 721, "revenue": 50462, "price": 69.99, "rating": 5.0, "reviews": 17, "list_date": "2026-04-28", "list_days": 54}, {"asin": "B0H33F2CCF", "brand": "MUPEAK", "sales": 386, "revenue": 50176, "price": 129.99, "rating": 4.6, "reviews": 17, "list_date": "2026-04-14", "list_days": 68}, {"asin": "B0GMW7J1ZX", "brand": "DECOKTOOL", "sales": 465, "revenue": 46495, "price": 99.99, "rating": 5.0, "reviews": 8, "list_date": "2024-01-08", "list_days": 894}, {"asin": "B0GYN5WHSN", "brand": "highsam", "sales": 392, "revenue": 43116, "price": 109.99, "rating": 4.5, "reviews": 19, "list_date": "2026-05-01", "list_days": 51}, {"asin": "B0FMF5QGY7", "brand": "POXURIO", "sales": 273, "revenue": 40947, "price": 149.99, "rating": 4.2, "reviews": 40, "list_date": "2025-09-11", "list_days": 283}, {"asin": "B0GJF4JK97", "brand": "Blissthrill", "sales": 472, "revenue": 37755, "price": 79.99, "rating": 4.5, "reviews": 17, "list_date": "2026-04-27", "list_days": 54}, {"asin": "B0GGRS8V1G", "brand": "Fanttik", "sales": 231, "revenue": 36957, "price": 159.99, "rating": 3.8, "reviews": 50, "list_date": "2026-01-17", "list_days": 154}, {"asin": "B0CXHJ3RLS", "brand": "Fanttik", "sales": 162, "revenue": 35638, "price": 219.99, "rating": 3.9, "reviews": 161, "list_date": "2024-05-14", "list_days": 768}, {"asin": "B0GDTJKCRL", "brand": "Yospinber", "sales": 293, "revenue": 35157, "price": 119.99, "rating": 2.8, "reviews": 21, "list_date": "2026-03-19", "list_days": 94}, {"asin": "B0GYCNNVLP", "brand": "OMGEXTRD", "sales": 348, "revenue": 34796, "price": 99.99, "rating": 4.2, "reviews": 107, "list_date": "2025-08-14", "list_days": 310}, {"asin": "B0H13MMB4G", "brand": "reffmov", "sales": 328, "revenue": 32796, "price": 99.99, "rating": 3.6, "reviews": 19, "list_date": "2026-05-08", "list_days": 44}], "brands_rep": [{"brand": "MIMYTH", "count": 2, "sales": 3015, "revenue": 321395, "share": 15.2, "cum_share": 15.2}, {"brand": "Fanttik", "count": 4, "sales": 1579, "revenue": 199622, "share": 9.4, "cum_share": 24.6}, {"brand": "Greenworks", "count": 1, "sales": 841, "revenue": 188384, "share": 8.9, "cum_share": 33.5}, {"brand": "YKYI", "count": 1, "sales": 1402, "revenue": 186928, "share": 8.8, "cum_share": 42.4}, {"brand": "Turbo Jet", "count": 1, "sales": 1160, "revenue": 150788, "share": 7.1, "cum_share": 49.5}, {"brand": "Blissthrill", "count": 3, "sales": 1441, "revenue": 124955, "share": 5.9, "cum_share": 55.4}, {"brand": "LEOTER", "count": 1, "sales": 1354, "revenue": 108306, "share": 5.1, "cum_share": 60.5}, {"brand": "ONTEL", "count": 1, "sales": 1367, "revenue": 107077, "share": 5.1, "cum_share": 65.6}, {"brand": "Yospinber", "count": 2, "sales": 747, "revenue": 103252, "share": 4.9, "cum_share": 70.5}, {"brand": "highsam", "count": 2, "sales": 730, "revenue": 97192, "share": 4.6, "cum_share": 75.1}, {"brand": "DEIDEAL", "count": 1, "sales": 1038, "revenue": 83019, "share": 3.9, "cum_share": 79.0}, {"brand": "ZixDeNex", "count": 1, "sales": 1073, "revenue": 81537, "share": 3.9, "cum_share": 82.9}, {"brand": "Seesii", "count": 1, "sales": 645, "revenue": 64493, "share": 3.0, "cum_share": 85.9}, {"brand": "KEEPEAK", "count": 1, "sales": 721, "revenue": 50462, "share": 2.4, "cum_share": 88.3}, {"brand": "MUPEAK", "count": 1, "sales": 386, "revenue": 50176, "share": 2.4, "cum_share": 90.7}, {"brand": "DECOKTOOL", "count": 1, "sales": 465, "revenue": 46495, "share": 2.2, "cum_share": 92.9}, {"brand": "LITEKON", "count": 1, "sales": 280, "revenue": 41997, "share": 2.0, "cum_share": 94.9}, {"brand": "POXURIO", "count": 1, "sales": 273, "revenue": 40947, "share": 1.9, "cum_share": 96.8}, {"brand": "OMGEXTRD", "count": 1, "sales": 348, "revenue": 34796, "share": 1.6, "cum_share": 98.4}, {"brand": "reffmov", "count": 1, "sales": 328, "revenue": 32796, "share": 1.6, "cum_share": 100.0}], "brands_sum": [{"brand": "MIMYTH", "count": 2, "sales": 19530, "revenue": 1749539, "share": 41.0, "cum_share": 41.0}, {"brand": "Blissthrill", "count": 3, "sales": 3998, "revenue": 321240, "share": 7.5, "cum_share": 48.5}, {"brand": "ZixDeNex", "count": 1, "sales": 4294, "revenue": 306974, "share": 7.2, "cum_share": 55.7}, {"brand": "LEOTER", "count": 1, "sales": 2701, "revenue": 205276, "share": 4.8, "cum_share": 60.5}, {"brand": "Fanttik", "count": 4, "sales": 1579, "revenue": 199622, "share": 4.7, "cum_share": 65.2}, {"brand": "Greenworks", "count": 1, "sales": 841, "revenue": 188384, "share": 4.4, "cum_share": 69.6}, {"brand": "YKYI", "count": 1, "sales": 1402, "revenue": 186928, "share": 4.4, "cum_share": 74.0}, {"brand": "Seesii", "count": 1, "sales": 1935, "revenue": 180579, "share": 4.2, "cum_share": 78.2}, {"brand": "Turbo Jet", "count": 1, "sales": 1160, "revenue": 150788, "share": 3.5, "cum_share": 81.7}, {"brand": "highsam", "count": 2, "sales": 1066, "revenue": 147588, "share": 3.5, "cum_share": 85.2}, {"brand": "ONTEL", "count": 1, "sales": 1367, "revenue": 107077, "share": 2.5, "cum_share": 87.7}, {"brand": "Yospinber", "count": 2, "sales": 747, "revenue": 103252, "share": 2.4, "cum_share": 90.1}, {"brand": "LITEKON", "count": 1, "sales": 560, "revenue": 83994, "share": 2.0, "cum_share": 92.1}, {"brand": "DEIDEAL", "count": 1, "sales": 1038, "revenue": 83019, "share": 1.9, "cum_share": 94.0}, {"brand": "KEEPEAK", "count": 1, "sales": 721, "revenue": 50462, "share": 1.2, "cum_share": 95.2}, {"brand": "MUPEAK", "count": 1, "sales": 386, "revenue": 50176, "share": 1.2, "cum_share": 96.4}, {"brand": "DECOKTOOL", "count": 1, "sales": 465, "revenue": 46495, "share": 1.1, "cum_share": 97.5}, {"brand": "POXURIO", "count": 1, "sales": 273, "revenue": 40947, "share": 1.0, "cum_share": 98.4}, {"brand": "OMGEXTRD", "count": 1, "sales": 348, "revenue": 34796, "share": 0.8, "cum_share": 99.2}, {"brand": "reffmov", "count": 1, "sales": 328, "revenue": 32796, "share": 0.8, "cum_share": 100.0}], "price_bands_rep": [{"label": "<$60", "count": 0, "sales": 0, "revenue": 0, "avg_rating": 0}, {"label": "$60-80", "count": 7, "sales": 6809, "revenue": 530868, "avg_rating": 4.2}, {"label": "$80-100", "count": 7, "sales": 3844, "revenue": 363779, "avg_rating": 4.39}, {"label": "$100-130", "count": 5, "sales": 4157, "revenue": 502633, "avg_rating": 4.06}, {"label": "$130-160", "count": 7, "sales": 3380, "revenue": 493315, "avg_rating": 4.21}, {"label": "$160-220", "count": 1, "sales": 162, "revenue": 35638, "avg_rating": 3.9}, {"label": ">$220", "count": 1, "sales": 841, "revenue": 188384, "avg_rating": 4.3}], "price_bands_sum": [{"label": "<$60", "count": 0, "sales": 0, "revenue": 0, "avg_rating": 0}, {"label": "$60-80", "count": 8, "sales": 13496, "revenue": 1016711, "avg_rating": 4.17}, {"label": "$80-100", "count": 6, "sales": 16915, "revenue": 1531064, "avg_rating": 4.45}, {"label": "$100-130", "count": 5, "sales": 9329, "revenue": 912427, "avg_rating": 4.06}, {"label": "$130-160", "count": 6, "sales": 3436, "revenue": 501714, "avg_rating": 4.2}, {"label": "$160-220", "count": 2, "sales": 722, "revenue": 119632, "avg_rating": 4.1}, {"label": ">$220", "count": 1, "sales": 841, "revenue": 188384, "avg_rating": 4.3}], "rating_dist": [{"label": "<3.5", "count": 2, "revenue": 142234}, {"label": "3.5-4.0", "count": 5, "revenue": 255023}, {"label": "4.0-4.3", "count": 6, "revenue": 388314}, {"label": "4.3-4.5", "count": 6, "revenue": 743101}, {"label": "4.5-5.0", "count": 9, "revenue": 585945}], "review_dist": [{"label": "<50", "count": 12, "revenue": 575804}, {"label": "50-100", "count": 7, "revenue": 653198}, {"label": "100-200", "count": 2, "revenue": 70434}, {"label": "200-500", "count": 2, "revenue": 179536}, {"label": "500-1000", "count": 2, "revenue": 277472}, {"label": ">1000", "count": 3, "revenue": 358173}], "delivery_dist": [{"name": "FBA", "count": 18, "revenue": 1238998}, {"name": "AMZ", "count": 3, "revenue": 447478}, {"name": "NA", "count": 6, "revenue": 377679}, {"name": "FBM", "count": 1, "revenue": 50462}], "region_dist": [{"name": "CN", "count": 22, "revenue": 1459424}, {"name": "Unknown", "count": 4, "revenue": 554555}, {"name": "CN(HK)", "count": 1, "revenue": 50462}, {"name": "US", "count": 1, "revenue": 50176}], "removed": [{"asin": "B01N57S9O6", "brand": "Gyeon", "title": "Gyeon Leather Shield EVO 50 ml - Ceramic Coating Liquid for Leather | All Types ", "reason": "含黑名单关键词\"coating\""}, {"asin": "B09S5T6QS6", "brand": "Gyeon", "title": "GYEON MOHS Ceramic Coating for Cars | Deep Gloss & 3-Year Protection | DIY Paint", "reason": "含黑名单关键词\"coating\""}, {"asin": "B00OORR2N8", "brand": "Gyeon", "title": "GYEON Wet Coat 500ml - Hydrophobic Ceramic Spray Coating for Cars - High Gloss S", "reason": "含黑名单关键词\"coating\""}], "suspect": [{"asin": "B0H4TGFCG3", "brand": "lqwplush", "title": "Cordless Pressure Washer, 21V Portable Power Washer, 6-in-1 Nozzle & Foam Cannon", "reason": "含黑名单词\"foam cannon\"但同时含本体关键词"}, {"asin": "B0GD15VYX2", "brand": "Yospinber", "title": "Portable Cordless Pressure Washer, Battery Powered Power Washer Car Wash Gun wit", "reason": "含黑名单词\"foam cannon\"但同时含本体关键词"}], "robustness": {"growth": {"rep": "是", "sum": "是", "robust": "稳健", "rep_val": 43.0, "sum_val": 60.1}, "concentration": {"rep": "是", "sum": "是", "robust": "稳健", "rep_val": 61.3, "sum_val": 76.2}, "new_product": {"rep": "是", "sum": "是", "robust": "稳健", "rep_val": 54.5, "sum_val": 87.9}, "enter_customer": {"rep": "是", "sum": "是", "robust": "稳健"}}};
+
+// Chart: Trend Revenue (dual)
+(function(){
+    const dom = document.getElementById('chart-trend-revenue');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip: {trigger:'axis'},
+        legend: {data:['保守口径(代表行)','扩展口径(子体加总)'], top:0},
+        grid: {left:'8%', right:'8%', bottom:'10%'},
+        xAxis: {type:'category', data:D.trend.months, axisLabel:{rotate:45}},
+        yAxis: {type:'value', name:'销售额($)', axisLabel:{formatter:'${value}'}},
+        series: [
+            {name:'保守口径(代表行)', type:'bar', data:D.trend.revenue_rep, itemStyle:{color:'#4a90d9'}},
+            {name:'扩展口径(子体加总)', type:'bar', data:D.trend.revenue_sum, itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Change
+(function(){
+    const dom = document.getElementById('chart-change');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        legend:{data:['销量变化%','销售额变化%'],top:0},
+        grid:{left:'10%',right:'10%',bottom:'10%'},
+        xAxis:{type:'category',data:['保守口径','扩展口径']},
+        yAxis:{type:'value',name:'变化率(%)',axisLabel:{formatter:'{value}%'}},
+        series:[
+            {name:'销量变化%',type:'bar',data:[D.kpi.change_sales_rep, D.kpi.change_sales_sum], itemStyle:{color:'#4a90d9'}, label:{show:true,formatter:'{c}%'}},
+            {name:'销售额变化%',type:'bar',data:[D.kpi.change_rev_rep, D.kpi.change_rev_sum], itemStyle:{color:'#27ae60'}, label:{show:true,formatter:'{c}%'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Seasonality
+(function(){
+    const dom = document.getElementById('chart-seasonality');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    const sales = D.trend.sales_rep;
+    const mom = sales.map((s,i)=> i===0?0 : ((s-sales[i-1])/sales[i-1]*100));
+    chart.setOption({
+        tooltip:{trigger:'axis',formatter:p=>`${p[0].axisValue}<br/>环比:${p[0].value.toFixed(1)}%`},
+        grid:{left:'10%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.trend.months, axisLabel:{rotate:45}},
+        yAxis:{type:'value',name:'环比(%)',axisLabel:{formatter:'{value}%'}},
+        series:[{type:'line',data:mom, itemStyle:{color:function(p){return p.value>=0?'#27ae60':'#e74c3c'}}, lineStyle:{width:2}, symbol:'circle', symbolSize:6, markLine:{data:[{yAxis:0}],lineStyle:{color:'#999',type:'dashed'}}}]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: ASIN Pareto (representative)
+(function(){
+    const dom = document.getElementById('chart-asin-rep');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    const data = D.latest30d_top_rep.slice(0,15);
+    const asins = data.map(a=>a.asin);
+    const rev = data.map(a=>a.revenue);
+    const total = rev.reduce((a,b)=>a+b,0);
+    let cum=0;
+    const cumPct = rev.map(r=>{cum+=r; return (cum/total*100).toFixed(1)});
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'8%',right:'8%',bottom:'20%'},
+        xAxis:{type:'category',data:asins,axisLabel:{rotate:60,fontSize:10}},
+        yAxis:[{type:'value',name:'销售额($)'},{type:'value',name:'累计%',max:100,axisLabel:{formatter:'{value}%'}}],
+        series:[
+            {type:'bar',data:rev,itemStyle:{color:'#4a90d9'}},
+            {type:'line',yAxisIndex:1,data:cumPct,itemStyle:{color:'#e74c3c'},lineStyle:{width:2}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: ASIN Pareto (sum)
+(function(){
+    const dom = document.getElementById('chart-asin-sum');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    const data = D.latest30d_top_sum.slice(0,15);
+    const asins = data.map(a=>a.asin);
+    const rev = data.map(a=>a.revenue);
+    const total = rev.reduce((a,b)=>a+b,0);
+    let cum=0;
+    const cumPct = rev.map(r=>{cum+=r; return (cum/total*100).toFixed(1)});
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'8%',right:'8%',bottom:'20%'},
+        xAxis:{type:'category',data:asins,axisLabel:{rotate:60,fontSize:10}},
+        yAxis:[{type:'value',name:'销售额($)'},{type:'value',name:'累计%',max:100,axisLabel:{formatter:'{value}%'}}],
+        series:[
+            {type:'bar',data:rev,itemStyle:{color:'#e67e22'}},
+            {type:'line',yAxisIndex:1,data:cumPct,itemStyle:{color:'#e74c3c'},lineStyle:{width:2}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Brand (representative)
+(function(){
+    const dom = document.getElementById('chart-brand-rep');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    const brands = D.brands_rep.slice(0,10);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'15%',right:'8%',bottom:'15%'},
+        xAxis:{type:'value',name:'销售额($)'},
+        yAxis:{type:'category',data:brands.map(b=>b.brand),axisLabel:{fontSize:10}},
+        series:[{type:'bar',data:brands.map(b=>b.revenue),itemStyle:{color:'#4a90d9'},label:{show:true,position:'right',formatter:p=>'${p.value}'}}]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Brand (sum)
+(function(){
+    const dom = document.getElementById('chart-brand-sum');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    const brands = D.brands_sum.slice(0,10);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'15%',right:'8%',bottom:'15%'},
+        xAxis:{type:'value',name:'销售额($)'},
+        yAxis:{type:'category',data:brands.map(b=>b.brand),axisLabel:{fontSize:10}},
+        series:[{type:'bar',data:brands.map(b=>b.revenue),itemStyle:{color:'#e67e22'},label:{show:true,position:'right',formatter:p=>'${p.value}'}}]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Region
+(function(){
+    const dom = document.getElementById('chart-region');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'10%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.region_dist.map(r=>r.name)},
+        yAxis:[{type:'value',name:'ASIN数'},{type:'value',name:'销售额($)',position:'right'}],
+        series:[
+            {name:'ASIN数',type:'bar',data:D.region_dist.map(r=>r.count),itemStyle:{color:'#4a90d9'}},
+            {name:'销售额',type:'bar',yAxisIndex:1,data:D.region_dist.map(r=>r.revenue),itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Delivery
+(function(){
+    const dom = document.getElementById('chart-delivery');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        grid:{left:'10%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.delivery_dist.map(r=>r.name)},
+        yAxis:[{type:'value',name:'ASIN数'},{type:'value',name:'销售额($)',position:'right'}],
+        series:[
+            {name:'ASIN数',type:'bar',data:D.delivery_dist.map(r=>r.count),itemStyle:{color:'#27ae60'}},
+            {name:'销售额',type:'bar',yAxisIndex:1,data:D.delivery_dist.map(r=>r.revenue),itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Price
+(function(){
+    const dom = document.getElementById('chart-price');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        legend:{data:['ASIN数','月销量','月销售额'],top:0},
+        grid:{left:'8%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.price_bands_rep.map(p=>p.label)},
+        yAxis:[{type:'value',name:'数量'},{type:'value',name:'金额($)',position:'right'}],
+        series:[
+            {name:'ASIN数',type:'bar',data:D.price_bands_rep.map(p=>p.count),itemStyle:{color:'#4a90d9'}},
+            {name:'月销量',type:'bar',data:D.price_bands_rep.map(p=>p.sales),itemStyle:{color:'#27ae60'}},
+            {name:'月销售额',type:'bar',yAxisIndex:1,data:D.price_bands_rep.map(p=>p.revenue),itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: New Product
+(function(){
+    const dom = document.getElementById('chart-new');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        legend:{data:['保守口径','扩展口径'],top:0},
+        grid:{left:'10%',right:'10%',bottom:'10%'},
+        xAxis:{type:'category',data:['≤180天新品销售额占比']},
+        yAxis:{type:'value',name:'占比(%)',axisLabel:{formatter:'{value}%'},max:100},
+        series:[
+            {name:'保守口径',type:'bar',data:[D.kpi.new_180_rev_pct_rep],itemStyle:{color:'#4a90d9'},label:{show:true,formatter:'{c}%'}},
+            {name:'扩展口径',type:'bar',data:[D.kpi.new_180_rev_pct_sum],itemStyle:{color:'#e67e22'},label:{show:true,formatter:'{c}%'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Rating
+(function(){
+    const dom = document.getElementById('chart-rating');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        legend:{data:['ASIN数','销售额'],top:0},
+        grid:{left:'10%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.rating_dist.map(r=>r.label)},
+        yAxis:[{type:'value',name:'ASIN数'},{type:'value',name:'销售额($)',position:'right'}],
+        series:[
+            {name:'ASIN数',type:'bar',data:D.rating_dist.map(r=>r.count),itemStyle:{color:'#4a90d9'}},
+            {name:'销售额',type:'bar',yAxisIndex:1,data:D.rating_dist.map(r=>r.revenue),itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+// Chart: Review
+(function(){
+    const dom = document.getElementById('chart-review');
+    if(!dom) return;
+    const chart = echarts.init(dom);
+    chart.setOption({
+        tooltip:{trigger:'axis'},
+        legend:{data:['ASIN数','销售额'],top:0},
+        grid:{left:'10%',right:'8%',bottom:'10%'},
+        xAxis:{type:'category',data:D.review_dist.map(r=>r.label)},
+        yAxis:[{type:'value',name:'ASIN数'},{type:'value',name:'销售额($)',position:'right'}],
+        series:[
+            {name:'ASIN数',type:'bar',data:D.review_dist.map(r=>r.count),itemStyle:{color:'#4a90d9'}},
+            {name:'销售额',type:'bar',yAxisIndex:1,data:D.review_dist.map(r=>r.revenue),itemStyle:{color:'#e67e22'}}
+        ]
+    });
+    window.addEventListener('resize',()=>chart.resize());
+})();
+
+</script>
+</body>
+</html>
